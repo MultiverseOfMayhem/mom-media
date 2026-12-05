@@ -1,0 +1,165 @@
+{
+ "version": 1,
+ "songs": [
+  {
+   "id": "lullabye_rock",
+   "title": "Lullabye Rock",
+   "tier": "easy",
+   "rating": 1,
+   "duration_sec": 164,
+   "bpm": 82.0,
+   "audio": "music/lullabye_rock.mp3",
+   "chart": "apps/petrock/charts/lullabye_rock.json"
+  },
+  {
+   "id": "home_on_the_range",
+   "title": "Home on the Range",
+   "tier": "easy",
+   "rating": 2,
+   "duration_sec": 146,
+   "bpm": 90.7,
+   "audio": "music/home_on_the_range.mp3",
+   "chart": "apps/petrock/charts/home_on_the_range.json"
+  },
+  {
+   "id": "let_your_ears_hang",
+   "title": "Let Your Ears Hang",
+   "tier": "easy",
+   "rating": 2,
+   "duration_sec": 151,
+   "bpm": 87.6,
+   "audio": "music/let_your_ears_hang.mp3",
+   "chart": "apps/petrock/charts/let_your_ears_hang.json"
+  },
+  {
+   "id": "rock_candy_mountain",
+   "title": "Rock Candy Mountain",
+   "tier": "easy",
+   "rating": 2,
+   "duration_sec": 170,
+   "bpm": 78.3,
+   "audio": "music/rock_candy_mountain.mp3",
+   "chart": "apps/petrock/charts/rock_candy_mountain.json"
+  },
+  {
+   "id": "feelin_froggie",
+   "title": "Feelin' Froggie",
+   "tier": "easy",
+   "rating": 3,
+   "duration_sec": 146,
+   "bpm": 89.9,
+   "audio": "music/feelin_froggie.mp3",
+   "chart": "apps/petrock/charts/feelin_froggie.json"
+  },
+  {
+   "id": "hush_little_baby",
+   "title": "Hush Little Baby",
+   "tier": "easy",
+   "rating": 3,
+   "duration_sec": 65,
+   "bpm": 97.5,
+   "audio": "music/hush_little_baby.mp3",
+   "chart": "apps/petrock/charts/hush_little_baby.json"
+  },
+  {
+   "id": "little_lamb",
+   "title": "Little Lamb",
+   "tier": "medium",
+   "rating": 3,
+   "duration_sec": 148,
+   "bpm": 94.0,
+   "audio": "music/little_lamb.mp3",
+   "chart": "apps/petrock/charts/little_lamb.json"
+  },
+  {
+   "id": "til_that_weasel_went_pop",
+   "title": "'Til That Weasel Went Pop",
+   "tier": "medium",
+   "rating": 4,
+   "duration_sec": 110,
+   "bpm": 95.7,
+   "audio": "music/til_that_weasel_went_pop.mp3",
+   "chart": "apps/petrock/charts/til_that_weasel_went_pop.json"
+  },
+  {
+   "id": "mary_mack",
+   "title": "Mary Mack",
+   "tier": "medium",
+   "rating": 5,
+   "duration_sec": 147,
+   "bpm": 97.5,
+   "audio": "music/mary_mack.mp3",
+   "chart": "apps/petrock/charts/mary_mack.json"
+  },
+  {
+   "id": "red_river_valley",
+   "title": "Red River Valley",
+   "tier": "medium",
+   "rating": 5,
+   "duration_sec": 150,
+   "bpm": 120.2,
+   "audio": "music/red_river_valley.mp3",
+   "chart": "apps/petrock/charts/red_river_valley.json"
+  },
+  {
+   "id": "tumbled_walls_of_jericho",
+   "title": "Tumbled Walls of Jericho",
+   "tier": "medium",
+   "rating": 6,
+   "duration_sec": 146,
+   "bpm": 120.2,
+   "audio": "music/tumbled_walls_of_jericho.mp3",
+   "chart": "apps/petrock/charts/tumbled_walls_of_jericho.json"
+  },
+  {
+   "id": "pomp_and_circumstance",
+   "title": "Pomp and Circumstance",
+   "tier": "hard",
+   "rating": 6,
+   "duration_sec": 150,
+   "bpm": 132.5,
+   "audio": "music/pomp_and_circumstance.mp3",
+   "chart": "apps/petrock/charts/pomp_and_circumstance.json"
+  },
+  {
+   "id": "turkey_in_the_straw",
+   "title": "Turkey in the Straw",
+   "tier": "hard",
+   "rating": 7,
+   "duration_sec": 160,
+   "bpm": 110.0,
+   "audio": "music/turkey_in_the_straw.mp3",
+   "chart": "apps/petrock/charts/turkey_in_the_straw.json"
+  },
+  {
+   "id": "shady_grove",
+   "title": "Shady Grove",
+   "tier": "hard",
+   "rating": 7,
+   "duration_sec": 153,
+   "bpm": 103.4,
+   "audio": "music/shady_grove.mp3",
+   "chart": "apps/petrock/charts/shady_grove.json"
+  },
+  {
+   "id": "we_jump_again",
+   "title": "We Jump Again",
+   "tier": "hard",
+   "rating": 9,
+   "duration_sec": 141,
+   "bpm": 123.0,
+   "audio": "music/we_jump_again.mp3",
+   "chart": "apps/petrock/charts/we_jump_again.json"
+  },
+  {
+   "id": "rainy_march",
+   "title": "Rainy March",
+   "tier": "hard",
+   "rating": 10,
+   "duration_sec": 217,
+   "bpm": 120.2,
+   "audio": "music/rainy_march.mp3",
+   "chart": "apps/petrock/charts/rainy_march.json"
+  }
+ ]
+}

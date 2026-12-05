@@ -1,0 +1,836 @@
+{
+  "version": 1,
+  "updated": "2026-12-04",
+  "notes": "Cross-promo list read live by every app's MORE GAMES carousel. Edit here; apps pick it up on their own. Games with a 'faith' value are religious apps: they appear only in religious apps of the same faith (enforced with only_in until apps support a 'faiths' setting). Optional 'anim' (GIF) and 'anim_mp4' (MP4, smaller) are 3-second looping animated versions of 'image'; apps that don't support them keep using 'image'. Optional 'intro' is a 5-second 1080p MP4 that ends on 'image'.",
+  "categories": {
+    "audience": [
+      "toddler",
+      "kids",
+      "big_kids",
+      "general"
+    ],
+    "flags": [
+      "mature"
+    ],
+    "faith": [
+      "jewish",
+      "christian"
+    ],
+    "denomination": {
+      "jewish": [
+        "all"
+      ],
+      "christian": [
+        "all"
+      ]
+    }
+  },
+  "hidden_tags": [
+    "promo",
+    "ineeds",
+    "adult-humor"
+  ],
+  "games": [
+    {
+      "id": "roswell_rescue",
+      "title": "Bleep Blop's Roswell Rescue",
+      "roku_channel_id": "893662",
+      "store_url": "https://channelstore.roku.com/details/a53dcb4f3964e4e3911d3186c5d62c64:dab3e2cc4dcd6345de083c378c871c49/bleep-blops-roswell-rescue",
+      "status": "live",
+      "image": "images/promo/roswell_rescue/roswell_rescue_title.jpg",
+      "thumb": "images/promo/roswell_rescue/roswell_rescue_title_thumb.jpg",
+      "qr": "images/promo/roswell_rescue/roswell_rescue_qr.png",
+      "audience": [
+        "general"
+      ],
+      "mature": false,
+      "tags": [
+        "aliens",
+        "retro",
+        "shooter"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "anim": "images/promo/roswell_rescue/roswell_rescue_title_anim.gif",
+      "anim_mp4": "images/promo/roswell_rescue/roswell_rescue_title_anim.mp4",
+      "intro": "images/promo/roswell_rescue/roswell_rescue_intro_zoom.mp4"
+    },
+    {
+      "id": "duster_bros_2",
+      "title": "The Duster Bros 2: War Over Washington",
+      "roku_channel_id": "896393",
+      "store_url": "https://channelstore.roku.com/details/970004f1611487d1d4336fd51d8e4656:82604e88fcd14df5a82ee5983383d855/duster-bros-wow",
+      "status": "live",
+      "image": "images/promo/duster_bros_2/duster_bros_2_title.jpg",
+      "thumb": "images/promo/duster_bros_2/duster_bros_2_title_thumb.jpg",
+      "qr": "images/promo/duster_bros_2/duster_bros_2_qr.png",
+      "audience": [
+        "general"
+      ],
+      "mature": true,
+      "tags": [
+        "aliens",
+        "comedy",
+        "adult-humor"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "anim": "images/promo/duster_bros_2/duster_bros_2_title_anim.gif",
+      "anim_mp4": "images/promo/duster_bros_2/duster_bros_2_title_anim.mp4",
+      "intro": "images/promo/duster_bros_2/duster_bros_2_intro_zoom.mp4"
+    },
+    {
+      "id": "duster_bros",
+      "title": "The Duster Bros: Fend the Farm",
+      "roku_channel_id": "",
+      "store_url": "",
+      "status": "coming_soon",
+      "image": "images/promo/duster_bros/duster_bros_title.jpg",
+      "thumb": "images/promo/duster_bros/duster_bros_title_thumb.jpg",
+      "qr": "",
+      "audience": [
+        "general"
+      ],
+      "mature": true,
+      "tags": [
+        "aliens",
+        "comedy",
+        "adult-humor"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "anim": "images/promo/duster_bros/duster_bros_title_anim.gif",
+      "anim_mp4": "images/promo/duster_bros/duster_bros_title_anim.mp4",
+      "intro": "images/promo/duster_bros/duster_bros_intro_zoom.mp4"
+    },
+    {
+      "id": "gas_tracker",
+      "title": "Gas Tracker w/ News and Weather",
+      "roku_channel_id": "893230",
+      "store_url": "https://channelstore.roku.com/details/2b93eb168e29942582acca16495ae398:08a1866e8f1d291f96bee29f0e1e9c02/gas-tracker-w-news-and-weather",
+      "status": "live",
+      "image": "images/promo/gas_tracker/gas_tracker_title.jpg",
+      "thumb": "images/promo/gas_tracker/gas_tracker_title_thumb.jpg",
+      "qr": "images/promo/gas_tracker/gas_tracker_qr.png",
+      "audience": [
+        "general"
+      ],
+      "mature": false,
+      "tags": [
+        "utility",
+        "ineeds"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "intro": "images/promo/gas_tracker/gas_tracker_intro_zoom.mp4"
+    },
+    {
+      "id": "retro_toybox",
+      "title": "Retro Toybox",
+      "roku_channel_id": "893642",
+      "store_url": "https://channelstore.roku.com/details/49ba7f463b020f62a12f4a7c671b614e:114d3e68475e2c13cddf35e976f59bdc/retro-toybox",
+      "status": "live",
+      "image": "images/promo/retro_toybox/retro_toybox_title.jpg",
+      "thumb": "images/promo/retro_toybox/retro_toybox_title_thumb.jpg",
+      "qr": "images/promo/retro_toybox/retro_toybox_qr.png",
+      "audience": [
+        "kids",
+        "big_kids",
+        "general"
+      ],
+      "mature": false,
+      "tags": [
+        "retro",
+        "puzzles",
+        "collection"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "intro": "images/promo/retro_toybox/retro_toybox_intro_zoom.mp4"
+    },
+    {
+      "id": "skyfighter_6",
+      "title": "Skyfighter 6: The Earth's Last Defender",
+      "roku_channel_id": "891935",
+      "store_url": "https://channelstore.roku.com/details/8bc3aa0143ee4cce66aa0de1307387d1:68265fbe6032f61302a851c6c0aed103/skyfighter-6-earths-last-def",
+      "status": "live",
+      "image": "images/promo/skyfighter_6/skyfighter_6_title.jpg",
+      "thumb": "images/promo/skyfighter_6/skyfighter_6_title_thumb.jpg",
+      "qr": "images/promo/skyfighter_6/skyfighter_6_qr.png",
+      "audience": [
+        "general"
+      ],
+      "mature": false,
+      "tags": [
+        "aliens",
+        "shooter"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "anim": "images/promo/skyfighter_6/skyfighter_6_title_anim.gif",
+      "anim_mp4": "images/promo/skyfighter_6/skyfighter_6_title_anim.mp4",
+      "intro": "images/promo/skyfighter_6/skyfighter_6_intro_zoom.mp4"
+    },
+    {
+      "id": "daywalker_hunt_simulator",
+      "title": "303 Daywalker's Hunt Simulator",
+      "roku_channel_id": "",
+      "store_url": "",
+      "status": "coming_soon",
+      "image": "images/promo/daywalker_hunt_simulator/daywalker_hunt_simulator_title.jpg",
+      "thumb": "images/promo/daywalker_hunt_simulator/daywalker_hunt_simulator_title_thumb.jpg",
+      "qr": "",
+      "audience": [
+        "general"
+      ],
+      "mature": true,
+      "tags": [
+        "action",
+        "horror"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "intro": "images/promo/daywalker_hunt_simulator/daywalker_hunt_simulator_intro_zoom.mp4"
+    },
+    {
+      "id": "crystal_summoner",
+      "title": "Crystal Summoner",
+      "roku_channel_id": "893653",
+      "store_url": "https://channelstore.roku.com/details/d4bd65c42f1864c72f82112e29428a97:3d78528314815d6363f07c1ce09ba375/crystal-summoner",
+      "status": "live",
+      "image": "images/promo/crystal_summoner/crystal_summoner_title.jpg",
+      "thumb": "images/promo/crystal_summoner/crystal_summoner_title_thumb.jpg",
+      "qr": "images/promo/crystal_summoner/crystal_summoner_qr.png",
+      "audience": [
+        "kids",
+        "big_kids",
+        "general"
+      ],
+      "mature": false,
+      "tags": [
+        "fantasy",
+        "dragon"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "anim": "images/promo/crystal_summoner/crystal_summoner_title_anim.gif",
+      "anim_mp4": "images/promo/crystal_summoner/crystal_summoner_title_anim.mp4",
+      "intro": "images/promo/crystal_summoner/crystal_summoner_intro_zoom.mp4"
+    },
+    {
+      "id": "jukebox_junior",
+      "title": "Jukebox Junior",
+      "roku_channel_id": "897581",
+      "store_url": "https://channelstore.roku.com/details/6052cde64c743d2ddba8d2b2c2a2a6e6:bd6606ce631b9484ce0bc8cf0a878b75/jukebox-junior",
+      "status": "live",
+      "image": "images/promo/jukebox_junior/jukebox_junior_title.jpg",
+      "thumb": "images/promo/jukebox_junior/jukebox_junior_title_thumb.jpg",
+      "qr": "images/promo/jukebox_junior/jukebox_junior_qr.png",
+      "audience": [
+        "kids",
+        "big_kids"
+      ],
+      "mature": false,
+      "tags": [
+        "music-player",
+        "kids"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "intro": "images/promo/jukebox_junior/jukebox_junior_intro_zoom.mp4"
+    },
+    {
+      "id": "jukebox_junior_toddler",
+      "title": "Jukebox Junior: Toddler Edition",
+      "roku_channel_id": "897592",
+      "store_url": "https://channelstore.roku.com/details/703a40bca20972344e312a531170ccf9:5dcbe9d621f4a2868d8872e653965744/jukebox-junior-toddler",
+      "status": "live",
+      "image": "images/promo/jukebox_junior_toddler/jukebox_junior_toddler_title.jpg",
+      "thumb": "images/promo/jukebox_junior_toddler/jukebox_junior_toddler_title_thumb.jpg",
+      "qr": "images/promo/jukebox_junior_toddler/jukebox_junior_toddler_qr.png",
+      "audience": [
+        "toddler"
+      ],
+      "mature": false,
+      "tags": [
+        "music-player",
+        "toddler"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "intro": "images/promo/jukebox_junior_toddler/jukebox_junior_toddler_intro_zoom.mp4"
+    },
+    {
+      "id": "petrock",
+      "title": "Pet Rock: The Rock Show!",
+      "roku_channel_id": "895055",
+      "store_url": "https://channelstore.roku.com/details/ec52b1a0a6ba224065e41d0e3836c6c9:e5bed19a86fcd9db2a475be31dc5798c/pet-rock",
+      "status": "live",
+      "image": "images/promo/petrock/petrock_title.jpg",
+      "thumb": "images/promo/petrock/petrock_title_thumb.jpg",
+      "qr": "images/promo/petrock/petrock_qr.png",
+      "audience": [
+        "kids",
+        "big_kids"
+      ],
+      "mature": false,
+      "tags": [
+        "rhythm",
+        "music-game"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "anim": "images/promo/petrock/petrock_title_anim.gif",
+      "anim_mp4": "images/promo/petrock/petrock_title_anim.mp4",
+      "intro": "images/promo/petrock/petrock_intro_zoom.mp4"
+    },
+    {
+      "id": "petrock_2",
+      "title": "Pet Rock 2: Live at Rock the Kennel",
+      "roku_channel_id": "",
+      "store_url": "",
+      "status": "coming_soon",
+      "image": "images/promo/petrock_2/petrock_2_title.jpg",
+      "thumb": "images/promo/petrock_2/petrock_2_title_thumb.jpg",
+      "qr": "",
+      "audience": [
+        "kids",
+        "big_kids"
+      ],
+      "mature": false,
+      "tags": [
+        "rhythm",
+        "music-game"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "intro": "images/promo/petrock_2/petrock_2_intro_zoom.mp4"
+    },
+    {
+      "id": "batnana",
+      "title": "Batnana: Rotten City Defender",
+      "roku_channel_id": "897651",
+      "store_url": "https://channelstore.roku.com/details/241e86d232390e180528d7a179babcaa:f99e4d2cff9744b2e5795253bb0b5a36/batnana-rotten-city-defender",
+      "status": "live",
+      "image": "images/promo/batnana/batnana_title.jpg",
+      "thumb": "images/promo/batnana/batnana_title_thumb.jpg",
+      "qr": "images/promo/batnana/batnana_qr.png",
+      "audience": [
+        "general"
+      ],
+      "mature": false,
+      "tags": [
+        "superhero",
+        "comedy"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "anim": "images/promo/batnana/batnana_title_anim.gif",
+      "anim_mp4": "images/promo/batnana/batnana_title_anim.mp4",
+      "intro": "images/promo/batnana/batnana_intro_zoom.mp4"
+    },
+    {
+      "id": "christmas_slay",
+      "title": "Christmas Slay: Santa's Nightmare Before Christmas",
+      "roku_channel_id": "896247",
+      "store_url": "https://channelstore.roku.com/details/e40681dcb9130636ef2eaca0e5abb3a9:4427a4bfa8c5d89d2b2997eaf92fcbaf/christmas-slay-nightmare",
+      "status": "live",
+      "image": "images/promo/christmas_slay/christmas_slay_title.jpg",
+      "thumb": "images/promo/christmas_slay/christmas_slay_title_thumb.jpg",
+      "qr": "images/promo/christmas_slay/christmas_slay_qr.png",
+      "audience": [
+        "general"
+      ],
+      "mature": false,
+      "tags": [
+        "christmas",
+        "shooter"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "anim": "images/promo/christmas_slay/christmas_slay_title_anim.gif",
+      "anim_mp4": "images/promo/christmas_slay/christmas_slay_title_anim.mp4",
+      "intro": "images/promo/christmas_slay/christmas_slay_intro_zoom.mp4"
+    },
+    {
+      "id": "christmas_tree_lighting",
+      "title": "Christmas Tree Lighting: Follow the Lights Game",
+      "roku_channel_id": "896028",
+      "store_url": "https://channelstore.roku.com/details/c988edee82042e5c21af766419a93080:1e8942486c24ac4428fb1f30cc980211/christmas-tree-lighting",
+      "status": "live",
+      "image": "images/promo/christmas_tree_lighting/christmas_tree_lighting_title.jpg",
+      "thumb": "images/promo/christmas_tree_lighting/christmas_tree_lighting_title_thumb.jpg",
+      "qr": "images/promo/christmas_tree_lighting/christmas_tree_lighting_qr.png",
+      "audience": [
+        "general"
+      ],
+      "mature": false,
+      "tags": [
+        "christmas",
+        "memory"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "intro": "images/promo/christmas_tree_lighting/christmas_tree_lighting_intro_zoom.mp4"
+    },
+    {
+      "id": "close_encounter",
+      "title": "Close Encounters",
+      "roku_channel_id": "895986",
+      "store_url": "https://channelstore.roku.com/details/ef4df1bb591e6965b36aed39888c5f5b:bd4ddc442f4eff5658718a295881d812/close-encounter",
+      "status": "live",
+      "image": "images/promo/close_encounter/close_encounter_title.jpg",
+      "thumb": "images/promo/close_encounter/close_encounter_title_thumb.jpg",
+      "qr": "images/promo/close_encounter/close_encounter_qr.png",
+      "audience": [
+        "general"
+      ],
+      "mature": false,
+      "tags": [
+        "aliens",
+        "memory",
+        "music"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "anim": "images/promo/close_encounter/close_encounter_title_anim.gif",
+      "anim_mp4": "images/promo/close_encounter/close_encounter_title_anim.mp4",
+      "intro": "images/promo/close_encounter/close_encounter_intro_zoom.mp4"
+    },
+    {
+      "id": "emerald_tablet_tarot",
+      "title": "Emerald Tablet Tarot",
+      "roku_channel_id": "897876",
+      "store_url": "https://channelstore.roku.com/details/90911755d567c195bc4def45e6e0a004:e8a85d7f6899afdf76687466389d00a9/emerald-tablet-tarot",
+      "status": "live",
+      "image": "images/promo/emerald_tablet_tarot/emerald_tablet_tarot_title.jpg",
+      "thumb": "images/promo/emerald_tablet_tarot/emerald_tablet_tarot_title_thumb.jpg",
+      "qr": "images/promo/emerald_tablet_tarot/emerald_tablet_tarot_qr.png",
+      "audience": [
+        "general"
+      ],
+      "mature": false,
+      "tags": [
+        "tarot",
+        "fortune"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "anim": "images/promo/emerald_tablet_tarot/emerald_tablet_tarot_title_anim.gif",
+      "anim_mp4": "images/promo/emerald_tablet_tarot/emerald_tablet_tarot_title_anim.mp4",
+      "intro": "images/promo/emerald_tablet_tarot/emerald_tablet_tarot_intro_zoom.mp4"
+    },
+    {
+      "id": "mick_jabbier_knock_out",
+      "title": "Mick Jabber's Knock Out",
+      "roku_channel_id": "897138",
+      "store_url": "https://channelstore.roku.com/details/68de0c9b559b30c05d8f0d3e16a5a7a8:fb5cc0a590b45d40b7206cc04d47cfbb/mick-jabbers-knock-out",
+      "status": "live",
+      "image": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title.jpg",
+      "thumb": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title_thumb.jpg",
+      "qr": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_qr.png",
+      "audience": [
+        "general"
+      ],
+      "mature": false,
+      "tags": [
+        "boxing",
+        "sports"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "anim": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title_anim.gif",
+      "anim_mp4": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title_anim.mp4",
+      "intro": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_intro_zoom.mp4"
+    },
+    {
+      "id": "skyfighter_6_earths_avenger",
+      "title": "Skyfighter 6: Earth's Avenger",
+      "roku_channel_id": "896668",
+      "store_url": "https://channelstore.roku.com/details/0f6a3b3f941a42e9707cc22b1fb2ad5d:4a4a2a3fe96a47695f36a5cf7a0d0d88/earths-avenger-skyfighter-6",
+      "status": "live",
+      "image": "images/promo/skyfighter_6_earths_avenger/skyfighter_6_earths_avenger_title.jpg",
+      "thumb": "images/promo/skyfighter_6_earths_avenger/skyfighter_6_earths_avenger_title_thumb.jpg",
+      "qr": "images/promo/skyfighter_6_earths_avenger/skyfighter_6_earths_avenger_qr.png",
+      "audience": [
+        "general"
+      ],
+      "mature": false,
+      "tags": [
+        "aliens",
+        "shooter"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "anim": "images/promo/skyfighter_6_earths_avenger/skyfighter_6_earths_avenger_title_anim.gif",
+      "anim_mp4": "images/promo/skyfighter_6_earths_avenger/skyfighter_6_earths_avenger_title_anim.mp4",
+      "intro": "images/promo/skyfighter_6_earths_avenger/skyfighter_6_earths_avenger_intro_zoom.mp4"
+    },
+    {
+      "id": "gravebusters",
+      "title": "Gravebusters",
+      "roku_channel_id": "897754",
+      "store_url": "https://channelstore.roku.com/details/084d44ef89d0e9e677046548d4ffd1ec:19b880f69a3cf216ab00959451980b89/gravebusters",
+      "status": "live",
+      "image": "images/promo/gravebusters/gravebusters_title.jpg",
+      "thumb": "images/promo/gravebusters/gravebusters_title_thumb.jpg",
+      "qr": "images/promo/gravebusters/gravebusters_qr.png",
+      "audience": [
+        "kids",
+        "big_kids",
+        "general"
+      ],
+      "mature": false,
+      "tags": [
+        "ghosts",
+        "shooter"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "anim": "images/promo/gravebusters/gravebusters_title_anim.gif",
+      "anim_mp4": "images/promo/gravebusters/gravebusters_title_anim.mp4",
+      "intro": "images/promo/gravebusters/gravebusters_intro_zoom.mp4"
+    },
+    {
+      "id": "mask_mayhem",
+      "title": "Mask Mayhem",
+      "roku_channel_id": "896970",
+      "store_url": "https://channelstore.roku.com/details/a36dae3c6f884acd30e3f34a7f9c2640:8c50eeb7869810c196403ea2837e9cae/mask-mayhem",
+      "status": "live",
+      "image": "images/promo/mask_mayhem/mask_mayhem_title.jpg",
+      "thumb": "images/promo/mask_mayhem/mask_mayhem_title_thumb.jpg",
+      "qr": "images/promo/mask_mayhem/mask_mayhem_qr.png",
+      "audience": [
+        "kids",
+        "big_kids",
+        "general"
+      ],
+      "mature": false,
+      "tags": [
+        "action",
+        "heroes"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "anim": "images/promo/mask_mayhem/mask_mayhem_title_anim.gif",
+      "anim_mp4": "images/promo/mask_mayhem/mask_mayhem_title_anim.mp4",
+      "intro": "images/promo/mask_mayhem/mask_mayhem_intro_zoom.mp4"
+    },
+    {
+      "id": "paper_route",
+      "title": "Paper Route: Roku TV Edition",
+      "roku_channel_id": "896843",
+      "store_url": "https://channelstore.roku.com/details/0df404a89382d2f00d985c5faa4a4fe9:403be294e4329d4a88fcd1d4b651ec3d/paper-route",
+      "status": "live",
+      "image": "images/promo/paper_route/paper_route_title.jpg",
+      "thumb": "images/promo/paper_route/paper_route_title_thumb.jpg",
+      "qr": "images/promo/paper_route/paper_route_qr.png",
+      "audience": [
+        "kids",
+        "big_kids",
+        "general"
+      ],
+      "mature": false,
+      "tags": [
+        "retro",
+        "arcade"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "anim": "images/promo/paper_route/paper_route_title_anim.gif",
+      "anim_mp4": "images/promo/paper_route/paper_route_title_anim.mp4",
+      "intro": "images/promo/paper_route/paper_route_intro_zoom.mp4"
+    },
+    {
+      "id": "rampage_kaiju",
+      "title": "Rampage Kaiju",
+      "roku_channel_id": "896692",
+      "store_url": "https://channelstore.roku.com/details/4dfaf8ae2e11dbe6b33940948db10df2:f917bad9f017202b865a387e40d61c72/rampage-kaiju",
+      "status": "live",
+      "image": "images/promo/rampage_kaiju/rampage_kaiju_title.jpg",
+      "thumb": "images/promo/rampage_kaiju/rampage_kaiju_title_thumb.jpg",
+      "qr": "images/promo/rampage_kaiju/rampage_kaiju_qr.png",
+      "audience": [
+        "kids",
+        "big_kids",
+        "general"
+      ],
+      "mature": false,
+      "tags": [
+        "monsters",
+        "arcade"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "anim": "images/promo/rampage_kaiju/rampage_kaiju_title_anim.gif",
+      "anim_mp4": "images/promo/rampage_kaiju/rampage_kaiju_title_anim.mp4",
+      "intro": "images/promo/rampage_kaiju/rampage_kaiju_intro_zoom.mp4"
+    },
+    {
+      "id": "first_responder_rush",
+      "title": "First Responder Rush",
+      "roku_channel_id": "896575",
+      "store_url": "https://channelstore.roku.com/details/3aca61e080d1d7905a11b8c90daffa39:8118b3396e0a37b7f89fb35ab5285b6c/first-responder-rush",
+      "status": "live",
+      "image": "images/promo/first_responder_rush/first_responder_rush_title.jpg",
+      "thumb": "images/promo/first_responder_rush/first_responder_rush_title_thumb.jpg",
+      "qr": "images/promo/first_responder_rush/first_responder_rush_qr.png",
+      "audience": [
+        "kids",
+        "big_kids"
+      ],
+      "mature": false,
+      "tags": [
+        "heroes",
+        "vehicles"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "anim": "images/promo/first_responder_rush/first_responder_rush_title_anim.gif",
+      "anim_mp4": "images/promo/first_responder_rush/first_responder_rush_title_anim.mp4",
+      "intro": "images/promo/first_responder_rush/first_responder_rush_intro_zoom.mp4"
+    },
+    {
+      "id": "battle_axes_christmas",
+      "title": "Battle Axes: Kringle vs Krampus",
+      "roku_channel_id": "897919",
+      "store_url": "https://channelstore.roku.com/details/f03e6e3c5fac84607cbf54e1dbfb6077:ec4853670e17a14c0bf101b139ad83be/christmas-battle-axes",
+      "status": "live",
+      "image": "images/promo/battle_axes_christmas/battle_axes_christmas_title.jpg",
+      "thumb": "images/promo/battle_axes_christmas/battle_axes_christmas_title_thumb.jpg",
+      "qr": "images/promo/battle_axes_christmas/battle_axes_christmas_qr.png",
+      "audience": [
+        "general"
+      ],
+      "mature": false,
+      "tags": [
+        "rhythm",
+        "christmas",
+        "music-game"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "anim": "images/promo/battle_axes_christmas/battle_axes_christmas_title_anim.gif",
+      "anim_mp4": "images/promo/battle_axes_christmas/battle_axes_christmas_title_anim.mp4",
+      "intro": "images/promo/battle_axes_christmas/battle_axes_christmas_intro_zoom.mp4"
+    },
+    {
+      "id": "hanukkah_menorah_lighting",
+      "title": "Hanukkah Menorah Lighting",
+      "roku_channel_id": "895965",
+      "store_url": "https://channelstore.roku.com/details/453bb5df5803acb598f2032e79065fbb:7b4c3381c1565bbd5b7498c9212c3b34/hanukkah-menorah-lighting",
+      "status": "live",
+      "image": "images/promo/hanukkah_menorah_lighting/hanukkah_menorah_lighting_title.jpg",
+      "thumb": "images/promo/hanukkah_menorah_lighting/hanukkah_menorah_lighting_title_thumb.jpg",
+      "qr": "images/promo/hanukkah_menorah_lighting/hanukkah_menorah_lighting_qr.png",
+      "audience": [
+        "general"
+      ],
+      "mature": false,
+      "tags": [
+        "hanukkah",
+        "holiday"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [
+        "shabbat_shalom"
+      ],
+      "faith": "jewish",
+      "denomination": [
+        "all"
+      ],
+      "anim": "images/promo/hanukkah_menorah_lighting/hanukkah_menorah_lighting_title_anim.gif",
+      "anim_mp4": "images/promo/hanukkah_menorah_lighting/hanukkah_menorah_lighting_title_anim.mp4",
+      "intro": "images/promo/hanukkah_menorah_lighting/hanukkah_menorah_lighting_intro_zoom.mp4"
+    },
+    {
+      "id": "raptor_rampage",
+      "title": "Raptor Rampage: Ranger Jose",
+      "roku_channel_id": "896636",
+      "store_url": "https://channelstore.roku.com/details/eeb52b92632925f2c6101c507702663e:0b0a856e5ecfa320c27fe95a7c4d6222/raptor-rampage-ranger-jose",
+      "status": "live",
+      "image": "images/promo/raptor_rampage/raptor_rampage_title.jpg",
+      "thumb": "images/promo/raptor_rampage/raptor_rampage_title_thumb.jpg",
+      "qr": "images/promo/raptor_rampage/raptor_rampage_qr.png",
+      "audience": [
+        "kids",
+        "big_kids",
+        "general"
+      ],
+      "mature": false,
+      "tags": [
+        "dinosaurs",
+        "driving"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": false,
+      "hide_in": [],
+      "only_in": []
+    },
+    {
+      "id": "shabbat_shalom",
+      "title": "Shabbat Shalom: Candles, Blessings & Kiddush",
+      "roku_channel_id": "",
+      "store_url": "",
+      "status": "coming_soon",
+      "image": "images/promo/shabbat_shalom/shabbat_shalom_title.jpg",
+      "thumb": "images/promo/shabbat_shalom/shabbat_shalom_title_thumb.jpg",
+      "qr": "",
+      "audience": [
+        "kids",
+        "big_kids",
+        "general"
+      ],
+      "mature": false,
+      "tags": [
+        "holiday",
+        "family"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [
+        "hanukkah_menorah_lighting"
+      ],
+      "faith": "jewish",
+      "denomination": [
+        "all"
+      ],
+      "intro": "images/promo/shabbat_shalom/shabbat_shalom_intro_zoom.mp4"
+    },
+    {
+      "id": "dicebound",
+      "title": "Dicebound: RPG Dice Vault",
+      "roku_channel_id": "",
+      "store_url": "",
+      "status": "coming_soon",
+      "image": "images/promo/dicebound/dicebound_title.jpg",
+      "thumb": "images/promo/dicebound/dicebound_title_thumb.jpg",
+      "qr": "",
+      "audience": [
+        "big_kids",
+        "general"
+      ],
+      "mature": false,
+      "tags": [
+        "rpg",
+        "dice",
+        "tabletop"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "intro": "images/promo/dicebound/dicebound_intro_zoom.mp4"
+    },
+    {
+      "id": "snake_nebro_grows",
+      "title": "Snake: Nebro Grows – Play & Learn",
+      "roku_channel_id": "",
+      "store_url": "",
+      "status": "coming_soon",
+      "image": "images/promo/snake_nebro_grows/snake_nebro_grows_title.jpg",
+      "thumb": "images/promo/snake_nebro_grows/snake_nebro_grows_title_thumb.jpg",
+      "qr": "",
+      "audience": [
+        "kids",
+        "big_kids"
+      ],
+      "mature": false,
+      "tags": [
+        "snake",
+        "learning",
+        "arcade"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "anim": "images/promo/snake_nebro_grows/snake_nebro_grows_title_anim.gif",
+      "anim_mp4": "images/promo/snake_nebro_grows/snake_nebro_grows_title_anim.mp4",
+      "intro": "images/promo/snake_nebro_grows/snake_nebro_grows_intro_zoom.mp4"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Let any of your apps or websites (on any domain) load files from this library.
+/*
+  Access-Control-Allow-Origin: *
+
+# Lists change often: always check for a fresh copy.
+/*.json
+  Cache-Control: public, max-age=0, must-revalidate

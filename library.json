@@ -1,0 +1,5391 @@
+{
+ "version": 1,
+ "updated": "2026-12-04",
+ "items": [
+  {
+   "id": "lullabye_rock",
+   "type": "music",
+   "title": "Lullabye Rock",
+   "file": "music/lullabye_rock.mp3",
+   "duration_sec": 164,
+   "bpm": 82.0,
+   "tags": [
+    "kids",
+    "petrock",
+    "petrock-easy",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "audience": [
+    "toddler",
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "calm",
+   "explicit": false
+  },
+  {
+   "id": "home_on_the_range",
+   "type": "music",
+   "title": "Home on the Range",
+   "file": "music/home_on_the_range.mp3",
+   "duration_sec": 146,
+   "bpm": 90.7,
+   "tags": [
+    "kids",
+    "petrock",
+    "petrock-easy",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "audience": [
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "medium",
+   "explicit": false
+  },
+  {
+   "id": "let_your_ears_hang",
+   "type": "music",
+   "title": "Let Your Ears Hang",
+   "file": "music/let_your_ears_hang.mp3",
+   "duration_sec": 151,
+   "bpm": 87.6,
+   "tags": [
+    "kids",
+    "petrock",
+    "petrock-easy",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "audience": [
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "medium",
+   "explicit": false
+  },
+  {
+   "id": "rock_candy_mountain",
+   "type": "music",
+   "title": "Rock Candy Mountain",
+   "file": "music/rock_candy_mountain.mp3",
+   "duration_sec": 170,
+   "bpm": 78.3,
+   "tags": [
+    "kids",
+    "petrock",
+    "petrock-easy",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "audience": [
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "medium",
+   "explicit": false
+  },
+  {
+   "id": "feelin_froggie",
+   "type": "music",
+   "title": "Feelin' Froggie",
+   "file": "music/feelin_froggie.mp3",
+   "duration_sec": 146,
+   "bpm": 89.9,
+   "tags": [
+    "kids",
+    "petrock",
+    "petrock-easy",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "audience": [
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "medium",
+   "explicit": false
+  },
+  {
+   "id": "hush_little_baby",
+   "type": "music",
+   "title": "Hush Little Baby",
+   "file": "music/hush_little_baby.mp3",
+   "duration_sec": 65,
+   "bpm": 97.5,
+   "tags": [
+    "kids",
+    "petrock",
+    "petrock-easy",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "audience": [
+    "toddler",
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "calm",
+   "explicit": false
+  },
+  {
+   "id": "little_lamb",
+   "type": "music",
+   "title": "Little Lamb",
+   "file": "music/little_lamb.mp3",
+   "duration_sec": 148,
+   "bpm": 94.0,
+   "tags": [
+    "kids",
+    "petrock",
+    "petrock-medium",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "audience": [
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "medium",
+   "explicit": false
+  },
+  {
+   "id": "til_that_weasel_went_pop",
+   "type": "music",
+   "title": "'Til That Weasel Went Pop",
+   "file": "music/til_that_weasel_went_pop.mp3",
+   "duration_sec": 110,
+   "bpm": 95.7,
+   "tags": [
+    "kids",
+    "petrock",
+    "petrock-medium",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "audience": [
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "medium",
+   "explicit": false
+  },
+  {
+   "id": "mary_mack",
+   "type": "music",
+   "title": "Mary Mack",
+   "file": "music/mary_mack.mp3",
+   "duration_sec": 147,
+   "bpm": 97.5,
+   "tags": [
+    "kids",
+    "petrock",
+    "petrock-medium",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "audience": [
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "medium",
+   "explicit": false
+  },
+  {
+   "id": "red_river_valley",
+   "type": "music",
+   "title": "Red River Valley",
+   "file": "music/red_river_valley.mp3",
+   "duration_sec": 150,
+   "bpm": 120.2,
+   "tags": [
+    "kids",
+    "petrock",
+    "petrock-medium",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "audience": [
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "upbeat",
+   "explicit": false
+  },
+  {
+   "id": "tumbled_walls_of_jericho",
+   "type": "music",
+   "title": "Tumbled Walls of Jericho",
+   "file": "music/tumbled_walls_of_jericho.mp3",
+   "duration_sec": 146,
+   "bpm": 120.2,
+   "tags": [
+    "kids",
+    "petrock",
+    "petrock-medium",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "audience": [
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "upbeat",
+   "explicit": false
+  },
+  {
+   "id": "pomp_and_circumstance",
+   "type": "music",
+   "title": "Pomp and Circumstance",
+   "file": "music/pomp_and_circumstance.mp3",
+   "duration_sec": 150,
+   "bpm": 132.5,
+   "tags": [
+    "kids",
+    "petrock",
+    "petrock-hard",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "audience": [
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "upbeat",
+   "explicit": false
+  },
+  {
+   "id": "turkey_in_the_straw",
+   "type": "music",
+   "title": "Turkey in the Straw",
+   "file": "music/turkey_in_the_straw.mp3",
+   "duration_sec": 160,
+   "bpm": 110.0,
+   "tags": [
+    "kids",
+    "petrock",
+    "petrock-hard",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "audience": [
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "upbeat",
+   "explicit": false
+  },
+  {
+   "id": "shady_grove",
+   "type": "music",
+   "title": "Shady Grove",
+   "file": "music/shady_grove.mp3",
+   "duration_sec": 153,
+   "bpm": 103.4,
+   "tags": [
+    "kids",
+    "petrock",
+    "petrock-hard",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "audience": [
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "medium",
+   "explicit": false
+  },
+  {
+   "id": "we_jump_again",
+   "type": "music",
+   "title": "We Jump Again",
+   "file": "music/we_jump_again.mp3",
+   "duration_sec": 141,
+   "bpm": 123.0,
+   "tags": [
+    "kids",
+    "petrock",
+    "petrock-hard",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "audience": [
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "upbeat",
+   "explicit": false
+  },
+  {
+   "id": "rainy_march",
+   "type": "music",
+   "title": "Rainy March",
+   "file": "music/rainy_march.mp3",
+   "duration_sec": 217,
+   "bpm": 120.2,
+   "tags": [
+    "kids",
+    "petrock",
+    "petrock-hard",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "audience": [
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "upbeat",
+   "explicit": false
+  },
+  {
+   "id": "big_brat_energy",
+   "type": "music",
+   "title": "Big Brat Energy",
+   "file": "music/big_brat_energy.mp3",
+   "duration_sec": 183,
+   "bpm": 116,
+   "audience": [
+    "toddler"
+   ],
+   "genre": [
+    "toddler"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "toddler",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "car_seat_dj",
+   "type": "music",
+   "title": "Car Seat DJ",
+   "file": "music/car_seat_dj.mp3",
+   "duration_sec": 147,
+   "bpm": 104,
+   "audience": [
+    "toddler"
+   ],
+   "genre": [
+    "toddler"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "toddler",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "cereal_killa",
+   "type": "music",
+   "title": "Cereal Killa",
+   "file": "music/cereal_killa.mp3",
+   "duration_sec": 164,
+   "bpm": 93,
+   "audience": [
+    "toddler"
+   ],
+   "genre": [
+    "toddler"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "toddler",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "circ_us",
+   "type": "music",
+   "title": "Circ Us",
+   "file": "music/circ_us.mp3",
+   "duration_sec": 147,
+   "bpm": 138,
+   "audience": [
+    "toddler"
+   ],
+   "genre": [
+    "toddler"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "toddler",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "clap_and_roar",
+   "type": "music",
+   "title": "Clap and Roar",
+   "file": "music/clap_and_roar.mp3",
+   "duration_sec": 195,
+   "bpm": 112,
+   "audience": [
+    "toddler"
+   ],
+   "genre": [
+    "toddler"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "toddler",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "cooties",
+   "type": "music",
+   "title": "Cooties",
+   "file": "music/cooties.mp3",
+   "duration_sec": 171,
+   "bpm": 99,
+   "audience": [
+    "toddler"
+   ],
+   "genre": [
+    "toddler"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "toddler",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "giants_walked_here",
+   "type": "music",
+   "title": "Giants Walked Here",
+   "file": "music/giants_walked_here.mp3",
+   "duration_sec": 195,
+   "bpm": 126,
+   "audience": [
+    "toddler"
+   ],
+   "genre": [
+    "toddler"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "toddler",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "glazed",
+   "type": "music",
+   "title": "Glazed",
+   "file": "music/glazed.mp3",
+   "duration_sec": 160,
+   "bpm": 104,
+   "audience": [
+    "toddler"
+   ],
+   "genre": [
+    "toddler"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "toddler",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "grill_skillz",
+   "type": "music",
+   "title": "Grill Skillz",
+   "file": "music/grill_skillz.mp3",
+   "duration_sec": 239,
+   "bpm": 100,
+   "audience": [
+    "toddler"
+   ],
+   "genre": [
+    "toddler"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "toddler",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "inherited_crown",
+   "type": "music",
+   "title": "Inherited Crown",
+   "file": "music/inherited_crown.mp3",
+   "duration_sec": 192,
+   "bpm": 102,
+   "audience": [
+    "toddler"
+   ],
+   "genre": [
+    "toddler"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "toddler",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "lets_go_bro",
+   "type": "music",
+   "title": "Let's Go Bro",
+   "file": "music/lets_go_bro.mp3",
+   "duration_sec": 155,
+   "bpm": 120,
+   "audience": [
+    "toddler"
+   ],
+   "genre": [
+    "toddler"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "toddler",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "rainy_day_club",
+   "type": "music",
+   "title": "Rainy Day Club",
+   "file": "music/rainy_day_club.mp3",
+   "duration_sec": 215,
+   "bpm": 118,
+   "audience": [
+    "toddler"
+   ],
+   "genre": [
+    "toddler"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "toddler",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "snack_daddy",
+   "type": "music",
+   "title": "Snack Daddy",
+   "file": "music/snack_daddy.mp3",
+   "duration_sec": 188,
+   "bpm": 160,
+   "audience": [
+    "toddler"
+   ],
+   "genre": [
+    "toddler"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "toddler",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "stir_it_up",
+   "type": "music",
+   "title": "Stir It Up",
+   "file": "music/stir_it_up.mp3",
+   "duration_sec": 158,
+   "bpm": 115,
+   "audience": [
+    "toddler"
+   ],
+   "genre": [
+    "toddler"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "toddler",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "three_wheels_spinnin",
+   "type": "music",
+   "title": "Three Wheels Spinnin'",
+   "file": "music/three_wheels_spinnin.mp3",
+   "duration_sec": 151,
+   "bpm": 132,
+   "audience": [
+    "toddler"
+   ],
+   "genre": [
+    "toddler"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "toddler",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "tiny_throne",
+   "type": "music",
+   "title": "Tiny Throne",
+   "file": "music/tiny_throne.mp3",
+   "duration_sec": 173,
+   "bpm": 118,
+   "audience": [
+    "toddler"
+   ],
+   "genre": [
+    "toddler"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "toddler",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "too_awake",
+   "type": "music",
+   "title": "Too Awake",
+   "file": "music/too_awake.mp3",
+   "duration_sec": 184,
+   "bpm": 163,
+   "audience": [
+    "toddler"
+   ],
+   "genre": [
+    "toddler"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "toddler",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "lifes_joke",
+   "type": "music",
+   "title": "Life's Joke",
+   "file": "music/lifes_joke.mp3",
+   "duration_sec": 161,
+   "bpm": 110,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rock"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "rock",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "outside_the_box",
+   "type": "music",
+   "title": "Outside the Box",
+   "file": "music/outside_the_box.mp3",
+   "duration_sec": 155,
+   "bpm": 98,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rock"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "rock",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "paper_cage",
+   "type": "music",
+   "title": "Paper Cage",
+   "file": "music/paper_cage.mp3",
+   "duration_sec": 186,
+   "bpm": 98,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rock"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "rock",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "paper_chain",
+   "type": "music",
+   "title": "Paper Chain",
+   "file": "music/paper_chain.mp3",
+   "duration_sec": 180,
+   "bpm": 86,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rock"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "rock",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "paper_wall",
+   "type": "music",
+   "title": "Paper Wall",
+   "file": "music/paper_wall.mp3",
+   "duration_sec": 199,
+   "bpm": 130,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rock"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "rock",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "pocket_call",
+   "type": "music",
+   "title": "Pocket Call",
+   "file": "music/pocket_call.mp3",
+   "duration_sec": 180,
+   "bpm": 92,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rock"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "rock",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "3_am_ceiling_screening",
+   "type": "music",
+   "title": "3 AM Ceiling Screening",
+   "file": "music/3_am_ceiling_screening.mp3",
+   "duration_sec": 211,
+   "bpm": 146,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rock"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "rock",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "basement_alive",
+   "type": "music",
+   "title": "Basement Alive",
+   "file": "music/basement_alive.mp3",
+   "duration_sec": 169,
+   "bpm": 117,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rock"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "rock",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "bomb_the_hill",
+   "type": "music",
+   "title": "Bomb the Hill",
+   "file": "music/bomb_the_hill.mp3",
+   "duration_sec": 196,
+   "bpm": 145,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rock"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "rock",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "burn_it_down",
+   "type": "music",
+   "title": "Burn It Down",
+   "file": "music/burn_it_down.mp3",
+   "duration_sec": 181,
+   "bpm": 87,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rock"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "rock",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "dont_go_yet",
+   "type": "music",
+   "title": "Don't Go Yet",
+   "file": "music/dont_go_yet.mp3",
+   "duration_sec": 186,
+   "bpm": 128,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rock"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "rock",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "escape_at_dawn",
+   "type": "music",
+   "title": "Escape at Dawn",
+   "file": "music/escape_at_dawn.mp3",
+   "duration_sec": 130,
+   "bpm": 142,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rock"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "rock",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "from_ashes",
+   "type": "music",
+   "title": "From Ashes",
+   "file": "music/from_ashes.mp3",
+   "duration_sec": 201,
+   "bpm": 105,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rock"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "rock",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "kick_deck",
+   "type": "music",
+   "title": "Kick Deck",
+   "file": "music/kick_deck.mp3",
+   "duration_sec": 185,
+   "bpm": 96,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rock"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "rock",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "life_all_mapped_out",
+   "type": "music",
+   "title": "Life All Mapped Out",
+   "file": "music/life_all_mapped_out.mp3",
+   "duration_sec": 164,
+   "bpm": 95,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rock"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "rock",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "chain_breaker",
+   "type": "music",
+   "title": "Chain Breaker",
+   "file": "music/chain_breaker.mp3",
+   "duration_sec": 178,
+   "bpm": 97,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "country"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "country",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "cornfield_mud",
+   "type": "music",
+   "title": "Cornfield Mud",
+   "file": "music/cornfield_mud.mp3",
+   "duration_sec": 190,
+   "bpm": 96,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "country"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "country",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "half_broke",
+   "type": "music",
+   "title": "Half-Broke",
+   "file": "music/half_broke.mp3",
+   "duration_sec": 177,
+   "bpm": 106,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "country"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "country",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "life_in_a_miner",
+   "type": "music",
+   "title": "Life in a Miner",
+   "file": "music/life_in_a_miner.mp3",
+   "duration_sec": 209,
+   "bpm": 118,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "country"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "country",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "mason_jar",
+   "type": "music",
+   "title": "Mason Jar",
+   "file": "music/mason_jar.mp3",
+   "duration_sec": 204,
+   "bpm": 85,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "country"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "country",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "mud_and_bone",
+   "type": "music",
+   "title": "Mud and Bone",
+   "file": "music/mud_and_bone.mp3",
+   "duration_sec": 236,
+   "bpm": 130,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "country"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "country",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "neon_halo",
+   "type": "music",
+   "title": "Neon Halo",
+   "file": "music/neon_halo.mp3",
+   "duration_sec": 197,
+   "bpm": 104,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "country"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "country",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "salt_air",
+   "type": "music",
+   "title": "Salt Air",
+   "file": "music/salt_air.mp3",
+   "duration_sec": 209,
+   "bpm": 105,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "country"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "country",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "suitcase_by_the_door",
+   "type": "music",
+   "title": "Suitcase by the Door",
+   "file": "music/suitcase_by_the_door.mp3",
+   "duration_sec": 188,
+   "bpm": 85,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "country"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "country",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "tick_by_tick",
+   "type": "music",
+   "title": "Tick by Tick",
+   "file": "music/tick_by_tick.mp3",
+   "duration_sec": 293,
+   "bpm": 101,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "country"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "country",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "blindfolded",
+   "type": "music",
+   "title": "Blindfolded",
+   "file": "music/blindfolded.mp3",
+   "duration_sec": 169,
+   "bpm": 115,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rnb"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "rnb",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "forgive_me",
+   "type": "music",
+   "title": "Forgive Me",
+   "file": "music/forgive_me.mp3",
+   "duration_sec": 228,
+   "bpm": 94,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rnb"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "rnb",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "grey_sky_truth",
+   "type": "music",
+   "title": "Grey Sky Truth",
+   "file": "music/grey_sky_truth.mp3",
+   "duration_sec": 236,
+   "bpm": 83,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rnb"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "rnb",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "ikmw",
+   "type": "music",
+   "title": "IKMW",
+   "file": "music/ikmw.mp3",
+   "duration_sec": 214,
+   "bpm": 118,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rnb"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "rnb",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "midnight_cruise",
+   "type": "music",
+   "title": "Midnight Cruise",
+   "file": "music/midnight_cruise.mp3",
+   "duration_sec": 198,
+   "bpm": 117,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rnb"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "rnb",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "mixed_signals",
+   "type": "music",
+   "title": "Mixed Signals",
+   "file": "music/mixed_signals.mp3",
+   "duration_sec": 202,
+   "bpm": 124,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rnb"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "rnb",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "my_own_sweet_company",
+   "type": "music",
+   "title": "My Own Sweet Company",
+   "file": "music/my_own_sweet_company.mp3",
+   "duration_sec": 180,
+   "bpm": 89,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rnb"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "rnb",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "sharp_edge",
+   "type": "music",
+   "title": "Sharp Edge",
+   "file": "music/sharp_edge.mp3",
+   "duration_sec": 210,
+   "bpm": 112,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rnb"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "rnb",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "static_boy",
+   "type": "music",
+   "title": "Static Boy",
+   "file": "music/static_boy.mp3",
+   "duration_sec": 201,
+   "bpm": 90,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rnb"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "rnb",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "velvet_walls",
+   "type": "music",
+   "title": "Velvet Walls",
+   "file": "music/velvet_walls.mp3",
+   "duration_sec": 159,
+   "bpm": 125,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rnb"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "rnb",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "zip_me_up",
+   "type": "music",
+   "title": "Zip Me Up",
+   "file": "music/zip_me_up.mp3",
+   "duration_sec": 189,
+   "bpm": 108,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rnb"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "rnb",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "cinderclap_live",
+   "type": "music",
+   "title": "Cinderclap (Live at Rock the Kennel)",
+   "file": "music/cinderclap_live.mp3",
+   "duration_sec": 177,
+   "bpm": 86,
+   "audience": [
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "live",
+    "rock-the-kennel",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "version": "live",
+   "live_event": "Rock the Kennel"
+  },
+  {
+   "id": "fallen_bridges",
+   "type": "music",
+   "title": "Fallen Bridges",
+   "file": "music/fallen_bridges.mp3",
+   "duration_sec": 151,
+   "bpm": 95,
+   "audience": [
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "version": "studio"
+  },
+  {
+   "id": "fallen_bridges_live",
+   "type": "music",
+   "title": "Fallen Bridges (Live at Rock the Kennel)",
+   "file": "music/fallen_bridges_live.mp3",
+   "duration_sec": 145,
+   "bpm": 94,
+   "audience": [
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "live",
+    "rock-the-kennel",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "version": "live",
+   "live_event": "Rock the Kennel",
+   "version_of": "fallen_bridges"
+  },
+  {
+   "id": "mary_had_a_little_lamb_live",
+   "type": "music",
+   "title": "Mary Had a Little Lamb (Live at Rock the Kennel)",
+   "file": "music/mary_had_a_little_lamb_live.mp3",
+   "duration_sec": 156,
+   "bpm": 97,
+   "audience": [
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "live",
+    "rock-the-kennel",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "version": "live",
+   "live_event": "Rock the Kennel"
+  },
+  {
+   "id": "paper_crown_live",
+   "type": "music",
+   "title": "Paper Crown (Live at Rock the Kennel)",
+   "file": "music/paper_crown_live.mp3",
+   "duration_sec": 175,
+   "bpm": 89,
+   "audience": [
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "live",
+    "rock-the-kennel",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "version": "live",
+   "live_event": "Rock the Kennel"
+  },
+  {
+   "id": "pop_goes_the_weasel_live",
+   "type": "music",
+   "title": "Pop Goes the Weasel (Live at Rock the Kennel)",
+   "file": "music/pop_goes_the_weasel_live.mp3",
+   "duration_sec": 150,
+   "bpm": 100,
+   "audience": [
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "tags": [
+    "live",
+    "rock-the-kennel",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "version": "live",
+   "live_event": "Rock the Kennel"
+  },
+  {
+   "id": "turkey_in_the_straw_live",
+   "type": "music",
+   "title": "Turkey in the Straw (Live at Rock the Kennel)",
+   "file": "music/turkey_in_the_straw_live.mp3",
+   "duration_sec": 163,
+   "bpm": 155,
+   "audience": [
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "tags": [
+    "live",
+    "rock-the-kennel",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "version": "live",
+   "live_event": "Rock the Kennel",
+   "version_of": "turkey_in_the_straw"
+  },
+  {
+   "id": "dawn_revisited",
+   "type": "music",
+   "title": "Dawn Revisited",
+   "file": "music/dawn_revisited.mp3",
+   "duration_sec": 189,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "genre": [
+    "ambient"
+   ],
+   "mood": "calm",
+   "explicit": false,
+   "tags": [
+    "ambient",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "deep_whispers",
+   "type": "music",
+   "title": "Deep Whispers",
+   "file": "music/deep_whispers.mp3",
+   "duration_sec": 201,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "genre": [
+    "ambient"
+   ],
+   "mood": "calm",
+   "explicit": false,
+   "tags": [
+    "ambient",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "drifting_tides",
+   "type": "music",
+   "title": "Drifting Tides",
+   "file": "music/drifting_tides.mp3",
+   "duration_sec": 156,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "genre": [
+    "ambient"
+   ],
+   "mood": "calm",
+   "explicit": false,
+   "tags": [
+    "ambient",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "forehead_kiss",
+   "type": "music",
+   "title": "Forehead Kiss",
+   "file": "music/forehead_kiss.mp3",
+   "duration_sec": 195,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "genre": [
+    "ambient"
+   ],
+   "mood": "calm",
+   "explicit": false,
+   "tags": [
+    "ambient",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "heartbeat",
+   "type": "music",
+   "title": "Heartbeat",
+   "file": "music/heartbeat.mp3",
+   "duration_sec": 212,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "genre": [
+    "ambient"
+   ],
+   "mood": "calm",
+   "explicit": false,
+   "tags": [
+    "ambient",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "hushed_dawn",
+   "type": "music",
+   "title": "Hushed Dawn",
+   "file": "music/hushed_dawn.mp3",
+   "duration_sec": 198,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "genre": [
+    "ambient"
+   ],
+   "mood": "calm",
+   "explicit": false,
+   "tags": [
+    "ambient",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "soft_breeze",
+   "type": "music",
+   "title": "Soft Breeze",
+   "file": "music/soft_breeze.mp3",
+   "duration_sec": 201,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "genre": [
+    "ambient"
+   ],
+   "mood": "calm",
+   "explicit": false,
+   "tags": [
+    "ambient",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "warm_and_safe",
+   "type": "music",
+   "title": "Warm and Safe",
+   "file": "music/warm_and_safe.mp3",
+   "duration_sec": 224,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "genre": [
+    "ambient"
+   ],
+   "mood": "calm",
+   "explicit": false,
+   "tags": [
+    "ambient",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "waters_warm",
+   "type": "music",
+   "title": "Waters Warm",
+   "file": "music/waters_warm.mp3",
+   "duration_sec": 198,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "genre": [
+    "ambient"
+   ],
+   "mood": "calm",
+   "explicit": false,
+   "tags": [
+    "ambient",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "wind_and_sun",
+   "type": "music",
+   "title": "Wind and Sun",
+   "file": "music/wind_and_sun.mp3",
+   "duration_sec": 208,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "genre": [
+    "ambient"
+   ],
+   "mood": "calm",
+   "explicit": false,
+   "tags": [
+    "ambient",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "candy_ring",
+   "type": "music",
+   "title": "Candy Ring",
+   "file": "music/candy_ring.mp3",
+   "duration_sec": 155,
+   "bpm": 87,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "genre": [
+    "lofi"
+   ],
+   "mood": "calm",
+   "explicit": false,
+   "tags": [
+    "lofi",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "chill",
+   "type": "music",
+   "title": "Chill",
+   "file": "music/chill.mp3",
+   "duration_sec": 171,
+   "bpm": 80,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "genre": [
+    "lofi"
+   ],
+   "mood": "calm",
+   "explicit": false,
+   "tags": [
+    "lofi",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "dust_in_a_lightbeam",
+   "type": "music",
+   "title": "Dust in a Lightbeam",
+   "file": "music/dust_in_a_lightbeam.mp3",
+   "duration_sec": 189,
+   "bpm": 90,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "genre": [
+    "lofi"
+   ],
+   "mood": "calm",
+   "explicit": false,
+   "tags": [
+    "lofi",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "dusty_focus",
+   "type": "music",
+   "title": "Dusty Focus",
+   "file": "music/dusty_focus.mp3",
+   "duration_sec": 152,
+   "bpm": 89,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "genre": [
+    "lofi"
+   ],
+   "mood": "calm",
+   "explicit": false,
+   "tags": [
+    "lofi",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "groove_4_me",
+   "type": "music",
+   "title": "Groove 4 Me",
+   "file": "music/groove_4_me.mp3",
+   "duration_sec": 173,
+   "bpm": 91,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "genre": [
+    "lofi"
+   ],
+   "mood": "calm",
+   "explicit": false,
+   "tags": [
+    "lofi",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "hit_the_books",
+   "type": "music",
+   "title": "Hit the Books",
+   "file": "music/hit_the_books.mp3",
+   "duration_sec": 174,
+   "bpm": 78,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "genre": [
+    "lofi"
+   ],
+   "mood": "calm",
+   "explicit": false,
+   "tags": [
+    "lofi",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "jazz_hands",
+   "type": "music",
+   "title": "Jazz Hands",
+   "file": "music/jazz_hands.mp3",
+   "duration_sec": 160,
+   "bpm": 77,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "genre": [
+    "lofi"
+   ],
+   "mood": "calm",
+   "explicit": false,
+   "tags": [
+    "lofi",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "plastic_soul",
+   "type": "music",
+   "title": "Plastic Soul",
+   "file": "music/plastic_soul.mp3",
+   "duration_sec": 159,
+   "bpm": 87,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "genre": [
+    "lofi"
+   ],
+   "mood": "calm",
+   "explicit": false,
+   "tags": [
+    "lofi",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "relax",
+   "type": "music",
+   "title": "Relax",
+   "file": "music/relax.mp3",
+   "duration_sec": 192,
+   "bpm": 80,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "genre": [
+    "lofi"
+   ],
+   "mood": "calm",
+   "explicit": false,
+   "tags": [
+    "lofi",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "step_back",
+   "type": "music",
+   "title": "Step Back",
+   "file": "music/step_back.mp3",
+   "duration_sec": 169,
+   "bpm": 88,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "genre": [
+    "lofi"
+   ],
+   "mood": "calm",
+   "explicit": false,
+   "tags": [
+    "lofi",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "string_along",
+   "type": "music",
+   "title": "String Along",
+   "file": "music/string_along.mp3",
+   "duration_sec": 158,
+   "bpm": 87,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "genre": [
+    "lofi"
+   ],
+   "mood": "calm",
+   "explicit": false,
+   "tags": [
+    "lofi",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "swirls_the_imagination",
+   "type": "music",
+   "title": "Swirls the Imagination",
+   "file": "music/swirls_the_imagination.mp3",
+   "duration_sec": 182,
+   "bpm": 90,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "genre": [
+    "lofi"
+   ],
+   "mood": "calm",
+   "explicit": false,
+   "tags": [
+    "lofi",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "kringle_rockin_christmas",
+   "type": "music",
+   "title": "Rockin' Christmas (Kringle)",
+   "file": "music/kringle_rockin_christmas.mp3",
+   "duration_sec": 202,
+   "bpm": 123,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "holiday"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "series": "battle_axes",
+   "edition": "kringle_vs_krampus",
+   "character": "kringle",
+   "song_id": "rockin_christmas",
+   "tags": [
+    "christmas",
+    "battle-axes",
+    "kringle-vs-krampus",
+    "kringle",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "versus_of": "krampus_rockin_christmas"
+  },
+  {
+   "id": "krampus_rockin_christmas",
+   "type": "music",
+   "title": "Rockin' Christmas (Krampus)",
+   "file": "music/krampus_rockin_christmas.mp3",
+   "duration_sec": 194,
+   "bpm": 100,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "holiday"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "series": "battle_axes",
+   "edition": "kringle_vs_krampus",
+   "character": "krampus",
+   "song_id": "rockin_christmas",
+   "tags": [
+    "christmas",
+    "battle-axes",
+    "kringle-vs-krampus",
+    "krampus",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "versus_of": "kringle_rockin_christmas"
+  },
+  {
+   "id": "kringle_rockin_christmas_solo",
+   "type": "music",
+   "title": "Rockin' Christmas (Solo) (Kringle)",
+   "file": "music/kringle_rockin_christmas_solo.mp3",
+   "duration_sec": 268,
+   "bpm": 162,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "holiday"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "series": "battle_axes",
+   "edition": "kringle_vs_krampus",
+   "character": "kringle",
+   "song_id": "rockin_christmas_solo",
+   "tags": [
+    "christmas",
+    "battle-axes",
+    "kringle-vs-krampus",
+    "kringle",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "versus_of": "krampus_rockin_christmas_solo"
+  },
+  {
+   "id": "krampus_rockin_christmas_solo",
+   "type": "music",
+   "title": "Rockin' Christmas (Solo) (Krampus)",
+   "file": "music/krampus_rockin_christmas_solo.mp3",
+   "duration_sec": 281,
+   "bpm": 135,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "holiday"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "series": "battle_axes",
+   "edition": "kringle_vs_krampus",
+   "character": "krampus",
+   "song_id": "rockin_christmas_solo",
+   "tags": [
+    "christmas",
+    "battle-axes",
+    "kringle-vs-krampus",
+    "krampus",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "versus_of": "kringle_rockin_christmas_solo"
+  },
+  {
+   "id": "kringle_the_christmas_ball",
+   "type": "music",
+   "title": "The Christmas Ball (Kringle)",
+   "file": "music/kringle_the_christmas_ball.mp3",
+   "duration_sec": 271,
+   "bpm": 156,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "holiday"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "series": "battle_axes",
+   "edition": "kringle_vs_krampus",
+   "character": "kringle",
+   "song_id": "the_christmas_ball",
+   "tags": [
+    "christmas",
+    "battle-axes",
+    "kringle-vs-krampus",
+    "kringle",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "versus_of": "krampus_the_christmas_ball"
+  },
+  {
+   "id": "krampus_the_christmas_ball",
+   "type": "music",
+   "title": "The Christmas Ball (Krampus)",
+   "file": "music/krampus_the_christmas_ball.mp3",
+   "duration_sec": 237,
+   "bpm": 147,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "holiday"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "series": "battle_axes",
+   "edition": "kringle_vs_krampus",
+   "character": "krampus",
+   "song_id": "the_christmas_ball",
+   "tags": [
+    "christmas",
+    "battle-axes",
+    "kringle-vs-krampus",
+    "krampus",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "versus_of": "kringle_the_christmas_ball"
+  },
+  {
+   "id": "kringle_william_stole_christmas",
+   "type": "music",
+   "title": "William Stole Christmas (Kringle)",
+   "file": "music/kringle_william_stole_christmas.mp3",
+   "duration_sec": 241,
+   "bpm": 90,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "holiday"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "series": "battle_axes",
+   "edition": "kringle_vs_krampus",
+   "character": "kringle",
+   "song_id": "william_stole_christmas",
+   "tags": [
+    "christmas",
+    "battle-axes",
+    "kringle-vs-krampus",
+    "kringle",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "versus_of": "krampus_william_stole_christmas"
+  },
+  {
+   "id": "krampus_william_stole_christmas",
+   "type": "music",
+   "title": "William Stole Christmas (Krampus)",
+   "file": "music/krampus_william_stole_christmas.mp3",
+   "duration_sec": 241,
+   "bpm": 79,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "holiday"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "series": "battle_axes",
+   "edition": "kringle_vs_krampus",
+   "character": "krampus",
+   "song_id": "william_stole_christmas",
+   "tags": [
+    "christmas",
+    "battle-axes",
+    "kringle-vs-krampus",
+    "krampus",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "versus_of": "kringle_william_stole_christmas"
+  },
+  {
+   "id": "kringle_christmas_on_the_horizon",
+   "type": "music",
+   "title": "Christmas on the Horizon (Kringle)",
+   "file": "music/kringle_christmas_on_the_horizon.mp3",
+   "duration_sec": 210,
+   "bpm": 152,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "holiday"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "series": "battle_axes",
+   "edition": "kringle_vs_krampus",
+   "character": "kringle",
+   "song_id": "christmas_on_the_horizon",
+   "tags": [
+    "christmas",
+    "battle-axes",
+    "kringle-vs-krampus",
+    "kringle",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "versus_of": "krampus_christmas_on_the_horizon"
+  },
+  {
+   "id": "krampus_christmas_on_the_horizon",
+   "type": "music",
+   "title": "Christmas on the Horizon (Krampus)",
+   "file": "music/krampus_christmas_on_the_horizon.mp3",
+   "duration_sec": 215,
+   "bpm": 83,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "holiday"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "series": "battle_axes",
+   "edition": "kringle_vs_krampus",
+   "character": "krampus",
+   "song_id": "christmas_on_the_horizon",
+   "tags": [
+    "christmas",
+    "battle-axes",
+    "kringle-vs-krampus",
+    "krampus",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "versus_of": "kringle_christmas_on_the_horizon"
+  },
+  {
+   "id": "kringle_tin_star",
+   "type": "music",
+   "title": "Tin Star (Kringle)",
+   "file": "music/kringle_tin_star.mp3",
+   "duration_sec": 214,
+   "bpm": 124,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "holiday"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "series": "battle_axes",
+   "edition": "kringle_vs_krampus",
+   "character": "kringle",
+   "song_id": "tin_star",
+   "tags": [
+    "christmas",
+    "battle-axes",
+    "kringle-vs-krampus",
+    "kringle",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "versus_of": "krampus_tin_star"
+  },
+  {
+   "id": "krampus_tin_star",
+   "type": "music",
+   "title": "Tin Star (Krampus)",
+   "file": "music/krampus_tin_star.mp3",
+   "duration_sec": 182,
+   "bpm": 130,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "holiday"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "series": "battle_axes",
+   "edition": "kringle_vs_krampus",
+   "character": "krampus",
+   "song_id": "tin_star",
+   "tags": [
+    "christmas",
+    "battle-axes",
+    "kringle-vs-krampus",
+    "krampus",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "versus_of": "kringle_tin_star"
+  },
+  {
+   "id": "kringle_christmas_groove",
+   "type": "music",
+   "title": "Christmas Groove (Kringle)",
+   "file": "music/kringle_christmas_groove.mp3",
+   "duration_sec": 165,
+   "bpm": 105,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "holiday"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "series": "battle_axes",
+   "edition": "kringle_vs_krampus",
+   "character": "kringle",
+   "song_id": "christmas_groove",
+   "tags": [
+    "christmas",
+    "battle-axes",
+    "kringle-vs-krampus",
+    "kringle",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "versus_of": "krampus_christmas_groove"
+  },
+  {
+   "id": "krampus_christmas_groove",
+   "type": "music",
+   "title": "Christmas Groove (Krampus)",
+   "file": "music/krampus_christmas_groove.mp3",
+   "duration_sec": 185,
+   "bpm": 111,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "holiday"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "series": "battle_axes",
+   "edition": "kringle_vs_krampus",
+   "character": "krampus",
+   "song_id": "christmas_groove",
+   "tags": [
+    "christmas",
+    "battle-axes",
+    "kringle-vs-krampus",
+    "krampus",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "versus_of": "kringle_christmas_groove"
+  },
+  {
+   "id": "kringle_cowboy_christmas",
+   "type": "music",
+   "title": "Cowboy Christmas (Kringle)",
+   "file": "music/kringle_cowboy_christmas.mp3",
+   "duration_sec": 223,
+   "bpm": 126,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "holiday"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "series": "battle_axes",
+   "edition": "kringle_vs_krampus",
+   "character": "kringle",
+   "song_id": "cowboy_christmas",
+   "tags": [
+    "christmas",
+    "battle-axes",
+    "kringle-vs-krampus",
+    "kringle",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "versus_of": "krampus_cowboy_christmas"
+  },
+  {
+   "id": "krampus_cowboy_christmas",
+   "type": "music",
+   "title": "Cowboy Christmas (Krampus)",
+   "file": "music/krampus_cowboy_christmas.mp3",
+   "duration_sec": 188,
+   "bpm": 144,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "holiday"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "series": "battle_axes",
+   "edition": "kringle_vs_krampus",
+   "character": "krampus",
+   "song_id": "cowboy_christmas",
+   "tags": [
+    "christmas",
+    "battle-axes",
+    "kringle-vs-krampus",
+    "krampus",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "versus_of": "kringle_cowboy_christmas"
+  },
+  {
+   "id": "kringle_merry_bloody_christmas",
+   "type": "music",
+   "title": "Merry Bloody Christmas (Kringle)",
+   "file": "music/kringle_merry_bloody_christmas.mp3",
+   "duration_sec": 240,
+   "bpm": 101,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "holiday"
+   ],
+   "mood": "medium",
+   "explicit": true,
+   "series": "battle_axes",
+   "edition": "kringle_vs_krampus",
+   "character": "kringle",
+   "song_id": "merry_bloody_christmas",
+   "tags": [
+    "christmas",
+    "battle-axes",
+    "kringle-vs-krampus",
+    "kringle",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "versus_of": "krampus_merry_bloody_christmas"
+  },
+  {
+   "id": "krampus_merry_bloody_christmas",
+   "type": "music",
+   "title": "Merry Bloody Christmas (Krampus)",
+   "file": "music/krampus_merry_bloody_christmas.mp3",
+   "duration_sec": 246,
+   "bpm": 130,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "holiday"
+   ],
+   "mood": "upbeat",
+   "explicit": true,
+   "series": "battle_axes",
+   "edition": "kringle_vs_krampus",
+   "character": "krampus",
+   "song_id": "merry_bloody_christmas",
+   "tags": [
+    "christmas",
+    "battle-axes",
+    "kringle-vs-krampus",
+    "krampus",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license.",
+   "versus_of": "kringle_merry_bloody_christmas"
+  },
+  {
+   "id": "kringle_the_walk_to_nowhere",
+   "type": "music",
+   "title": "The Walk to Nowhere (Kringle)",
+   "file": "music/kringle_the_walk_to_nowhere.mp3",
+   "duration_sec": 150,
+   "bpm": 89,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "holiday"
+   ],
+   "mood": "medium",
+   "explicit": false,
+   "series": "battle_axes",
+   "edition": "kringle_vs_krampus",
+   "character": "kringle",
+   "song_id": "the_walk_to_nowhere",
+   "tags": [
+    "christmas",
+    "battle-axes",
+    "kringle-vs-krampus",
+    "kringle",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "krampus_iron_laugh",
+   "type": "music",
+   "title": "Iron Laugh (Krampus)",
+   "file": "music/krampus_iron_laugh.mp3",
+   "duration_sec": 236,
+   "bpm": 123,
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "holiday"
+   ],
+   "mood": "upbeat",
+   "explicit": false,
+   "series": "battle_axes",
+   "edition": "kringle_vs_krampus",
+   "character": "krampus",
+   "song_id": "iron_laugh",
+   "tags": [
+    "christmas",
+    "battle-axes",
+    "kringle-vs-krampus",
+    "krampus",
+    "ai-generated"
+   ],
+   "source": "MusicGPT (AI-generated at musicgpt.com), Nov 2026",
+   "license": "Commercial use allowed: made on MusicGPT Plus (paid), which grants worldwide royalty-free commercial rights. Non-exclusive: MusicGPT also keeps a license."
+  },
+  {
+   "id": "ui_move",
+   "type": "sfx",
+   "title": "UI Move (menu cursor tick)",
+   "file": "sfx/ui/ui_move.wav",
+   "duration_sec": 0.06,
+   "tags": [
+    "ui",
+    "menu",
+    "click",
+    "short",
+    "petrock"
+   ],
+   "source": "Made for Pet Rock by an earlier AI-assisted thread; appears to be synthesized by code (pure tones, no metadata). Origin to confirm.",
+   "license": "Likely original; to confirm"
+  },
+  {
+   "id": "ui_select",
+   "type": "sfx",
+   "title": "UI Select (confirm)",
+   "file": "sfx/ui/ui_select.wav",
+   "duration_sec": 0.7,
+   "tags": [
+    "ui",
+    "menu",
+    "confirm",
+    "petrock"
+   ],
+   "source": "Made for Pet Rock by an earlier AI-assisted thread; appears to be synthesized by code (pure tones, no metadata). Origin to confirm.",
+   "license": "Likely original; to confirm"
+  },
+  {
+   "id": "ui_countdown_beep",
+   "type": "sfx",
+   "title": "UI Countdown Beep",
+   "file": "sfx/ui/ui_countdown_beep.wav",
+   "duration_sec": 0.18,
+   "tags": [
+    "ui",
+    "countdown",
+    "beep",
+    "short",
+    "petrock"
+   ],
+   "source": "Made for Pet Rock by an earlier AI-assisted thread; appears to be synthesized by code (pure tones, no metadata). Origin to confirm.",
+   "license": "Likely original; to confirm"
+  },
+  {
+   "id": "fail_miss",
+   "type": "sfx",
+   "title": "Fail - Missed Note",
+   "file": "sfx/fails/fail_miss.wav",
+   "duration_sec": 0.55,
+   "tags": [
+    "fail",
+    "miss",
+    "game",
+    "petrock"
+   ],
+   "source": "Made for Pet Rock by an earlier AI-assisted thread; appears to be synthesized by code (pure tones, no metadata). Origin to confirm.",
+   "license": "Likely original; to confirm"
+  },
+  {
+   "id": "roswell_rescue_title",
+   "type": "image",
+   "title": "Bleep Blop's Roswell Rescue – title screen",
+   "file": "images/promo/roswell_rescue/roswell_rescue_title.jpg",
+   "thumb": "images/promo/roswell_rescue/roswell_rescue_title_thumb.jpg",
+   "width": 1376,
+   "height": 768,
+   "promotes": "roswell_rescue",
+   "promotes_title": "Bleep Blop's Roswell Rescue",
+   "role": "title_screen",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "aliens",
+    "retro",
+    "shooter",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "duster_bros_2_title",
+   "type": "image",
+   "title": "The Duster Bros 2: War Over Washington – title screen",
+   "file": "images/promo/duster_bros_2/duster_bros_2_title.jpg",
+   "thumb": "images/promo/duster_bros_2/duster_bros_2_title_thumb.jpg",
+   "width": 1376,
+   "height": 768,
+   "promotes": "duster_bros_2",
+   "promotes_title": "The Duster Bros 2: War Over Washington",
+   "role": "title_screen",
+   "audience": [
+    "general"
+   ],
+   "mature": true,
+   "tags": [
+    "aliens",
+    "comedy",
+    "adult-humor",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "duster_bros_title",
+   "type": "image",
+   "title": "The Duster Bros: Fend the Farm – title screen",
+   "file": "images/promo/duster_bros/duster_bros_title.jpg",
+   "thumb": "images/promo/duster_bros/duster_bros_title_thumb.jpg",
+   "width": 1376,
+   "height": 768,
+   "promotes": "duster_bros",
+   "promotes_title": "The Duster Bros: Fend the Farm",
+   "role": "title_screen",
+   "audience": [
+    "general"
+   ],
+   "mature": true,
+   "tags": [
+    "aliens",
+    "comedy",
+    "adult-humor",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "gas_tracker_title",
+   "type": "image",
+   "title": "Gas Tracker – title screen",
+   "file": "images/promo/gas_tracker/gas_tracker_title.jpg",
+   "thumb": "images/promo/gas_tracker/gas_tracker_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "promotes": "gas_tracker",
+   "promotes_title": "Gas Tracker",
+   "role": "title_screen",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "utility",
+    "ineeds",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "retro_toybox_title",
+   "type": "image",
+   "title": "Retro Toybox – title screen",
+   "file": "images/promo/retro_toybox/retro_toybox_title.jpg",
+   "thumb": "images/promo/retro_toybox/retro_toybox_title_thumb.jpg",
+   "width": 1376,
+   "height": 768,
+   "promotes": "retro_toybox",
+   "promotes_title": "Retro Toybox",
+   "role": "title_screen",
+   "audience": [
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "retro",
+    "puzzles",
+    "collection",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "skyfighter_6_title",
+   "type": "image",
+   "title": "Skyfighter 6: The Earth's Last Defender – title screen",
+   "file": "images/promo/skyfighter_6/skyfighter_6_title.jpg",
+   "thumb": "images/promo/skyfighter_6/skyfighter_6_title_thumb.jpg",
+   "width": 1376,
+   "height": 768,
+   "promotes": "skyfighter_6",
+   "promotes_title": "Skyfighter 6: The Earth's Last Defender",
+   "role": "title_screen",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "aliens",
+    "shooter",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "daywalker_hunt_simulator_title",
+   "type": "image",
+   "title": "303 Daywalker's Hunt Simulator – title screen",
+   "file": "images/promo/daywalker_hunt_simulator/daywalker_hunt_simulator_title.jpg",
+   "thumb": "images/promo/daywalker_hunt_simulator/daywalker_hunt_simulator_title_thumb.jpg",
+   "width": 1375,
+   "height": 768,
+   "promotes": "daywalker_hunt_simulator",
+   "promotes_title": "303 Daywalker's Hunt Simulator",
+   "role": "title_screen",
+   "audience": [
+    "general"
+   ],
+   "mature": true,
+   "tags": [
+    "action",
+    "horror",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "crystal_summoner_title",
+   "type": "image",
+   "title": "Crystal Summoner – title screen",
+   "file": "images/promo/crystal_summoner/crystal_summoner_title.jpg",
+   "thumb": "images/promo/crystal_summoner/crystal_summoner_title_thumb.jpg",
+   "width": 1376,
+   "height": 768,
+   "promotes": "crystal_summoner",
+   "promotes_title": "Crystal Summoner",
+   "role": "title_screen",
+   "audience": [
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "fantasy",
+    "dragon",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "jukebox_junior_title",
+   "type": "image",
+   "title": "Jukebox Junior – title screen",
+   "file": "images/promo/jukebox_junior/jukebox_junior_title.jpg",
+   "thumb": "images/promo/jukebox_junior/jukebox_junior_title_thumb.jpg",
+   "width": 1376,
+   "height": 768,
+   "promotes": "jukebox_junior",
+   "promotes_title": "Jukebox Junior",
+   "role": "title_screen",
+   "audience": [
+    "kids",
+    "big_kids"
+   ],
+   "tags": [
+    "music-player",
+    "kids",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "jukebox_junior_toddler_title",
+   "type": "image",
+   "title": "Jukebox Junior: Toddler Edition – title screen",
+   "file": "images/promo/jukebox_junior_toddler/jukebox_junior_toddler_title.jpg",
+   "thumb": "images/promo/jukebox_junior_toddler/jukebox_junior_toddler_title_thumb.jpg",
+   "width": 1376,
+   "height": 768,
+   "promotes": "jukebox_junior_toddler",
+   "promotes_title": "Jukebox Junior: Toddler Edition",
+   "role": "title_screen",
+   "audience": [
+    "toddler"
+   ],
+   "tags": [
+    "music-player",
+    "toddler",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "petrock_title",
+   "type": "image",
+   "title": "Pet Rock: The Rock Show! – title screen",
+   "file": "images/promo/petrock/petrock_title.jpg",
+   "thumb": "images/promo/petrock/petrock_title_thumb.jpg",
+   "width": 1376,
+   "height": 768,
+   "promotes": "petrock",
+   "promotes_title": "Pet Rock: The Rock Show!",
+   "role": "title_screen",
+   "audience": [
+    "kids",
+    "big_kids"
+   ],
+   "tags": [
+    "rhythm",
+    "music-game",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "petrock_2_title",
+   "type": "image",
+   "title": "Pet Rock 2: Live at Rock the Kennel – title screen",
+   "file": "images/promo/petrock_2/petrock_2_title.jpg",
+   "thumb": "images/promo/petrock_2/petrock_2_title_thumb.jpg",
+   "width": 1376,
+   "height": 768,
+   "promotes": "petrock_2",
+   "promotes_title": "Pet Rock 2: Live at Rock the Kennel",
+   "role": "title_screen",
+   "audience": [
+    "kids",
+    "big_kids"
+   ],
+   "tags": [
+    "rhythm",
+    "music-game",
+    "rock-the-kennel",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "batnana_title",
+   "type": "image",
+   "title": "Batnana: Defender of Rotten City – title screen",
+   "file": "images/promo/batnana/batnana_title.jpg",
+   "thumb": "images/promo/batnana/batnana_title_thumb.jpg",
+   "width": 1376,
+   "height": 768,
+   "promotes": "batnana",
+   "promotes_title": "Batnana: Defender of Rotten City",
+   "role": "title_screen",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "superhero",
+    "comedy",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "christmas_slay_title",
+   "type": "image",
+   "title": "Christmas Slay: Santa's Nightmare Before Christmas – title screen",
+   "file": "images/promo/christmas_slay/christmas_slay_title.jpg",
+   "thumb": "images/promo/christmas_slay/christmas_slay_title_thumb.jpg",
+   "width": 1376,
+   "height": 768,
+   "promotes": "christmas_slay",
+   "promotes_title": "Christmas Slay: Santa's Nightmare Before Christmas",
+   "role": "title_screen",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "christmas",
+    "shooter",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "christmas_tree_lighting_title",
+   "type": "image",
+   "title": "Christmas Tree Lighting: Follow the Lights Game – title screen",
+   "file": "images/promo/christmas_tree_lighting/christmas_tree_lighting_title.jpg",
+   "thumb": "images/promo/christmas_tree_lighting/christmas_tree_lighting_title_thumb.jpg",
+   "width": 1376,
+   "height": 768,
+   "promotes": "christmas_tree_lighting",
+   "promotes_title": "Christmas Tree Lighting: Follow the Lights Game",
+   "role": "title_screen",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "christmas",
+    "memory",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "close_encounter_title",
+   "type": "image",
+   "title": "Close Encounter – title screen",
+   "file": "images/promo/close_encounter/close_encounter_title.jpg",
+   "thumb": "images/promo/close_encounter/close_encounter_title_thumb.jpg",
+   "width": 1376,
+   "height": 768,
+   "promotes": "close_encounter",
+   "promotes_title": "Close Encounter",
+   "role": "title_screen",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "aliens",
+    "memory",
+    "music",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "emerald_tablet_tarot_title",
+   "type": "image",
+   "title": "Emerald Tablet Tarot – title screen",
+   "file": "images/promo/emerald_tablet_tarot/emerald_tablet_tarot_title.jpg",
+   "thumb": "images/promo/emerald_tablet_tarot/emerald_tablet_tarot_title_thumb.jpg",
+   "width": 1376,
+   "height": 768,
+   "promotes": "emerald_tablet_tarot",
+   "promotes_title": "Emerald Tablet Tarot",
+   "role": "title_screen",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "tarot",
+    "fortune",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "mick_jabbier_knock_out_title",
+   "type": "image",
+   "title": "Mick Jabbier's Knock Out – title screen",
+   "file": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title.jpg",
+   "thumb": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title_thumb.jpg",
+   "width": 1376,
+   "height": 768,
+   "promotes": "mick_jabbier_knock_out",
+   "promotes_title": "Mick Jabbier's Knock Out",
+   "role": "title_screen",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "boxing",
+    "sports",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "skyfighter_6_earths_avenger_title",
+   "type": "image",
+   "title": "Skyfighter 6: Earth's Avenger – title screen",
+   "file": "images/promo/skyfighter_6_earths_avenger/skyfighter_6_earths_avenger_title.jpg",
+   "thumb": "images/promo/skyfighter_6_earths_avenger/skyfighter_6_earths_avenger_title_thumb.jpg",
+   "width": 1376,
+   "height": 768,
+   "promotes": "skyfighter_6_earths_avenger",
+   "promotes_title": "Skyfighter 6: Earth's Avenger",
+   "role": "title_screen",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "aliens",
+    "shooter",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "gravebusters_title",
+   "type": "image",
+   "title": "Gravebusters – title screen",
+   "file": "images/promo/gravebusters/gravebusters_title.jpg",
+   "thumb": "images/promo/gravebusters/gravebusters_title_thumb.jpg",
+   "width": 1376,
+   "height": 768,
+   "promotes": "gravebusters",
+   "promotes_title": "Gravebusters",
+   "role": "title_screen",
+   "audience": [
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "ghosts",
+    "shooter",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "mask_mayhem_title",
+   "type": "image",
+   "title": "Mask Mayhem – title screen",
+   "file": "images/promo/mask_mayhem/mask_mayhem_title.jpg",
+   "thumb": "images/promo/mask_mayhem/mask_mayhem_title_thumb.jpg",
+   "width": 1408,
+   "height": 768,
+   "promotes": "mask_mayhem",
+   "promotes_title": "Mask Mayhem",
+   "role": "title_screen",
+   "audience": [
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "action",
+    "heroes",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "paper_route_title",
+   "type": "image",
+   "title": "Paper Route: Roku TV Edition – title screen",
+   "file": "images/promo/paper_route/paper_route_title.jpg",
+   "thumb": "images/promo/paper_route/paper_route_title_thumb.jpg",
+   "width": 1376,
+   "height": 768,
+   "promotes": "paper_route",
+   "promotes_title": "Paper Route: Roku TV Edition",
+   "role": "title_screen",
+   "audience": [
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "retro",
+    "arcade",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "rampage_kaiju_title",
+   "type": "image",
+   "title": "Rampage Kaiju – title screen",
+   "file": "images/promo/rampage_kaiju/rampage_kaiju_title.jpg",
+   "thumb": "images/promo/rampage_kaiju/rampage_kaiju_title_thumb.jpg",
+   "width": 1376,
+   "height": 768,
+   "promotes": "rampage_kaiju",
+   "promotes_title": "Rampage Kaiju",
+   "role": "title_screen",
+   "audience": [
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "monsters",
+    "arcade",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "first_responder_rush_title",
+   "type": "image",
+   "title": "First Responder Rush – title screen",
+   "file": "images/promo/first_responder_rush/first_responder_rush_title.jpg",
+   "thumb": "images/promo/first_responder_rush/first_responder_rush_title_thumb.jpg",
+   "width": 1376,
+   "height": 768,
+   "promotes": "first_responder_rush",
+   "promotes_title": "First Responder Rush",
+   "role": "title_screen",
+   "audience": [
+    "kids",
+    "big_kids"
+   ],
+   "tags": [
+    "heroes",
+    "vehicles",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "shabbat_shalom_title",
+   "type": "image",
+   "title": "Shabbat Shalom: Candles, Blessings & Kiddush – title screen",
+   "file": "images/promo/shabbat_shalom/shabbat_shalom_title.jpg",
+   "thumb": "images/promo/shabbat_shalom/shabbat_shalom_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "promotes": "shabbat_shalom",
+   "promotes_title": "Shabbat Shalom: Candles, Blessings & Kiddush",
+   "role": "title_screen",
+   "audience": [
+    "jewish"
+   ],
+   "tags": [
+    "holiday",
+    "family",
+    "faith",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM",
+   "faith": "jewish",
+   "denomination": [
+    "all"
+   ]
+  },
+  {
+   "id": "dicebound_title",
+   "type": "image",
+   "title": "Dicebound: RPG Dice Vault – title screen",
+   "file": "images/promo/dicebound/dicebound_title.jpg",
+   "thumb": "images/promo/dicebound/dicebound_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "promotes": "dicebound",
+   "promotes_title": "Dicebound: RPG Dice Vault",
+   "role": "title_screen",
+   "audience": [
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "rpg",
+    "dice",
+    "tabletop",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "snake_nebro_grows_title",
+   "type": "image",
+   "title": "Snake: Nebro Grows – Play & Learn – title screen",
+   "file": "images/promo/snake_nebro_grows/snake_nebro_grows_title.jpg",
+   "thumb": "images/promo/snake_nebro_grows/snake_nebro_grows_title_thumb.jpg",
+   "width": 1408,
+   "height": 768,
+   "promotes": "snake_nebro_grows",
+   "promotes_title": "Snake: Nebro Grows – Play & Learn",
+   "role": "title_screen",
+   "audience": [
+    "kids",
+    "big_kids"
+   ],
+   "tags": [
+    "snake",
+    "learning",
+    "arcade",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "battle_axes_christmas_title",
+   "type": "image",
+   "title": "Battle Axes: Kringle vs Krampus – title screen",
+   "file": "images/promo/battle_axes_christmas/battle_axes_christmas_title.jpg",
+   "thumb": "images/promo/battle_axes_christmas/battle_axes_christmas_title_thumb.jpg",
+   "width": 1376,
+   "height": 768,
+   "promotes": "battle_axes_christmas",
+   "promotes_title": "Battle Axes: Kringle vs Krampus",
+   "role": "title_screen",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "christmas",
+    "rhythm",
+    "music-game",
+    "battle-axes",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "hanukkah_menorah_lighting_title",
+   "type": "image",
+   "title": "Hanukkah Menorah Lighting – title screen",
+   "file": "images/promo/hanukkah_menorah_lighting/hanukkah_menorah_lighting_title.jpg",
+   "thumb": "images/promo/hanukkah_menorah_lighting/hanukkah_menorah_lighting_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "promotes": "hanukkah_menorah_lighting",
+   "promotes_title": "Hanukkah Menorah Lighting",
+   "role": "title_screen",
+   "audience": [
+    "jewish"
+   ],
+   "faith": "jewish",
+   "denomination": [
+    "all"
+   ],
+   "tags": [
+    "hanukkah",
+    "holiday",
+    "promo"
+   ],
+   "source": "TO CONFIRM",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "hanukkah_menorah_lighting_title_anim",
+   "type": "image",
+   "title": "Hanukkah Menorah Lighting – animated title (GIF)",
+   "file": "images/promo/hanukkah_menorah_lighting/hanukkah_menorah_lighting_title_anim.gif",
+   "thumb": "images/promo/hanukkah_menorah_lighting/hanukkah_menorah_lighting_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/hanukkah_menorah_lighting/hanukkah_menorah_lighting_title.jpg",
+   "promotes": "hanukkah_menorah_lighting",
+   "promotes_title": "Hanukkah Menorah Lighting",
+   "audience": [
+    "jewish"
+   ],
+   "faith": "jewish",
+   "denomination": [
+    "all"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "hanukkah_menorah_lighting_title_anim_mp4",
+   "type": "video",
+   "title": "Hanukkah Menorah Lighting – animated title (MP4)",
+   "file": "images/promo/hanukkah_menorah_lighting/hanukkah_menorah_lighting_title_anim.mp4",
+   "thumb": "images/promo/hanukkah_menorah_lighting/hanukkah_menorah_lighting_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/hanukkah_menorah_lighting/hanukkah_menorah_lighting_title.jpg",
+   "promotes": "hanukkah_menorah_lighting",
+   "promotes_title": "Hanukkah Menorah Lighting",
+   "audience": [
+    "jewish"
+   ],
+   "faith": "jewish",
+   "denomination": [
+    "all"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "skyfighter_6_earths_avenger_title_anim",
+   "type": "image",
+   "title": "Skyfighter 6: Earth's Avenger – animated title (GIF)",
+   "file": "images/promo/skyfighter_6_earths_avenger/skyfighter_6_earths_avenger_title_anim.gif",
+   "thumb": "images/promo/skyfighter_6_earths_avenger/skyfighter_6_earths_avenger_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/skyfighter_6_earths_avenger/skyfighter_6_earths_avenger_title.jpg",
+   "promotes": "skyfighter_6_earths_avenger",
+   "promotes_title": "Skyfighter 6: Earth's Avenger",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "skyfighter_6_earths_avenger_title_anim_mp4",
+   "type": "video",
+   "title": "Skyfighter 6: Earth's Avenger – animated title (MP4)",
+   "file": "images/promo/skyfighter_6_earths_avenger/skyfighter_6_earths_avenger_title_anim.mp4",
+   "thumb": "images/promo/skyfighter_6_earths_avenger/skyfighter_6_earths_avenger_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/skyfighter_6_earths_avenger/skyfighter_6_earths_avenger_title.jpg",
+   "promotes": "skyfighter_6_earths_avenger",
+   "promotes_title": "Skyfighter 6: Earth's Avenger",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "duster_bros_2_title_anim",
+   "type": "image",
+   "title": "The Duster Bros 2: War Over Washington – animated title (GIF)",
+   "file": "images/promo/duster_bros_2/duster_bros_2_title_anim.gif",
+   "thumb": "images/promo/duster_bros_2/duster_bros_2_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/duster_bros_2/duster_bros_2_title.jpg",
+   "promotes": "duster_bros_2",
+   "promotes_title": "The Duster Bros 2: War Over Washington",
+   "audience": [
+    "general"
+   ],
+   "mature": true,
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "duster_bros_2_title_anim_mp4",
+   "type": "video",
+   "title": "The Duster Bros 2: War Over Washington – animated title (MP4)",
+   "file": "images/promo/duster_bros_2/duster_bros_2_title_anim.mp4",
+   "thumb": "images/promo/duster_bros_2/duster_bros_2_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/duster_bros_2/duster_bros_2_title.jpg",
+   "promotes": "duster_bros_2",
+   "promotes_title": "The Duster Bros 2: War Over Washington",
+   "audience": [
+    "general"
+   ],
+   "mature": true,
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "emerald_tablet_tarot_title_anim",
+   "type": "image",
+   "title": "Emerald Tablet Tarot – animated title (GIF)",
+   "file": "images/promo/emerald_tablet_tarot/emerald_tablet_tarot_title_anim.gif",
+   "thumb": "images/promo/emerald_tablet_tarot/emerald_tablet_tarot_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/emerald_tablet_tarot/emerald_tablet_tarot_title.jpg",
+   "promotes": "emerald_tablet_tarot",
+   "promotes_title": "Emerald Tablet Tarot",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "emerald_tablet_tarot_title_anim_mp4",
+   "type": "video",
+   "title": "Emerald Tablet Tarot – animated title (MP4)",
+   "file": "images/promo/emerald_tablet_tarot/emerald_tablet_tarot_title_anim.mp4",
+   "thumb": "images/promo/emerald_tablet_tarot/emerald_tablet_tarot_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/emerald_tablet_tarot/emerald_tablet_tarot_title.jpg",
+   "promotes": "emerald_tablet_tarot",
+   "promotes_title": "Emerald Tablet Tarot",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "roswell_rescue_title_anim",
+   "type": "image",
+   "title": "Bleep Blop's Roswell Rescue – animated title (GIF)",
+   "file": "images/promo/roswell_rescue/roswell_rescue_title_anim.gif",
+   "thumb": "images/promo/roswell_rescue/roswell_rescue_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/roswell_rescue/roswell_rescue_title.jpg",
+   "promotes": "roswell_rescue",
+   "promotes_title": "Bleep Blop's Roswell Rescue",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "roswell_rescue_title_anim_mp4",
+   "type": "video",
+   "title": "Bleep Blop's Roswell Rescue – animated title (MP4)",
+   "file": "images/promo/roswell_rescue/roswell_rescue_title_anim.mp4",
+   "thumb": "images/promo/roswell_rescue/roswell_rescue_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/roswell_rescue/roswell_rescue_title.jpg",
+   "promotes": "roswell_rescue",
+   "promotes_title": "Bleep Blop's Roswell Rescue",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "christmas_slay_title_anim",
+   "type": "image",
+   "title": "Christmas Slay: Santa's Nightmare Before Christmas – animated title (GIF)",
+   "file": "images/promo/christmas_slay/christmas_slay_title_anim.gif",
+   "thumb": "images/promo/christmas_slay/christmas_slay_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/christmas_slay/christmas_slay_title.jpg",
+   "promotes": "christmas_slay",
+   "promotes_title": "Christmas Slay: Santa's Nightmare Before Christmas",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "christmas_slay_title_anim_mp4",
+   "type": "video",
+   "title": "Christmas Slay: Santa's Nightmare Before Christmas – animated title (MP4)",
+   "file": "images/promo/christmas_slay/christmas_slay_title_anim.mp4",
+   "thumb": "images/promo/christmas_slay/christmas_slay_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/christmas_slay/christmas_slay_title.jpg",
+   "promotes": "christmas_slay",
+   "promotes_title": "Christmas Slay: Santa's Nightmare Before Christmas",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "first_responder_rush_title_anim",
+   "type": "image",
+   "title": "First Responder Rush – animated title (GIF)",
+   "file": "images/promo/first_responder_rush/first_responder_rush_title_anim.gif",
+   "thumb": "images/promo/first_responder_rush/first_responder_rush_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/first_responder_rush/first_responder_rush_title.jpg",
+   "promotes": "first_responder_rush",
+   "promotes_title": "First Responder Rush",
+   "audience": [
+    "kids",
+    "big_kids"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "first_responder_rush_title_anim_mp4",
+   "type": "video",
+   "title": "First Responder Rush – animated title (MP4)",
+   "file": "images/promo/first_responder_rush/first_responder_rush_title_anim.mp4",
+   "thumb": "images/promo/first_responder_rush/first_responder_rush_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/first_responder_rush/first_responder_rush_title.jpg",
+   "promotes": "first_responder_rush",
+   "promotes_title": "First Responder Rush",
+   "audience": [
+    "kids",
+    "big_kids"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "petrock_title_anim",
+   "type": "image",
+   "title": "Pet Rock: The Rock Show! – animated title (GIF)",
+   "file": "images/promo/petrock/petrock_title_anim.gif",
+   "thumb": "images/promo/petrock/petrock_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/petrock/petrock_title.jpg",
+   "promotes": "petrock",
+   "promotes_title": "Pet Rock: The Rock Show!",
+   "audience": [
+    "kids",
+    "big_kids"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "petrock_title_anim_mp4",
+   "type": "video",
+   "title": "Pet Rock: The Rock Show! – animated title (MP4)",
+   "file": "images/promo/petrock/petrock_title_anim.mp4",
+   "thumb": "images/promo/petrock/petrock_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/petrock/petrock_title.jpg",
+   "promotes": "petrock",
+   "promotes_title": "Pet Rock: The Rock Show!",
+   "audience": [
+    "kids",
+    "big_kids"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "paper_route_title_anim",
+   "type": "image",
+   "title": "Paper Route: Roku TV Edition – animated title (GIF)",
+   "file": "images/promo/paper_route/paper_route_title_anim.gif",
+   "thumb": "images/promo/paper_route/paper_route_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/paper_route/paper_route_title.jpg",
+   "promotes": "paper_route",
+   "promotes_title": "Paper Route: Roku TV Edition",
+   "audience": [
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "paper_route_title_anim_mp4",
+   "type": "video",
+   "title": "Paper Route: Roku TV Edition – animated title (MP4)",
+   "file": "images/promo/paper_route/paper_route_title_anim.mp4",
+   "thumb": "images/promo/paper_route/paper_route_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/paper_route/paper_route_title.jpg",
+   "promotes": "paper_route",
+   "promotes_title": "Paper Route: Roku TV Edition",
+   "audience": [
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "skyfighter_6_title_anim",
+   "type": "image",
+   "title": "Skyfighter 6: The Earth's Last Defender – animated title (GIF)",
+   "file": "images/promo/skyfighter_6/skyfighter_6_title_anim.gif",
+   "thumb": "images/promo/skyfighter_6/skyfighter_6_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/skyfighter_6/skyfighter_6_title.jpg",
+   "promotes": "skyfighter_6",
+   "promotes_title": "Skyfighter 6: The Earth's Last Defender",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "skyfighter_6_title_anim_mp4",
+   "type": "video",
+   "title": "Skyfighter 6: The Earth's Last Defender – animated title (MP4)",
+   "file": "images/promo/skyfighter_6/skyfighter_6_title_anim.mp4",
+   "thumb": "images/promo/skyfighter_6/skyfighter_6_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/skyfighter_6/skyfighter_6_title.jpg",
+   "promotes": "skyfighter_6",
+   "promotes_title": "Skyfighter 6: The Earth's Last Defender",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "rampage_kaiju_title_anim",
+   "type": "image",
+   "title": "Rampage Kaiju – animated title (GIF)",
+   "file": "images/promo/rampage_kaiju/rampage_kaiju_title_anim.gif",
+   "thumb": "images/promo/rampage_kaiju/rampage_kaiju_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/rampage_kaiju/rampage_kaiju_title.jpg",
+   "promotes": "rampage_kaiju",
+   "promotes_title": "Rampage Kaiju",
+   "audience": [
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "rampage_kaiju_title_anim_mp4",
+   "type": "video",
+   "title": "Rampage Kaiju – animated title (MP4)",
+   "file": "images/promo/rampage_kaiju/rampage_kaiju_title_anim.mp4",
+   "thumb": "images/promo/rampage_kaiju/rampage_kaiju_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/rampage_kaiju/rampage_kaiju_title.jpg",
+   "promotes": "rampage_kaiju",
+   "promotes_title": "Rampage Kaiju",
+   "audience": [
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "mick_jabbier_knock_out_title_anim",
+   "type": "image",
+   "title": "Mick Jabbier's Knock Out – animated title (GIF)",
+   "file": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title_anim.gif",
+   "thumb": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title.jpg",
+   "promotes": "mick_jabbier_knock_out",
+   "promotes_title": "Mick Jabbier's Knock Out",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "mick_jabbier_knock_out_title_anim_mp4",
+   "type": "video",
+   "title": "Mick Jabbier's Knock Out – animated title (MP4)",
+   "file": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title_anim.mp4",
+   "thumb": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title.jpg",
+   "promotes": "mick_jabbier_knock_out",
+   "promotes_title": "Mick Jabbier's Knock Out",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "duster_bros_title_anim",
+   "type": "image",
+   "title": "The Duster Bros: Fend the Farm – animated title (GIF)",
+   "file": "images/promo/duster_bros/duster_bros_title_anim.gif",
+   "thumb": "images/promo/duster_bros/duster_bros_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/duster_bros/duster_bros_title.jpg",
+   "promotes": "duster_bros",
+   "promotes_title": "The Duster Bros: Fend the Farm",
+   "audience": [
+    "general"
+   ],
+   "mature": true,
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "duster_bros_title_anim_mp4",
+   "type": "video",
+   "title": "The Duster Bros: Fend the Farm – animated title (MP4)",
+   "file": "images/promo/duster_bros/duster_bros_title_anim.mp4",
+   "thumb": "images/promo/duster_bros/duster_bros_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/duster_bros/duster_bros_title.jpg",
+   "promotes": "duster_bros",
+   "promotes_title": "The Duster Bros: Fend the Farm",
+   "audience": [
+    "general"
+   ],
+   "mature": true,
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "crystal_summoner_title_anim",
+   "type": "image",
+   "title": "Crystal Summoner – animated title (GIF)",
+   "file": "images/promo/crystal_summoner/crystal_summoner_title_anim.gif",
+   "thumb": "images/promo/crystal_summoner/crystal_summoner_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/crystal_summoner/crystal_summoner_title.jpg",
+   "promotes": "crystal_summoner",
+   "promotes_title": "Crystal Summoner",
+   "audience": [
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "crystal_summoner_title_anim_mp4",
+   "type": "video",
+   "title": "Crystal Summoner – animated title (MP4)",
+   "file": "images/promo/crystal_summoner/crystal_summoner_title_anim.mp4",
+   "thumb": "images/promo/crystal_summoner/crystal_summoner_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/crystal_summoner/crystal_summoner_title.jpg",
+   "promotes": "crystal_summoner",
+   "promotes_title": "Crystal Summoner",
+   "audience": [
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "gravebusters_title_anim",
+   "type": "image",
+   "title": "Gravebusters – animated title (GIF)",
+   "file": "images/promo/gravebusters/gravebusters_title_anim.gif",
+   "thumb": "images/promo/gravebusters/gravebusters_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/gravebusters/gravebusters_title.jpg",
+   "promotes": "gravebusters",
+   "promotes_title": "Gravebusters",
+   "audience": [
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "gravebusters_title_anim_mp4",
+   "type": "video",
+   "title": "Gravebusters – animated title (MP4)",
+   "file": "images/promo/gravebusters/gravebusters_title_anim.mp4",
+   "thumb": "images/promo/gravebusters/gravebusters_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/gravebusters/gravebusters_title.jpg",
+   "promotes": "gravebusters",
+   "promotes_title": "Gravebusters",
+   "audience": [
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "battle_axes_christmas_title_anim",
+   "type": "image",
+   "title": "Battle Axes: Kringle vs Krampus – animated title (GIF)",
+   "file": "images/promo/battle_axes_christmas/battle_axes_christmas_title_anim.gif",
+   "thumb": "images/promo/battle_axes_christmas/battle_axes_christmas_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/battle_axes_christmas/battle_axes_christmas_title.jpg",
+   "promotes": "battle_axes_christmas",
+   "promotes_title": "Battle Axes: Kringle vs Krampus",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "battle_axes_christmas_title_anim_mp4",
+   "type": "video",
+   "title": "Battle Axes: Kringle vs Krampus – animated title (MP4)",
+   "file": "images/promo/battle_axes_christmas/battle_axes_christmas_title_anim.mp4",
+   "thumb": "images/promo/battle_axes_christmas/battle_axes_christmas_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/battle_axes_christmas/battle_axes_christmas_title.jpg",
+   "promotes": "battle_axes_christmas",
+   "promotes_title": "Battle Axes: Kringle vs Krampus",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "mask_mayhem_title_anim",
+   "type": "image",
+   "title": "Mask Mayhem – animated title (GIF)",
+   "file": "images/promo/mask_mayhem/mask_mayhem_title_anim.gif",
+   "thumb": "images/promo/mask_mayhem/mask_mayhem_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/mask_mayhem/mask_mayhem_title.jpg",
+   "promotes": "mask_mayhem",
+   "promotes_title": "Mask Mayhem",
+   "audience": [
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "mask_mayhem_title_anim_mp4",
+   "type": "video",
+   "title": "Mask Mayhem – animated title (MP4)",
+   "file": "images/promo/mask_mayhem/mask_mayhem_title_anim.mp4",
+   "thumb": "images/promo/mask_mayhem/mask_mayhem_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/mask_mayhem/mask_mayhem_title.jpg",
+   "promotes": "mask_mayhem",
+   "promotes_title": "Mask Mayhem",
+   "audience": [
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "batnana_title_anim",
+   "type": "image",
+   "title": "Batnana: Defender of Rotten City – animated title (GIF)",
+   "file": "images/promo/batnana/batnana_title_anim.gif",
+   "thumb": "images/promo/batnana/batnana_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/batnana/batnana_title.jpg",
+   "promotes": "batnana",
+   "promotes_title": "Batnana: Defender of Rotten City",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "batnana_title_anim_mp4",
+   "type": "video",
+   "title": "Batnana: Defender of Rotten City – animated title (MP4)",
+   "file": "images/promo/batnana/batnana_title_anim.mp4",
+   "thumb": "images/promo/batnana/batnana_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/batnana/batnana_title.jpg",
+   "promotes": "batnana",
+   "promotes_title": "Batnana: Defender of Rotten City",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "snake_nebro_grows_title_anim",
+   "type": "image",
+   "title": "Snake: Nebro Grows – Play & Learn – animated title (GIF)",
+   "file": "images/promo/snake_nebro_grows/snake_nebro_grows_title_anim.gif",
+   "thumb": "images/promo/snake_nebro_grows/snake_nebro_grows_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/snake_nebro_grows/snake_nebro_grows_title.jpg",
+   "promotes": "snake_nebro_grows",
+   "promotes_title": "Snake: Nebro Grows – Play & Learn",
+   "audience": [
+    "kids",
+    "big_kids"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "snake_nebro_grows_title_anim_mp4",
+   "type": "video",
+   "title": "Snake: Nebro Grows – Play & Learn – animated title (MP4)",
+   "file": "images/promo/snake_nebro_grows/snake_nebro_grows_title_anim.mp4",
+   "thumb": "images/promo/snake_nebro_grows/snake_nebro_grows_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/snake_nebro_grows/snake_nebro_grows_title.jpg",
+   "promotes": "snake_nebro_grows",
+   "promotes_title": "Snake: Nebro Grows – Play & Learn",
+   "audience": [
+    "kids",
+    "big_kids"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "close_encounter_title_anim",
+   "type": "image",
+   "title": "Close Encounter – animated title (GIF)",
+   "file": "images/promo/close_encounter/close_encounter_title_anim.gif",
+   "thumb": "images/promo/close_encounter/close_encounter_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/close_encounter/close_encounter_title.jpg",
+   "promotes": "close_encounter",
+   "promotes_title": "Close Encounter",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "close_encounter_title_anim_mp4",
+   "type": "video",
+   "title": "Close Encounter – animated title (MP4)",
+   "file": "images/promo/close_encounter/close_encounter_title_anim.mp4",
+   "thumb": "images/promo/close_encounter/close_encounter_title_thumb.jpg",
+   "width": 640,
+   "height": 360,
+   "duration_sec": 3,
+   "loop": true,
+   "role": "title_animated",
+   "still": "images/promo/close_encounter/close_encounter_title.jpg",
+   "promotes": "close_encounter",
+   "promotes_title": "Close Encounter",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "animated"
+   ],
+   "source": "Google Gemini (animated from the title art)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "roswell_rescue_intro_zoom",
+   "type": "video",
+   "title": "Bleep Blop's Roswell Rescue – intro (1080p)",
+   "file": "images/promo/roswell_rescue/roswell_rescue_intro_zoom.mp4",
+   "thumb": "images/promo/roswell_rescue/roswell_rescue_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/roswell_rescue/roswell_rescue_title.jpg",
+   "promotes": "roswell_rescue",
+   "promotes_title": "Bleep Blop's Roswell Rescue",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "duster_bros_2_intro_zoom",
+   "type": "video",
+   "title": "The Duster Bros 2: War Over Washington – intro (1080p)",
+   "file": "images/promo/duster_bros_2/duster_bros_2_intro_zoom.mp4",
+   "thumb": "images/promo/duster_bros_2/duster_bros_2_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/duster_bros_2/duster_bros_2_title.jpg",
+   "promotes": "duster_bros_2",
+   "promotes_title": "The Duster Bros 2: War Over Washington",
+   "audience": [
+    "general"
+   ],
+   "mature": true,
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "duster_bros_intro_zoom",
+   "type": "video",
+   "title": "The Duster Bros: Fend the Farm – intro (1080p)",
+   "file": "images/promo/duster_bros/duster_bros_intro_zoom.mp4",
+   "thumb": "images/promo/duster_bros/duster_bros_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/duster_bros/duster_bros_title.jpg",
+   "promotes": "duster_bros",
+   "promotes_title": "The Duster Bros: Fend the Farm",
+   "audience": [
+    "general"
+   ],
+   "mature": true,
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "gas_tracker_intro_zoom",
+   "type": "video",
+   "title": "Gas Tracker – intro (1080p)",
+   "file": "images/promo/gas_tracker/gas_tracker_intro_zoom.mp4",
+   "thumb": "images/promo/gas_tracker/gas_tracker_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/gas_tracker/gas_tracker_title.jpg",
+   "promotes": "gas_tracker",
+   "promotes_title": "Gas Tracker",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "retro_toybox_intro_zoom",
+   "type": "video",
+   "title": "Retro Toybox – intro (1080p)",
+   "file": "images/promo/retro_toybox/retro_toybox_intro_zoom.mp4",
+   "thumb": "images/promo/retro_toybox/retro_toybox_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/retro_toybox/retro_toybox_title.jpg",
+   "promotes": "retro_toybox",
+   "promotes_title": "Retro Toybox",
+   "audience": [
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "skyfighter_6_intro_zoom",
+   "type": "video",
+   "title": "Skyfighter 6: The Earth's Last Defender – intro (1080p)",
+   "file": "images/promo/skyfighter_6/skyfighter_6_intro_zoom.mp4",
+   "thumb": "images/promo/skyfighter_6/skyfighter_6_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/skyfighter_6/skyfighter_6_title.jpg",
+   "promotes": "skyfighter_6",
+   "promotes_title": "Skyfighter 6: The Earth's Last Defender",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "daywalker_hunt_simulator_intro_zoom",
+   "type": "video",
+   "title": "303 Daywalker's Hunt Simulator – intro (1080p)",
+   "file": "images/promo/daywalker_hunt_simulator/daywalker_hunt_simulator_intro_zoom.mp4",
+   "thumb": "images/promo/daywalker_hunt_simulator/daywalker_hunt_simulator_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/daywalker_hunt_simulator/daywalker_hunt_simulator_title.jpg",
+   "promotes": "daywalker_hunt_simulator",
+   "promotes_title": "303 Daywalker's Hunt Simulator",
+   "audience": [
+    "general"
+   ],
+   "mature": true,
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "crystal_summoner_intro_zoom",
+   "type": "video",
+   "title": "Crystal Summoner – intro (1080p)",
+   "file": "images/promo/crystal_summoner/crystal_summoner_intro_zoom.mp4",
+   "thumb": "images/promo/crystal_summoner/crystal_summoner_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/crystal_summoner/crystal_summoner_title.jpg",
+   "promotes": "crystal_summoner",
+   "promotes_title": "Crystal Summoner",
+   "audience": [
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "jukebox_junior_intro_zoom",
+   "type": "video",
+   "title": "Jukebox Junior – intro (1080p)",
+   "file": "images/promo/jukebox_junior/jukebox_junior_intro_zoom.mp4",
+   "thumb": "images/promo/jukebox_junior/jukebox_junior_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/jukebox_junior/jukebox_junior_title.jpg",
+   "promotes": "jukebox_junior",
+   "promotes_title": "Jukebox Junior",
+   "audience": [
+    "kids",
+    "big_kids"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "jukebox_junior_toddler_intro_zoom",
+   "type": "video",
+   "title": "Jukebox Junior: Toddler Edition – intro (1080p)",
+   "file": "images/promo/jukebox_junior_toddler/jukebox_junior_toddler_intro_zoom.mp4",
+   "thumb": "images/promo/jukebox_junior_toddler/jukebox_junior_toddler_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/jukebox_junior_toddler/jukebox_junior_toddler_title.jpg",
+   "promotes": "jukebox_junior_toddler",
+   "promotes_title": "Jukebox Junior: Toddler Edition",
+   "audience": [
+    "toddler"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "petrock_intro_zoom",
+   "type": "video",
+   "title": "Pet Rock: The Rock Show! – intro (1080p)",
+   "file": "images/promo/petrock/petrock_intro_zoom.mp4",
+   "thumb": "images/promo/petrock/petrock_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/petrock/petrock_title.jpg",
+   "promotes": "petrock",
+   "promotes_title": "Pet Rock: The Rock Show!",
+   "audience": [
+    "kids",
+    "big_kids"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "petrock_2_intro_zoom",
+   "type": "video",
+   "title": "Pet Rock 2: Live at Rock the Kennel – intro (1080p)",
+   "file": "images/promo/petrock_2/petrock_2_intro_zoom.mp4",
+   "thumb": "images/promo/petrock_2/petrock_2_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/petrock_2/petrock_2_title.jpg",
+   "promotes": "petrock_2",
+   "promotes_title": "Pet Rock 2: Live at Rock the Kennel",
+   "audience": [
+    "kids",
+    "big_kids"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "batnana_intro_zoom",
+   "type": "video",
+   "title": "Batnana: Defender of Rotten City – intro (1080p)",
+   "file": "images/promo/batnana/batnana_intro_zoom.mp4",
+   "thumb": "images/promo/batnana/batnana_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/batnana/batnana_title.jpg",
+   "promotes": "batnana",
+   "promotes_title": "Batnana: Defender of Rotten City",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "christmas_slay_intro_zoom",
+   "type": "video",
+   "title": "Christmas Slay: Santa's Nightmare Before Christmas – intro (1080p)",
+   "file": "images/promo/christmas_slay/christmas_slay_intro_zoom.mp4",
+   "thumb": "images/promo/christmas_slay/christmas_slay_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/christmas_slay/christmas_slay_title.jpg",
+   "promotes": "christmas_slay",
+   "promotes_title": "Christmas Slay: Santa's Nightmare Before Christmas",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "christmas_tree_lighting_intro_zoom",
+   "type": "video",
+   "title": "Christmas Tree Lighting: Follow the Lights Game – intro (1080p)",
+   "file": "images/promo/christmas_tree_lighting/christmas_tree_lighting_intro_zoom.mp4",
+   "thumb": "images/promo/christmas_tree_lighting/christmas_tree_lighting_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/christmas_tree_lighting/christmas_tree_lighting_title.jpg",
+   "promotes": "christmas_tree_lighting",
+   "promotes_title": "Christmas Tree Lighting: Follow the Lights Game",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "close_encounter_intro_zoom",
+   "type": "video",
+   "title": "Close Encounter – intro (1080p)",
+   "file": "images/promo/close_encounter/close_encounter_intro_zoom.mp4",
+   "thumb": "images/promo/close_encounter/close_encounter_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/close_encounter/close_encounter_title.jpg",
+   "promotes": "close_encounter",
+   "promotes_title": "Close Encounter",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "emerald_tablet_tarot_intro_zoom",
+   "type": "video",
+   "title": "Emerald Tablet Tarot – intro (1080p)",
+   "file": "images/promo/emerald_tablet_tarot/emerald_tablet_tarot_intro_zoom.mp4",
+   "thumb": "images/promo/emerald_tablet_tarot/emerald_tablet_tarot_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/emerald_tablet_tarot/emerald_tablet_tarot_title.jpg",
+   "promotes": "emerald_tablet_tarot",
+   "promotes_title": "Emerald Tablet Tarot",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "mick_jabbier_knock_out_intro_zoom",
+   "type": "video",
+   "title": "Mick Jabbier's Knock Out – intro (1080p)",
+   "file": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_intro_zoom.mp4",
+   "thumb": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title.jpg",
+   "promotes": "mick_jabbier_knock_out",
+   "promotes_title": "Mick Jabbier's Knock Out",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "skyfighter_6_earths_avenger_intro_zoom",
+   "type": "video",
+   "title": "Skyfighter 6: Earth's Avenger – intro (1080p)",
+   "file": "images/promo/skyfighter_6_earths_avenger/skyfighter_6_earths_avenger_intro_zoom.mp4",
+   "thumb": "images/promo/skyfighter_6_earths_avenger/skyfighter_6_earths_avenger_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/skyfighter_6_earths_avenger/skyfighter_6_earths_avenger_title.jpg",
+   "promotes": "skyfighter_6_earths_avenger",
+   "promotes_title": "Skyfighter 6: Earth's Avenger",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "gravebusters_intro_zoom",
+   "type": "video",
+   "title": "Gravebusters – intro (1080p)",
+   "file": "images/promo/gravebusters/gravebusters_intro_zoom.mp4",
+   "thumb": "images/promo/gravebusters/gravebusters_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/gravebusters/gravebusters_title.jpg",
+   "promotes": "gravebusters",
+   "promotes_title": "Gravebusters",
+   "audience": [
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "mask_mayhem_intro_zoom",
+   "type": "video",
+   "title": "Mask Mayhem – intro (1080p)",
+   "file": "images/promo/mask_mayhem/mask_mayhem_intro_zoom.mp4",
+   "thumb": "images/promo/mask_mayhem/mask_mayhem_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/mask_mayhem/mask_mayhem_title.jpg",
+   "promotes": "mask_mayhem",
+   "promotes_title": "Mask Mayhem",
+   "audience": [
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "paper_route_intro_zoom",
+   "type": "video",
+   "title": "Paper Route: Roku TV Edition – intro (1080p)",
+   "file": "images/promo/paper_route/paper_route_intro_zoom.mp4",
+   "thumb": "images/promo/paper_route/paper_route_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/paper_route/paper_route_title.jpg",
+   "promotes": "paper_route",
+   "promotes_title": "Paper Route: Roku TV Edition",
+   "audience": [
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "rampage_kaiju_intro_zoom",
+   "type": "video",
+   "title": "Rampage Kaiju – intro (1080p)",
+   "file": "images/promo/rampage_kaiju/rampage_kaiju_intro_zoom.mp4",
+   "thumb": "images/promo/rampage_kaiju/rampage_kaiju_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/rampage_kaiju/rampage_kaiju_title.jpg",
+   "promotes": "rampage_kaiju",
+   "promotes_title": "Rampage Kaiju",
+   "audience": [
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "first_responder_rush_intro_zoom",
+   "type": "video",
+   "title": "First Responder Rush – intro (1080p)",
+   "file": "images/promo/first_responder_rush/first_responder_rush_intro_zoom.mp4",
+   "thumb": "images/promo/first_responder_rush/first_responder_rush_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/first_responder_rush/first_responder_rush_title.jpg",
+   "promotes": "first_responder_rush",
+   "promotes_title": "First Responder Rush",
+   "audience": [
+    "kids",
+    "big_kids"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "shabbat_shalom_intro_zoom",
+   "type": "video",
+   "title": "Shabbat Shalom: Candles, Blessings & Kiddush – intro (1080p)",
+   "file": "images/promo/shabbat_shalom/shabbat_shalom_intro_zoom.mp4",
+   "thumb": "images/promo/shabbat_shalom/shabbat_shalom_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/shabbat_shalom/shabbat_shalom_title.jpg",
+   "promotes": "shabbat_shalom",
+   "promotes_title": "Shabbat Shalom: Candles, Blessings & Kiddush",
+   "audience": [
+    "jewish"
+   ],
+   "faith": "jewish",
+   "denomination": [
+    "all"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "dicebound_intro_zoom",
+   "type": "video",
+   "title": "Dicebound: RPG Dice Vault – intro (1080p)",
+   "file": "images/promo/dicebound/dicebound_intro_zoom.mp4",
+   "thumb": "images/promo/dicebound/dicebound_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/dicebound/dicebound_title.jpg",
+   "promotes": "dicebound",
+   "promotes_title": "Dicebound: RPG Dice Vault",
+   "audience": [
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "snake_nebro_grows_intro_zoom",
+   "type": "video",
+   "title": "Snake: Nebro Grows – Play & Learn – intro (1080p)",
+   "file": "images/promo/snake_nebro_grows/snake_nebro_grows_intro_zoom.mp4",
+   "thumb": "images/promo/snake_nebro_grows/snake_nebro_grows_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/snake_nebro_grows/snake_nebro_grows_title.jpg",
+   "promotes": "snake_nebro_grows",
+   "promotes_title": "Snake: Nebro Grows – Play & Learn",
+   "audience": [
+    "kids",
+    "big_kids"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "battle_axes_christmas_intro_zoom",
+   "type": "video",
+   "title": "Battle Axes: Kringle vs Krampus – intro (1080p)",
+   "file": "images/promo/battle_axes_christmas/battle_axes_christmas_intro_zoom.mp4",
+   "thumb": "images/promo/battle_axes_christmas/battle_axes_christmas_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/battle_axes_christmas/battle_axes_christmas_title.jpg",
+   "promotes": "battle_axes_christmas",
+   "promotes_title": "Battle Axes: Kringle vs Krampus",
+   "audience": [
+    "general"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  },
+  {
+   "id": "hanukkah_menorah_lighting_intro_zoom",
+   "type": "video",
+   "title": "Hanukkah Menorah Lighting – intro (1080p)",
+   "file": "images/promo/hanukkah_menorah_lighting/hanukkah_menorah_lighting_intro_zoom.mp4",
+   "thumb": "images/promo/hanukkah_menorah_lighting/hanukkah_menorah_lighting_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/hanukkah_menorah_lighting/hanukkah_menorah_lighting_title.jpg",
+   "promotes": "hanukkah_menorah_lighting",
+   "promotes_title": "Hanukkah Menorah Lighting",
+   "audience": [
+    "jewish"
+   ],
+   "faith": "jewish",
+   "denomination": [
+    "all"
+   ],
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made from the title art (fade-in and slow push-in, ends on the still)",
+   "license": "TO CONFIRM"
+  }
+ ],
+ "labels": {
+  "audience": [
+   "toddler",
+   "kids",
+   "big_kids",
+   "general"
+  ],
+  "genre": {
+   "toddler": [
+    "toddler"
+   ],
+   "kids": [
+    "kids"
+   ],
+   "general": [
+    "country",
+    "game",
+    "hip_hop",
+    "holiday",
+    "pop",
+    "retro",
+    "rnb",
+    "rock"
+   ],
+   "all_ages": [
+    "ambient",
+    "lofi"
+   ]
+  },
+  "mood": [
+   "calm",
+   "medium",
+   "upbeat"
+  ],
+  "notes": "bpm is estimated automatically (omitted for ambient). 'general' songs use a genre sub-label for stations. Ambient and LoFi are tagged for every audience so nap, study and easy-listening apps can all use them. 'version' marks live recordings; 'version_of' points to the studio track's id. Images: 'promotes' is the app id the image advertises; 'thumb' is a 480px preview; 'mature': true means never show in kids or family placements. Series songs: 'series', 'edition', 'character', 'song_id' (same for both versions of a song) and 'versus_of' (id of the opposing character's version). Religious apps carry 'faith' (jewish/christian) and 'denomination' (list; 'all' = suits every denomination). Items with a faith value must only be shown in religious apps of the same faith, never in regular games. Religious promo images use the faith as their audience (e.g. audience ['jewish']) so apps that filter by age group never show them; religious apps look for their faith value. Animated promos: role 'title_animated', a 3-second loop at 640x360, as GIF (type image) and MP4 (type video, smaller, no sound). 'still' points to the matching still image, which apps should show as the fallback. Intros: role 'title_intro', 1920x1080 MP4, 5 seconds, no sound, plays once and ends on the exact 'still' image so it can flow straight into the title screen. *_intro_zoom.mp4 are made from the still art; *_intro.mp4 is reserved for future fully animated intros.",
+  "version": [
+   "studio",
+   "live"
+  ],
+  "image_roles": [
+   "banner",
+   "icon",
+   "logo",
+   "poster",
+   "screenshot",
+   "title_animated",
+   "title_intro",
+   "title_screen"
+  ],
+  "faith": {
+   "jewish": [
+    "all"
+   ],
+   "christian": [
+    "all"
+   ]
+  }
+ }
+}

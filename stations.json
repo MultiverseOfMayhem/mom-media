@@ -1,0 +1,123 @@
+{
+ "version": 1,
+ "updated": "2026-11-29",
+ "notes": "Each station picks songs from library.json (type music) that match ALL listed fields. A song matches a list field if it has any of the listed values. Leave a field out to allow anything. If a station has \"clean\": true, skip items with explicit = true.",
+ "stations": [
+  {
+   "id": "rock",
+   "name": "Rock",
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rock"
+   ]
+  },
+  {
+   "id": "country",
+   "name": "Country",
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "country"
+   ]
+  },
+  {
+   "id": "rnb",
+   "name": "R&B",
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "rnb"
+   ]
+  },
+  {
+   "id": "toddler_tunes",
+   "name": "Toddler Tunes",
+   "audience": [
+    "toddler"
+   ],
+   "genre": [
+    "toddler"
+   ]
+  },
+  {
+   "id": "kids_hits",
+   "name": "Kids Hits",
+   "audience": [
+    "kids"
+   ],
+   "genre": [
+    "kids"
+   ]
+  },
+  {
+   "id": "rock_the_kennel",
+   "name": "Rock the Kennel (Live)",
+   "audience": [
+    "kids"
+   ],
+   "version": [
+    "live"
+   ]
+  },
+  {
+   "id": "bedtime",
+   "name": "Bedtime",
+   "audience": [
+    "toddler",
+    "kids"
+   ],
+   "mood": [
+    "calm"
+   ]
+  },
+  {
+   "id": "nap_time",
+   "name": "Nap Time",
+   "audience": [
+    "toddler",
+    "kids"
+   ],
+   "genre": [
+    "ambient"
+   ]
+  },
+  {
+   "id": "study",
+   "name": "Study",
+   "genre": [
+    "lofi",
+    "ambient"
+   ]
+  },
+  {
+   "id": "lofi",
+   "name": "LoFi",
+   "genre": [
+    "lofi"
+   ]
+  },
+  {
+   "id": "easy_listening",
+   "name": "Easy Listening",
+   "audience": [
+    "general"
+   ],
+   "genre": [
+    "ambient",
+    "lofi"
+   ]
+  },
+  {
+   "id": "christmas",
+   "name": "Christmas",
+   "genre": [
+    "holiday"
+   ],
+   "clean": true
+  }
+ ]
+}

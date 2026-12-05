@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mom Media · Media Library</title>
+<style>
+  :root { --bg:#f6f4ef; --card:#fff; --ink:#1d1d1f; --muted:#6b6b70; --line:#e4e1d8; --accent:#e8590c; --accent-ink:#fff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141414; --card:#1e1e1e; --ink:#f0f0f0; --muted:#9a9a9f; --line:#2e2e2e; --accent:#ff7a33; --accent-ink:#111; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:28px 20px 12px; max-width:960px; margin:0 auto; }
+  h1 { margin:0 0 4px; font-size:26px; letter-spacing:-.01em; }
+  .sub { color:var(--muted); margin:0; }
+  .notice { margin-top:10px; font-size:13px; color:var(--muted); }
+  .controls { max-width:960px; margin:0 auto; padding:8px 20px 4px; display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  input[type=search] { flex:1 1 240px; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:var(--card); color:var(--ink); font:inherit; }
+  .chip { border:1px solid var(--line); background:var(--card); color:var(--ink); padding:7px 12px; border-radius:999px; cursor:pointer; font:inherit; font-size:13px; }
+  .chip.on { background:var(--ink); color:var(--bg); border-color:var(--ink); }
+  main { max-width:960px; margin:0 auto; padding:8px 20px 40px; }
+  h2 { font-size:13px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:22px 0 8px; }
+  .row { display:grid; grid-template-columns:44px 1fr auto; gap:12px; align-items:center; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:10px 12px; margin-bottom:8px; }
+  .play { width:40px; height:40px; border-radius:50%; border:none; background:var(--accent); color:var(--accent-ink); cursor:pointer; font-size:16px; display:grid; place-items:center; }
+  .play:focus-visible, .chip:focus-visible, .copy:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+  .title { font-weight:600; }
+  .meta { color:var(--muted); font-size:12.5px; word-break:break-all; }
+  .tags span { display:inline-block; font-size:11.5px; padding:1px 7px; margin:3px 4px 0 0; border-radius:6px; background:var(--bg); border:1px solid var(--line); color:var(--muted); }
+  .warn { color:var(--accent); }
+  .copy { border:1px solid var(--line); background:transparent; color:var(--ink); border-radius:8px; padding:6px 10px; cursor:pointer; font:inherit; font-size:12.5px; white-space:nowrap; }
+  .empty, .err { color:var(--muted); padding:30px 0; text-align:center; }
+  .bar { height:3px; background:var(--line); border-radius:2px; margin-top:6px; overflow:hidden; display:none; }
+  .bar i { display:block; height:100%; width:0; background:var(--accent); }
+  .row.playing .bar { display:block; }
+  footer { max-width:960px; margin:0 auto; padding:0 20px 30px; color:var(--muted); font-size:12.5px; }
+  a { color:inherit; }
+  .row.img { grid-template-columns:120px 1fr auto; }
+  .thumb img { width:120px; height:67px; object-fit:cover; border-radius:8px; display:block; border:1px solid var(--line); }
+  .tags span.lab { background:var(--accent); color:var(--accent-ink); border-color:var(--accent); }
+  .rowlabel { font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin-right:6px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Media Library</h1>
+  <p class="sub" id="count">Loading…</p>
+  <p class="notice">Everything here is public: anyone with a link can play or download it.</p>
+</header>
+
+<div class="controls">
+  <input type="search" id="q" placeholder="Search titles, tags, file names…" aria-label="Search">
+  <div id="chips"></div>
+</div>
+<div class="controls"><div id="aud"></div></div>
+<div class="controls"><div id="gen"></div></div>
+<div class="controls"><div id="fai"></div></div>
+
+<main id="list"></main>
+
+<footer>
+  Master list: <a href="library.json">library.json</a> · <a href="stations.json">stations.json</a> ·
+  App catalogs: <a href="apps/petrock/catalog.json">Pet Rock</a>
+</footer>
+
+<script>
+const TYPE_NAMES = { music: "Music", sfx: "Sound effects", voice: "Voice", ambience: "Ambience", image: "Images", video: "Video" };
+const audio = new Audio();
+let items = [], filter = "all", aud = "all", gen = "all", fai = "all", current = null;
+const FAITHS = ["jewish", "christian"];
+const AUD_NAMES = { toddler: "Toddler", kids: "Kids", big_kids: "Big kids", general: "General" };
+const GEN_NAMES = { rnb: "R&B", hip_hop: "Hip-Hop", lofi: "LoFi" };
+const nice = (t, map) => map[t] || (t.charAt(0).toUpperCase() + t.slice(1).replace(/_/g, " "));
+
+function fmtTime(s) {
+  if (s == null) return "";
+  if (s < 10) return s + " s";
+  const m = Math.floor(s / 60), r = Math.round(s % 60);
+  return m + ":" + String(r).padStart(2, "0");
+}
+function esc(t) { return String(t ?? "").replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c])); }
+
+function render() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const shown = items.filter(it =>
+    (filter === "all" || it.type === filter) &&
+    (aud === "all" || (it.audience || []).includes(aud)) &&
+    (gen === "all" || (it.genre || []).includes(gen)) &&
+    (fai === "all" || it.faith === fai) &&
+    (!q || [it.id, it.title, it.file, it.mood, ...(it.tags || []), ...(it.genre || []), ...(it.audience || [])].join(" ").toLowerCase().includes(q)));
+  const list = document.getElementById("list");
+  if (!shown.length) { list.innerHTML = '<p class="empty">No matches.</p>'; return; }
+  const groups = {};
+  shown.forEach(it => (groups[it.type] ||= []).push(it));
+  list.innerHTML = Object.keys(groups).map(type => `
+    <h2>${esc(TYPE_NAMES[type] || type)} · ${groups[type].length}</h2>
+    ${groups[type].map(it => {
+      const lic = !it.license || /confirm/i.test(it.license)
+        ? '<span class="warn">license not confirmed</span>'
+        : `<span title="${esc(it.license)}">✓ licensed</span>`;
+      let bits = [fmtTime(it.duration_sec), it.bpm ? "~" + it.bpm + " bpm" : "", it.mood || "", it.explicit ? '<span class="warn">explicit</span>' : "", lic].filter(Boolean).join(" · ");
+      const labels = [...(it.audience || []).map(a => nice(a, AUD_NAMES)), ...(it.genre || []).filter(g => !(it.audience || []).includes(g)).map(g => nice(g, GEN_NAMES))];
+      if (it.type === "image" || it.type === "video") bits = [it.width && it.height ? it.width + "×" + it.height : "", it.role ? it.role.replace(/_/g, " ") : "", it.type === "video" ? "MP4" : (it.file.endsWith(".gif") ? "GIF" : ""), it.mature ? '<span class="warn">mature</span>' : "", lic].filter(Boolean).join(" · ");
+      const lead = (it.type === "image" || it.type === "video")
+        ? `<a class="thumb" href="${esc(it.file)}" target="_blank" rel="noopener"><img src="${esc(it.thumb || it.file)}" alt="${esc(it.title)}" loading="lazy"></a>`
+        : `<button class="play" aria-label="Play ${esc(it.title)}">▶</button>`;
+      return `<div class="row${(it.type === "image" || it.type === "video") ? " img" : ""}" data-file="${esc(it.file)}">
+        ${lead}
+        <div>
+          <div class="title">${esc(it.title)}</div>
+          <div class="meta">${esc(it.file)} · ${bits}</div>
+          <div class="tags">${labels.map(t => `<span class="lab">${esc(t)}</span>`).join("")}${(it.tags || []).filter(t => !(it.audience || []).includes(t)).map(t => `<span>${esc(t)}</span>`).join("")}</div>
+          <div class="bar"><i></i></div>
+        </div>
+        <button class="copy">Copy link</button>
+      </div>`;
+    }).join("")}`).join("");
+  if (current) markPlaying(current, !audio.paused);
+}
+
+function rowFor(file) { return [...document.querySelectorAll(".row")].find(r => r.dataset.file === file); }
+function markPlaying(file, on) {
+  document.querySelectorAll(".row").forEach(r => { r.classList.remove("playing"); r.querySelector(".play").textContent = "▶"; });
+  const r = rowFor(file);
+  if (r && on) { r.classList.add("playing"); r.querySelector(".play").textContent = "❚❚"; }
+}
+
+document.getElementById("list").addEventListener("click", e => {
+  const row = e.target.closest(".row"); if (!row) return;
+  const file = row.dataset.file;
+  if (e.target.closest(".play")) {
+    if (current === file && !audio.paused) { audio.pause(); markPlaying(file, false); return; }
+    if (current !== file) { audio.src = file; current = file; }
+    audio.play().then(() => markPlaying(file, true)).catch(() => alertRow(row, "Couldn't play"));
+  }
+  if (e.target.closest(".copy")) {
+    const url = new URL(file, location.href).href;
+    navigator.clipboard.writeText(url).then(() => alertRow(row, "Copied!"), () => prompt("Copy this link:", url));
+  }
+});
+function alertRow(row, msg) { const b = row.querySelector(".copy"); const o = "Copy link"; b.textContent = msg; setTimeout(() => b.textContent = o, 1400); }
+
+audio.addEventListener("timeupdate", () => {
+  const r = current && rowFor(current); if (!r || !audio.duration) return;
+  r.querySelector(".bar i").style.width = (audio.currentTime / audio.duration * 100) + "%";
+});
+audio.addEventListener("ended", () => markPlaying(current, false));
+
+document.getElementById("q").addEventListener("input", render);
+
+fetch("library.json", { cache: "no-store" })
+  .then(r => r.json())
+  .then(data => {
+    items = data.items || [];
+    document.getElementById("count").textContent = items.length + " files" + (data.updated ? " · updated " + data.updated : "");
+    const types = ["all", ...new Set(items.map(i => i.type))];
+    const chips = document.getElementById("chips");
+    chips.innerHTML = types.map(t => `<button class="chip${t === "all" ? " on" : ""}" data-t="${esc(t)}">${t === "all" ? "All" : esc(TYPE_NAMES[t] || t)}</button>`).join(" ");
+    chips.addEventListener("click", e => {
+      const b = e.target.closest(".chip"); if (!b) return;
+      filter = b.dataset.t;
+      chips.querySelectorAll(".chip").forEach(c => c.classList.toggle("on", c === b));
+      render();
+    });
+    const mkRow = (id, label, values, names, set) => {
+      const el = document.getElementById(id);
+      if (!values.length) return;
+      el.innerHTML = `<span class="rowlabel">${label}</span>` + ["all", ...values].map(v =>
+        `<button class="chip${v === "all" ? " on" : ""}" data-v="${esc(v)}">${v === "all" ? "Any" : esc(nice(v, names))}</button>`).join(" ");
+      el.addEventListener("click", e => {
+        const b = e.target.closest(".chip"); if (!b) return;
+        set(b.dataset.v);
+        el.querySelectorAll(".chip").forEach(c => c.classList.toggle("on", c === b));
+        render();
+      });
+    };
+    const order = ["toddler", "kids", "big_kids", "general"];
+    const auds = [...new Set(items.flatMap(i => i.audience || []))].filter(a => !FAITHS.includes(a)).sort((a, b) => order.indexOf(a) - order.indexOf(b));
+    const gens = [...new Set(items.flatMap(i => i.genre || []))].filter(g => !order.includes(g)).sort();
+    mkRow("aud", "Age", auds, AUD_NAMES, v => aud = v);
+    mkRow("gen", "Genre", gens, GEN_NAMES, v => gen = v);
+    const fais = [...new Set(items.map(i => i.faith).filter(Boolean))].sort();
+    mkRow("fai", "Faith", fais, {}, v => fai = v);
+    render();
+  })
+  .catch(() => {
+    document.getElementById("count").textContent = "";
+    document.getElementById("list").innerHTML = '<p class="err">Couldn\'t load library.json. (This page only works once it\'s on the website, not when opened from your computer.)</p>';
+  });
+</script>
+</body>
+</html>

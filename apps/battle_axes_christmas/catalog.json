@@ -1,0 +1,162 @@
+{
+ "version": 1,
+ "app": "battle_axes_christmas",
+ "title": "Battle Axes: Kringle vs Krampus",
+ "songs": [
+  {
+   "song_id": "rockin_christmas",
+   "title": "Rockin' Christmas",
+   "explicit": false,
+   "kringle": {
+    "audio": "music/kringle_rockin_christmas.mp3",
+    "duration_sec": 202,
+    "bpm": 123
+   },
+   "krampus": {
+    "audio": "music/krampus_rockin_christmas.mp3",
+    "duration_sec": 194,
+    "bpm": 100
+   }
+  },
+  {
+   "song_id": "rockin_christmas_solo",
+   "title": "Rockin' Christmas (Solo)",
+   "explicit": false,
+   "kringle": {
+    "audio": "music/kringle_rockin_christmas_solo.mp3",
+    "duration_sec": 268,
+    "bpm": 162
+   },
+   "krampus": {
+    "audio": "music/krampus_rockin_christmas_solo.mp3",
+    "duration_sec": 281,
+    "bpm": 135
+   }
+  },
+  {
+   "song_id": "the_christmas_ball",
+   "title": "The Christmas Ball",
+   "explicit": false,
+   "kringle": {
+    "audio": "music/kringle_the_christmas_ball.mp3",
+    "duration_sec": 271,
+    "bpm": 156
+   },
+   "krampus": {
+    "audio": "music/krampus_the_christmas_ball.mp3",
+    "duration_sec": 237,
+    "bpm": 147
+   }
+  },
+  {
+   "song_id": "william_stole_christmas",
+   "title": "William Stole Christmas",
+   "explicit": false,
+   "kringle": {
+    "audio": "music/kringle_william_stole_christmas.mp3",
+    "duration_sec": 241,
+    "bpm": 90
+   },
+   "krampus": {
+    "audio": "music/krampus_william_stole_christmas.mp3",
+    "duration_sec": 241,
+    "bpm": 79
+   }
+  },
+  {
+   "song_id": "christmas_on_the_horizon",
+   "title": "Christmas on the Horizon",
+   "explicit": false,
+   "kringle": {
+    "audio": "music/kringle_christmas_on_the_horizon.mp3",
+    "duration_sec": 210,
+    "bpm": 152
+   },
+   "krampus": {
+    "audio": "music/krampus_christmas_on_the_horizon.mp3",
+    "duration_sec": 215,
+    "bpm": 83
+   }
+  },
+  {
+   "song_id": "tin_star",
+   "title": "Tin Star",
+   "explicit": false,
+   "kringle": {
+    "audio": "music/kringle_tin_star.mp3",
+    "duration_sec": 214,
+    "bpm": 124
+   },
+   "krampus": {
+    "audio": "music/krampus_tin_star.mp3",
+    "duration_sec": 182,
+    "bpm": 130
+   }
+  },
+  {
+   "song_id": "christmas_groove",
+   "title": "Christmas Groove",
+   "explicit": false,
+   "kringle": {
+    "audio": "music/kringle_christmas_groove.mp3",
+    "duration_sec": 165,
+    "bpm": 105
+   },
+   "krampus": {
+    "audio": "music/krampus_christmas_groove.mp3",
+    "duration_sec": 185,
+    "bpm": 111
+   }
+  },
+  {
+   "song_id": "cowboy_christmas",
+   "title": "Cowboy Christmas",
+   "explicit": false,
+   "kringle": {
+    "audio": "music/kringle_cowboy_christmas.mp3",
+    "duration_sec": 223,
+    "bpm": 126
+   },
+   "krampus": {
+    "audio": "music/krampus_cowboy_christmas.mp3",
+    "duration_sec": 188,
+    "bpm": 144
+   }
+  },
+  {
+   "song_id": "merry_bloody_christmas",
+   "title": "Merry Bloody Christmas",
+   "explicit": true,
+   "kringle": {
+    "audio": "music/kringle_merry_bloody_christmas.mp3",
+    "duration_sec": 240,
+    "bpm": 101
+   },
+   "krampus": {
+    "audio": "music/krampus_merry_bloody_christmas.mp3",
+    "duration_sec": 246,
+    "bpm": 130
+   }
+  },
+  {
+   "song_id": "the_walk_to_nowhere",
+   "title": "The Walk to Nowhere",
+   "explicit": false,
+   "kringle": {
+    "audio": "music/kringle_the_walk_to_nowhere.mp3",
+    "duration_sec": 150,
+    "bpm": 89
+   }
+  },
+  {
+   "song_id": "iron_laugh",
+   "title": "Iron Laugh",
+   "explicit": false,
+   "krampus": {
+    "audio": "music/krampus_iron_laugh.mp3",
+    "duration_sec": 236,
+    "bpm": 123
+   }
+  }
+ ]
+}
