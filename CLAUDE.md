@@ -1,6 +1,6 @@
 # Multiverse of Mayhem media library: rules for Claude threads
 This repo is served live at https://media.multiverseofmayhem.studio/ (every push to main deploys in ~2 min).
-Full guide: MEDIA.md in the magic bean / app handoff.
+Full guides: docs/MEDIA.md, docs/STARTUP_SEQUENCE.md, docs/ADS.md (also in the magic bean).
 
 ## Adding to the library (any MoM thread can do this)
 The library is the GitHub repo **MultiverseOfMayhem/mom-media** (branch `main`). Every push goes live

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "items": [
   {
    "id": "lullabye_rock",
@@ -5377,7 +5377,7 @@
   {
    "id": "mom_logo_intro",
    "type": "video",
-   "title": "Multiverse of Mayhem – developer logo intro (1080p, 5.4 s, slow zoom-out, ends on still)",
+   "title": "Multiverse of Mayhem – developer logo intro (DEFAULT startup intro, silent, 5.4 s; pair with mom_logo_sting.wav)",
    "file": "images/brand/mom_logo_intro.mp4",
    "thumb": "images/brand/mom_logo.jpg",
    "width": 1920,
@@ -5403,7 +5403,7 @@
   {
    "id": "mom_logo_intro_v2",
    "type": "video",
-   "title": "Multiverse of Mayhem – developer logo intro v2 with sting (1080p, 6.5 s, ends on still)",
+   "title": "Multiverse of Mayhem – developer logo intro v2, sting built in (alternative; default is the silent intro + sting WAV)",
    "file": "images/brand/mom_logo_intro_v2.mp4",
    "thumb": "images/brand/mom_logo.jpg",
    "width": 1920,
@@ -5990,6 +5990,52 @@
    ],
    "source": "Made from the animated title GIF",
    "license": "TO CONFIRM"
+  },
+  {
+   "id": "mom_logo_sting_wav",
+   "type": "sfx",
+   "title": "Multiverse of Mayhem – logo sting WAV (for Roku SoundEffect, 6.5 s)",
+   "file": "sfx/brand/mom_logo_sting.wav",
+   "duration_sec": 6.5,
+   "sample_rate": 44100,
+   "bits": 16,
+   "channels": 2,
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "brand",
+    "logo",
+    "sting"
+   ],
+   "source": "Owner's Multiverse of Mayhem brand",
+   "license": "Owner's brand"
+  },
+  {
+   "id": "mom_logo_intro_first_hd",
+   "type": "image",
+   "title": "Multiverse of Mayhem – logo intro first frame, HD splash (1280x720)",
+   "file": "images/brand/mom_logo_intro_first_hd.jpg",
+   "width": 1280,
+   "height": 720,
+   "role": "splash",
+   "audience": [
+    "toddler",
+    "kids",
+    "big_kids",
+    "general"
+   ],
+   "tags": [
+    "brand",
+    "logo",
+    "splash"
+   ],
+   "source": "Owner's Multiverse of Mayhem brand",
+   "license": "Owner's brand"
   }
  ],
  "labels": {
