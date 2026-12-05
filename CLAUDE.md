@@ -1,0 +1,26 @@
+# Multiverse of Mayhem media library: rules for Claude threads
+This repo is served live at https://media.multiverseofmayhem.studio/ (every push to main deploys in ~2 min).
+Full guide: MEDIA.md in the magic bean / app handoff.
+
+## Adding to the library (any MoM thread can do this)
+The library is the GitHub repo **MultiverseOfMayhem/mom-media** (branch `main`). Every push goes live
+at `https://media.multiverseofmayhem.studio/` in about 2 minutes. Any Claude thread with GitHub linked
+can clone it, add files and push. The owner doesn't need to download, unzip or use GitHub Desktop.
+If your thread can't push, put the files in a zip for the owner to pass to the media thread.
+
+**House rules (every thread, every time):**
+1. **Get the latest first.** Clone or pull right before you start, and pull again just before pushing.
+2. **Add, never replace.** Never rename, move, re-encode or delete a published file. Live apps depend
+   on those addresses. New versions are new files (`name_v2.mp4`). Only the media thread may fix existing files.
+3. **Stay in your own space.** A game thread adds to `images/promo/<its id>/`, `apps/<its id>/`,
+   new songs in `music/`, new sounds in `sfx/<category>/`. Hands off `images/brand/`, `fonts/`,
+   `images/emoji/`, `ads/` and other games' folders.
+4. **Register every file** in `library.json` with the labels in the classification table (type,
+   audience, explicit, tags, role, source, license). New games also get a `promos.json` entry.
+   Edit only your own entries and keep the JSON valid.
+5. **Run the checker** (`python3 promo_tool.py <repo folder>`) before every push. Don't push if it
+   reports new errors.
+6. **Follow the formats:** standard promo set and title art rule above; MP3 128 kbps for music;
+   max 25 MB per file; lowercase_underscore names.
+7. **One clear commit per change** (e.g. "Add Snake promo set"). Then tell the owner what you added
+   so the media thread can update the tracker.
