@@ -18,7 +18,7 @@ If your thread can't push, put the files in a zip for the owner to pass to the m
 4. **Register every file** in `library.json` with the labels in the classification table (type,
    audience, explicit, tags, role, source, license). New games also get a `promos.json` entry.
    Edit only your own entries and keep the JSON valid.
-5. **Run the checker** (`python3 promo_tool.py <repo folder>`) before every push. Don't push if it
+5. **Run the checker** (`python3 promo_tool.py <repo folder>`, plus `python3 settle_tool.py <repo folder> --check` if you touched settle clips) before every push. Don't push if it
    reports new errors.
 6. **Follow the formats:** standard promo set and title art rule above; MP3 128 kbps for music;
    max 25 MB per file; lowercase_underscore names.

@@ -30,7 +30,7 @@ images/promo/<id>/              per-game promo set:
     <id>_title_anim.gif         3 s animated loop, 640x360
     <id>_title_anim.mp4         same loop as MP4 (preferred)
     <id>_intro_zoom.mp4         1080p 5 s intro, ends on the still
-    <id>_title_settle.mp4       640x360 6.4 s: plays the animation ONCE at half speed, rests on the still
+    <id>_title_settle.mp4       640x360 ~3.5 s (max 4 s): plays the loop ONCE at normal speed, eases (<=0.5 s) onto the exact still
 images/brand/                   developer logo: mom_logo.jpg, mom_logo_anim.gif,
                                 mom_logo_intro.mp4 (DEFAULT startup intro, silent),
                                 mom_logo_intro_v2.mp4 (alternative, sting built in),
@@ -58,7 +58,11 @@ ads/                            ad config (house ads later)
 
 ### Standard promo set (every game with art)
 `image` (title still) · `thumb` · `qr` (live games) · `intro` (1080p zoom intro) · and, when the game
-has an animated GIF: `anim`, `anim_mp4` (3 s loop) and **`anim_settle`** (plays once, rests on the still).
+has an animated GIF: `anim`, `anim_mp4` (3 s loop) and **`anim_settle`** (plays once at normal speed, rests on the still).
+Every game with `anim_mp4` must also have `anim_settle` (plug-in 1.3.7 shows the still only without one).
+**Settle clip spec:** one pass of the loop at NORMAL speed, then an ease of 0.5 s or less onto the EXACT still;
+~3.5 s, max 4.0 s; 640x360, 30 fps, H.264 Main, yuv420p, no audio, +faststart. Make and check them with
+`settle_tool.py` (`python3 settle_tool.py <repo> --check` before every push that touches settle clips).
 **Title art rule:** `<id>_title.jpg` must be the exact last frame of `<id>_intro_zoom.mp4`.
 Apps bundle that file for their own title screen.
 
@@ -118,7 +122,7 @@ The guides themselves (MEDIA.md, ADS.md, STARTUP_SEQUENCE.md) are also in the li
 4. **Register every file** in `library.json` with the labels in the classification table (type,
    audience, explicit, tags, role, source, license). New games also get a `promos.json` entry.
    Edit only your own entries and keep the JSON valid.
-5. **Run the checker** (`python3 promo_tool.py <repo folder>`) before every push. Don't push if it
+5. **Run the checker** (`python3 promo_tool.py <repo folder>`, plus `python3 settle_tool.py <repo folder> --check` if you touched settle clips) before every push. Don't push if it
    reports new errors.
 6. **Follow the formats:** standard promo set and title art rule above; MP3 128 kbps for music;
    max 25 MB per file; lowercase_underscore names.

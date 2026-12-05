@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated": "2026-12-05",
-  "notes": "Cross-promo list read live by every app's MORE GAMES carousel. Edit here; apps pick it up on their own. Games with a 'faith' value are religious apps: they appear only in religious apps of the same faith (enforced with only_in until apps support a 'faiths' setting). Optional 'anim' (GIF) and 'anim_mp4' (MP4, smaller) are 3-second looping animated versions of 'image'; apps that don't support them keep using 'image'. Optional 'intro' is a 5-second 1080p MP4 that ends on 'image'. Optional 'anim_settle' is a 640x360 clip that plays the animation once at half speed and ends on the still (front card).",
+  "notes": "Cross-promo list read live by every app's MORE GAMES carousel. Edit here; apps pick it up on their own. Games with a 'faith' value are religious apps: they appear only in religious apps of the same faith (enforced with only_in until apps support a 'faiths' setting). Optional 'anim' (GIF) and 'anim_mp4' (MP4, smaller) are 3-second looping animated versions of 'image'; apps that don't support them keep using 'image'. Optional 'intro' is a 5-second 1080p MP4 that ends on 'image'. Optional 'anim_settle' is a 640x360 clip that plays the animation once at normal speed (~3.5 s, max 4 s) and ends on the still (front card).",
   "categories": {
     "audience": [
       "toddler",
