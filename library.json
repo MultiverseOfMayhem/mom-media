@@ -6036,6 +6036,1952 @@
    ],
    "source": "Owner's Multiverse of Mayhem brand",
    "license": "Owner's brand"
+  },
+  {
+   "id": "mjko_music_menu",
+   "file": "apps/mick_jabbier_knock_out/v1/sounds/music_menu.mp3",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "music",
+   "title": "Mick Jabber's Knock Out - menu music (loop)",
+   "duration_sec": 16.3,
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "game_loop",
+    "rock"
+   ]
+  },
+  {
+   "id": "mjko_bg_club",
+   "file": "apps/mick_jabbier_knock_out/v1/images/bg/club.jpg",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "title": "Mick Jabber's Knock Out - club venue background",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "background",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_bg_arena",
+   "file": "apps/mick_jabbier_knock_out/v1/images/bg/arena.jpg",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "title": "Mick Jabber's Knock Out - arena venue background",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "background",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_bg_stadium",
+   "file": "apps/mick_jabbier_knock_out/v1/images/bg/stadium.jpg",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "title": "Mick Jabber's Knock Out - stadium venue background",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "background",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_bell",
+   "file": "apps/mick_jabbier_knock_out/v1/sounds/bell.wav",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "sfx",
+   "title": "Mick Jabber's Knock Out - bell sound",
+   "duration_sec": 2.3,
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "boxing",
+    "bell"
+   ]
+  },
+  {
+   "id": "mjko_cheer",
+   "file": "apps/mick_jabbier_knock_out/v1/sounds/cheer.wav",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "sfx",
+   "title": "Mick Jabber's Knock Out - cheer sound",
+   "duration_sec": 2.0,
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "boxing",
+    "cheer"
+   ]
+  },
+  {
+   "id": "mjko_ko",
+   "file": "apps/mick_jabbier_knock_out/v1/sounds/ko.wav",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "sfx",
+   "title": "Mick Jabber's Knock Out - ko sound",
+   "duration_sec": 1.4,
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "boxing",
+    "ko"
+   ]
+  },
+  {
+   "id": "mjko_encore",
+   "file": "apps/mick_jabbier_knock_out/v1/sounds/encore.wav",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "sfx",
+   "title": "Mick Jabber's Knock Out - encore sound",
+   "duration_sec": 1.4,
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "boxing",
+    "encore"
+   ]
+  },
+  {
+   "id": "mjko_ooh",
+   "file": "apps/mick_jabbier_knock_out/v1/sounds/ooh.wav",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "sfx",
+   "title": "Mick Jabber's Knock Out - ooh sound",
+   "duration_sec": 1.2,
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "boxing",
+    "ooh"
+   ]
+  },
+  {
+   "id": "mjko_music_fight",
+   "file": "apps/mick_jabbier_knock_out/v1/sounds/music_fight.mp3",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "music",
+   "title": "Mick Jabber's Knock Out - fight music (loop)",
+   "duration_sec": 25.3,
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "game_loop",
+    "rock"
+   ]
+  },
+  {
+   "id": "mjko_opp_kid_torso",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/kid/torso.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 360,
+   "height": 520,
+   "title": "Mick Jabber's Knock Out - Kid Feedback torso",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_kid_hips",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/kid/hips.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 325,
+   "height": 400,
+   "title": "Mick Jabber's Knock Out - Kid Feedback hips",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_kid_head_attack",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/kid/head_attack.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 354,
+   "height": 542,
+   "title": "Mick Jabber's Knock Out - Kid Feedback head attack",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_kid_head_tell",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/kid/head_tell.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 354,
+   "height": 542,
+   "title": "Mick Jabber's Knock Out - Kid Feedback head tell",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_kid_head_hurt",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/kid/head_hurt.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 354,
+   "height": 542,
+   "title": "Mick Jabber's Knock Out - Kid Feedback head hurt",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_kid_head_dazed",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/kid/head_dazed.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 354,
+   "height": 542,
+   "title": "Mick Jabber's Knock Out - Kid Feedback head dazed",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_kid_head_ko",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/kid/head_ko.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 354,
+   "height": 542,
+   "title": "Mick Jabber's Knock Out - Kid Feedback head ko",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_kid_head_taunt",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/kid/head_taunt.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 354,
+   "height": 542,
+   "title": "Mick Jabber's Knock Out - Kid Feedback head taunt",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_kid_glove_l",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/kid/glove_l.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 160,
+   "height": 190,
+   "title": "Mick Jabber's Knock Out - Kid Feedback glove l",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_kid_glove_r",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/kid/glove_r.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 160,
+   "height": 190,
+   "title": "Mick Jabber's Knock Out - Kid Feedback glove r",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_kid_sleeve_l",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/kid/sleeve_l.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 140,
+   "height": 160,
+   "title": "Mick Jabber's Knock Out - Kid Feedback sleeve l",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_kid_sleeve_r",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/kid/sleeve_r.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 140,
+   "height": 160,
+   "title": "Mick Jabber's Knock Out - Kid Feedback sleeve r",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_disco_torso",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/disco/torso.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 428,
+   "height": 520,
+   "title": "Mick Jabber's Knock Out - Disco Duke torso",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_disco_hips",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/disco/hips.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 390,
+   "height": 400,
+   "title": "Mick Jabber's Knock Out - Disco Duke hips",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_disco_head_attack",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/disco/head_attack.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 425,
+   "height": 515,
+   "title": "Mick Jabber's Knock Out - Disco Duke head attack",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_disco_head_tell",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/disco/head_tell.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 425,
+   "height": 515,
+   "title": "Mick Jabber's Knock Out - Disco Duke head tell",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_disco_head_hurt",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/disco/head_hurt.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 425,
+   "height": 515,
+   "title": "Mick Jabber's Knock Out - Disco Duke head hurt",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_disco_head_dazed",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/disco/head_dazed.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 425,
+   "height": 515,
+   "title": "Mick Jabber's Knock Out - Disco Duke head dazed",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_disco_head_ko",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/disco/head_ko.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 425,
+   "height": 515,
+   "title": "Mick Jabber's Knock Out - Disco Duke head ko",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_disco_head_taunt",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/disco/head_taunt.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 425,
+   "height": 515,
+   "title": "Mick Jabber's Knock Out - Disco Duke head taunt",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_disco_glove_l",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/disco/glove_l.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 160,
+   "height": 190,
+   "title": "Mick Jabber's Knock Out - Disco Duke glove l",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_disco_glove_r",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/disco/glove_r.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 160,
+   "height": 190,
+   "title": "Mick Jabber's Knock Out - Disco Duke glove r",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_ron_torso",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/ron/torso.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 612,
+   "height": 520,
+   "title": "Mick Jabber's Knock Out - Big Roadie Ron torso",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_ron_hips",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/ron/hips.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 523,
+   "height": 400,
+   "title": "Mick Jabber's Knock Out - Big Roadie Ron hips",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_ron_head_attack",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/ron/head_attack.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 341,
+   "height": 524,
+   "title": "Mick Jabber's Knock Out - Big Roadie Ron head attack",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_ron_head_tell",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/ron/head_tell.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 341,
+   "height": 524,
+   "title": "Mick Jabber's Knock Out - Big Roadie Ron head tell",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_ron_head_hurt",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/ron/head_hurt.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 341,
+   "height": 524,
+   "title": "Mick Jabber's Knock Out - Big Roadie Ron head hurt",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_ron_head_dazed",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/ron/head_dazed.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 341,
+   "height": 524,
+   "title": "Mick Jabber's Knock Out - Big Roadie Ron head dazed",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_ron_head_ko",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/ron/head_ko.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 341,
+   "height": 524,
+   "title": "Mick Jabber's Knock Out - Big Roadie Ron head ko",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_ron_head_taunt",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/ron/head_taunt.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 341,
+   "height": 524,
+   "title": "Mick Jabber's Knock Out - Big Roadie Ron head taunt",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_ron_glove_l",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/ron/glove_l.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 160,
+   "height": 190,
+   "title": "Mick Jabber's Knock Out - Big Roadie Ron glove l",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_ron_glove_r",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/ron/glove_r.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 160,
+   "height": 190,
+   "title": "Mick Jabber's Knock Out - Big Roadie Ron glove r",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_dj_torso",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/dj/torso.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 396,
+   "height": 520,
+   "title": "Mick Jabber's Knock Out - Dj Drop torso",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_dj_hips",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/dj/hips.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 352,
+   "height": 400,
+   "title": "Mick Jabber's Knock Out - Dj Drop hips",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_dj_head_attack",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/dj/head_attack.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 341,
+   "height": 501,
+   "title": "Mick Jabber's Knock Out - Dj Drop head attack",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_dj_head_tell",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/dj/head_tell.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 341,
+   "height": 501,
+   "title": "Mick Jabber's Knock Out - Dj Drop head tell",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_dj_head_hurt",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/dj/head_hurt.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 341,
+   "height": 501,
+   "title": "Mick Jabber's Knock Out - Dj Drop head hurt",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_dj_head_dazed",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/dj/head_dazed.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 341,
+   "height": 501,
+   "title": "Mick Jabber's Knock Out - Dj Drop head dazed",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_dj_head_ko",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/dj/head_ko.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 341,
+   "height": 501,
+   "title": "Mick Jabber's Knock Out - Dj Drop head ko",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_dj_head_taunt",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/dj/head_taunt.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 341,
+   "height": 501,
+   "title": "Mick Jabber's Knock Out - Dj Drop head taunt",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_dj_glove_l",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/dj/glove_l.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 160,
+   "height": 190,
+   "title": "Mick Jabber's Knock Out - Dj Drop glove l",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_dj_glove_r",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/dj/glove_r.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 160,
+   "height": 190,
+   "title": "Mick Jabber's Knock Out - Dj Drop glove r",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_strings_torso",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/strings/torso.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 380,
+   "height": 540,
+   "title": "Mick Jabber's Knock Out - Sir Reginald Strings torso",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_strings_hips",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/strings/hips.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 376,
+   "height": 420,
+   "title": "Mick Jabber's Knock Out - Sir Reginald Strings hips",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_strings_head_attack",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/strings/head_attack.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 313,
+   "height": 515,
+   "title": "Mick Jabber's Knock Out - Sir Reginald Strings head attack",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_strings_head_tell",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/strings/head_tell.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 313,
+   "height": 515,
+   "title": "Mick Jabber's Knock Out - Sir Reginald Strings head tell",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_strings_head_hurt",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/strings/head_hurt.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 313,
+   "height": 515,
+   "title": "Mick Jabber's Knock Out - Sir Reginald Strings head hurt",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_strings_head_dazed",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/strings/head_dazed.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 313,
+   "height": 515,
+   "title": "Mick Jabber's Knock Out - Sir Reginald Strings head dazed",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_strings_head_ko",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/strings/head_ko.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 313,
+   "height": 515,
+   "title": "Mick Jabber's Knock Out - Sir Reginald Strings head ko",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_strings_head_taunt",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/strings/head_taunt.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 313,
+   "height": 515,
+   "title": "Mick Jabber's Knock Out - Sir Reginald Strings head taunt",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_strings_glove_l",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/strings/glove_l.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 160,
+   "height": 190,
+   "title": "Mick Jabber's Knock Out - Sir Reginald Strings glove l",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_strings_glove_r",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/strings/glove_r.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 160,
+   "height": 190,
+   "title": "Mick Jabber's Knock Out - Sir Reginald Strings glove r",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_critic_torso",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/critic/torso.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 420,
+   "height": 530,
+   "title": "Mick Jabber's Knock Out - The Critic torso",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_critic_hips",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/critic/hips.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 373,
+   "height": 400,
+   "title": "Mick Jabber's Knock Out - The Critic hips",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_critic_head_attack",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/critic/head_attack.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 364,
+   "height": 524,
+   "title": "Mick Jabber's Knock Out - The Critic head attack",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_critic_head_tell",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/critic/head_tell.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 364,
+   "height": 524,
+   "title": "Mick Jabber's Knock Out - The Critic head tell",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_critic_head_hurt",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/critic/head_hurt.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 364,
+   "height": 524,
+   "title": "Mick Jabber's Knock Out - The Critic head hurt",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_critic_head_dazed",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/critic/head_dazed.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 364,
+   "height": 524,
+   "title": "Mick Jabber's Knock Out - The Critic head dazed",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_critic_head_ko",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/critic/head_ko.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 364,
+   "height": 524,
+   "title": "Mick Jabber's Knock Out - The Critic head ko",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_critic_head_taunt",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/critic/head_taunt.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 364,
+   "height": 524,
+   "title": "Mick Jabber's Knock Out - The Critic head taunt",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_critic_glove_l",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/critic/glove_l.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 160,
+   "height": 190,
+   "title": "Mick Jabber's Knock Out - The Critic glove l",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_critic_glove_r",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/critic/glove_r.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 160,
+   "height": 190,
+   "title": "Mick Jabber's Knock Out - The Critic glove r",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_encore_torso",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/encore/torso.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 578,
+   "height": 540,
+   "title": "Mick Jabber's Knock Out - Madame Encore torso",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_encore_hips",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/encore/hips.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 425,
+   "height": 400,
+   "title": "Mick Jabber's Knock Out - Madame Encore hips",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_encore_head_attack",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/encore/head_attack.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 448,
+   "height": 582,
+   "title": "Mick Jabber's Knock Out - Madame Encore head attack",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_encore_head_tell",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/encore/head_tell.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 448,
+   "height": 582,
+   "title": "Mick Jabber's Knock Out - Madame Encore head tell",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_encore_head_hurt",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/encore/head_hurt.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 448,
+   "height": 582,
+   "title": "Mick Jabber's Knock Out - Madame Encore head hurt",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_encore_head_dazed",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/encore/head_dazed.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 448,
+   "height": 582,
+   "title": "Mick Jabber's Knock Out - Madame Encore head dazed",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_encore_head_ko",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/encore/head_ko.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 448,
+   "height": 582,
+   "title": "Mick Jabber's Knock Out - Madame Encore head ko",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_encore_head_taunt",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/encore/head_taunt.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 448,
+   "height": 582,
+   "title": "Mick Jabber's Knock Out - Madame Encore head taunt",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_encore_glove_l",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/encore/glove_l.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 160,
+   "height": 190,
+   "title": "Mick Jabber's Knock Out - Madame Encore glove l",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_encore_glove_r",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/encore/glove_r.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 160,
+   "height": 190,
+   "title": "Mick Jabber's Knock Out - Madame Encore glove r",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_baron_torso",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/baron/torso.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 491,
+   "height": 530,
+   "title": "Mick Jabber's Knock Out - Baron Von Royalty torso",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_baron_hips",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/baron/hips.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 446,
+   "height": 400,
+   "title": "Mick Jabber's Knock Out - Baron Von Royalty hips",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_baron_head_attack",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/baron/head_attack.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 364,
+   "height": 524,
+   "title": "Mick Jabber's Knock Out - Baron Von Royalty head attack",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_baron_head_tell",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/baron/head_tell.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 364,
+   "height": 524,
+   "title": "Mick Jabber's Knock Out - Baron Von Royalty head tell",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_baron_head_hurt",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/baron/head_hurt.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 364,
+   "height": 524,
+   "title": "Mick Jabber's Knock Out - Baron Von Royalty head hurt",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_baron_head_dazed",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/baron/head_dazed.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 364,
+   "height": 524,
+   "title": "Mick Jabber's Knock Out - Baron Von Royalty head dazed",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_baron_head_ko",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/baron/head_ko.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 364,
+   "height": 524,
+   "title": "Mick Jabber's Knock Out - Baron Von Royalty head ko",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_baron_head_taunt",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/baron/head_taunt.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 364,
+   "height": 524,
+   "title": "Mick Jabber's Knock Out - Baron Von Royalty head taunt",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_baron_glove_l",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/baron/glove_l.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 160,
+   "height": 190,
+   "title": "Mick Jabber's Knock Out - Baron Von Royalty glove l",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_baron_glove_r",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/baron/glove_r.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 160,
+   "height": 190,
+   "title": "Mick Jabber's Knock Out - Baron Von Royalty glove r",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
+  },
+  {
+   "id": "mjko_opp_baron_contract",
+   "file": "apps/mick_jabbier_knock_out/v1/images/opp/baron/contract.png",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "app": "mick_jabbier_knock_out",
+   "source": "Made for Mick Jabber's Knock Out by its Claude game thread, Nov-Dec 2026 (art drawn in code from the game's character designs; audio synthesized in code)",
+   "license": "Original work made for Multiverse of Mayhem",
+   "type": "image",
+   "width": 140,
+   "height": 180,
+   "title": "Mick Jabber's Knock Out - Baron Von Royalty contract",
+   "tags": [
+    "mick_jabbier_knock_out",
+    "app_asset",
+    "character_part",
+    "boxing"
+   ]
   }
  ],
  "labels": {

@@ -1,0 +1,381 @@
+{
+ "version": 1,
+ "app": "mick_jabbier_knock_out",
+ "title": "Mick Jabber's Knock Out",
+ "notes": "Streamed game media for the Roku app (v1.1.1+). The app downloads these into cachefs: after the MoM startup and caches them. Paths in the app keep their original case; the files here are lowercase (the app lowercases the path when it builds the URL). Never rename or replace: a new set goes in v2/.",
+ "base": "apps/mick_jabbier_knock_out/v1/",
+ "files": [
+  {
+   "path": "sounds/music_menu.mp3",
+   "bytes": 261268
+  },
+  {
+   "path": "images/bg/club.jpg",
+   "bytes": 208865
+  },
+  {
+   "path": "images/bg/arena.jpg",
+   "bytes": 182926
+  },
+  {
+   "path": "images/bg/stadium.jpg",
+   "bytes": 195575
+  },
+  {
+   "path": "sounds/bell.wav",
+   "bytes": 202900
+  },
+  {
+   "path": "sounds/cheer.wav",
+   "bytes": 176444
+  },
+  {
+   "path": "sounds/ko.wav",
+   "bytes": 123522
+  },
+  {
+   "path": "sounds/encore.wav",
+   "bytes": 123522
+  },
+  {
+   "path": "sounds/ooh.wav",
+   "bytes": 105884
+  },
+  {
+   "path": "sounds/music_fight.mp3",
+   "bytes": 405464
+  },
+  {
+   "path": "images/opp/kid/torso.png",
+   "bytes": 12752
+  },
+  {
+   "path": "images/opp/kid/hips.png",
+   "bytes": 9518
+  },
+  {
+   "path": "images/opp/kid/head_attack.png",
+   "bytes": 15402
+  },
+  {
+   "path": "images/opp/kid/head_tell.png",
+   "bytes": 14997
+  },
+  {
+   "path": "images/opp/kid/head_hurt.png",
+   "bytes": 15422
+  },
+  {
+   "path": "images/opp/kid/head_dazed.png",
+   "bytes": 13973
+  },
+  {
+   "path": "images/opp/kid/head_ko.png",
+   "bytes": 11483
+  },
+  {
+   "path": "images/opp/kid/head_taunt.png",
+   "bytes": 14369
+  },
+  {
+   "path": "images/opp/kid/glove_l.png",
+   "bytes": 3799
+  },
+  {
+   "path": "images/opp/kid/glove_r.png",
+   "bytes": 3785
+  },
+  {
+   "path": "images/opp/kid/sleeve_l.png",
+   "bytes": 2500
+  },
+  {
+   "path": "images/opp/kid/sleeve_r.png",
+   "bytes": 2479
+  },
+  {
+   "path": "images/opp/disco/torso.png",
+   "bytes": 16378
+  },
+  {
+   "path": "images/opp/disco/hips.png",
+   "bytes": 10258
+  },
+  {
+   "path": "images/opp/disco/head_attack.png",
+   "bytes": 16589
+  },
+  {
+   "path": "images/opp/disco/head_tell.png",
+   "bytes": 16883
+  },
+  {
+   "path": "images/opp/disco/head_hurt.png",
+   "bytes": 16596
+  },
+  {
+   "path": "images/opp/disco/head_dazed.png",
+   "bytes": 17022
+  },
+  {
+   "path": "images/opp/disco/head_ko.png",
+   "bytes": 13978
+  },
+  {
+   "path": "images/opp/disco/head_taunt.png",
+   "bytes": 16704
+  },
+  {
+   "path": "images/opp/disco/glove_l.png",
+   "bytes": 4173
+  },
+  {
+   "path": "images/opp/disco/glove_r.png",
+   "bytes": 4168
+  },
+  {
+   "path": "images/opp/ron/torso.png",
+   "bytes": 16507
+  },
+  {
+   "path": "images/opp/ron/hips.png",
+   "bytes": 12407
+  },
+  {
+   "path": "images/opp/ron/head_attack.png",
+   "bytes": 13051
+  },
+  {
+   "path": "images/opp/ron/head_tell.png",
+   "bytes": 13652
+  },
+  {
+   "path": "images/opp/ron/head_hurt.png",
+   "bytes": 13611
+  },
+  {
+   "path": "images/opp/ron/head_dazed.png",
+   "bytes": 14025
+  },
+  {
+   "path": "images/opp/ron/head_ko.png",
+   "bytes": 12164
+  },
+  {
+   "path": "images/opp/ron/head_taunt.png",
+   "bytes": 11783
+  },
+  {
+   "path": "images/opp/ron/glove_l.png",
+   "bytes": 3859
+  },
+  {
+   "path": "images/opp/ron/glove_r.png",
+   "bytes": 3833
+  },
+  {
+   "path": "images/opp/dj/torso.png",
+   "bytes": 17440
+  },
+  {
+   "path": "images/opp/dj/hips.png",
+   "bytes": 10204
+  },
+  {
+   "path": "images/opp/dj/head_attack.png",
+   "bytes": 8230
+  },
+  {
+   "path": "images/opp/dj/head_tell.png",
+   "bytes": 8153
+  },
+  {
+   "path": "images/opp/dj/head_hurt.png",
+   "bytes": 9583
+  },
+  {
+   "path": "images/opp/dj/head_dazed.png",
+   "bytes": 10483
+  },
+  {
+   "path": "images/opp/dj/head_ko.png",
+   "bytes": 7803
+  },
+  {
+   "path": "images/opp/dj/head_taunt.png",
+   "bytes": 7559
+  },
+  {
+   "path": "images/opp/dj/glove_l.png",
+   "bytes": 3621
+  },
+  {
+   "path": "images/opp/dj/glove_r.png",
+   "bytes": 3615
+  },
+  {
+   "path": "images/opp/strings/torso.png",
+   "bytes": 14194
+  },
+  {
+   "path": "images/opp/strings/hips.png",
+   "bytes": 12926
+  },
+  {
+   "path": "images/opp/strings/head_attack.png",
+   "bytes": 11548
+  },
+  {
+   "path": "images/opp/strings/head_tell.png",
+   "bytes": 10942
+  },
+  {
+   "path": "images/opp/strings/head_hurt.png",
+   "bytes": 10539
+  },
+  {
+   "path": "images/opp/strings/head_dazed.png",
+   "bytes": 10963
+  },
+  {
+   "path": "images/opp/strings/head_ko.png",
+   "bytes": 9493
+  },
+  {
+   "path": "images/opp/strings/head_taunt.png",
+   "bytes": 10535
+  },
+  {
+   "path": "images/opp/strings/glove_l.png",
+   "bytes": 4143
+  },
+  {
+   "path": "images/opp/strings/glove_r.png",
+   "bytes": 4144
+  },
+  {
+   "path": "images/opp/critic/torso.png",
+   "bytes": 13641
+  },
+  {
+   "path": "images/opp/critic/hips.png",
+   "bytes": 9249
+  },
+  {
+   "path": "images/opp/critic/head_attack.png",
+   "bytes": 12052
+  },
+  {
+   "path": "images/opp/critic/head_tell.png",
+   "bytes": 11140
+  },
+  {
+   "path": "images/opp/critic/head_hurt.png",
+   "bytes": 11880
+  },
+  {
+   "path": "images/opp/critic/head_dazed.png",
+   "bytes": 12553
+  },
+  {
+   "path": "images/opp/critic/head_ko.png",
+   "bytes": 10667
+  },
+  {
+   "path": "images/opp/critic/head_taunt.png",
+   "bytes": 11265
+  },
+  {
+   "path": "images/opp/critic/glove_l.png",
+   "bytes": 3893
+  },
+  {
+   "path": "images/opp/critic/glove_r.png",
+   "bytes": 3879
+  },
+  {
+   "path": "images/opp/encore/torso.png",
+   "bytes": 19582
+  },
+  {
+   "path": "images/opp/encore/hips.png",
+   "bytes": 10000
+  },
+  {
+   "path": "images/opp/encore/head_attack.png",
+   "bytes": 18722
+  },
+  {
+   "path": "images/opp/encore/head_tell.png",
+   "bytes": 17999
+  },
+  {
+   "path": "images/opp/encore/head_hurt.png",
+   "bytes": 17930
+  },
+  {
+   "path": "images/opp/encore/head_dazed.png",
+   "bytes": 19056
+  },
+  {
+   "path": "images/opp/encore/head_ko.png",
+   "bytes": 18173
+  },
+  {
+   "path": "images/opp/encore/head_taunt.png",
+   "bytes": 18059
+  },
+  {
+   "path": "images/opp/encore/glove_l.png",
+   "bytes": 4753
+  },
+  {
+   "path": "images/opp/encore/glove_r.png",
+   "bytes": 4747
+  },
+  {
+   "path": "images/opp/baron/torso.png",
+   "bytes": 17285
+  },
+  {
+   "path": "images/opp/baron/hips.png",
+   "bytes": 10855
+  },
+  {
+   "path": "images/opp/baron/head_attack.png",
+   "bytes": 11500
+  },
+  {
+   "path": "images/opp/baron/head_tell.png",
+   "bytes": 11064
+  },
+  {
+   "path": "images/opp/baron/head_hurt.png",
+   "bytes": 11212
+  },
+  {
+   "path": "images/opp/baron/head_dazed.png",
+   "bytes": 11780
+  },
+  {
+   "path": "images/opp/baron/head_ko.png",
+   "bytes": 11015
+  },
+  {
+   "path": "images/opp/baron/head_taunt.png",
+   "bytes": 10864
+  },
+  {
+   "path": "images/opp/baron/glove_l.png",
+   "bytes": 3456
+  },
+  {
+   "path": "images/opp/baron/glove_r.png",
+   "bytes": 3421
+  },
+  {
+   "path": "images/opp/baron/contract.png",
+   "bytes": 2233
+  }
+ ]
+}
