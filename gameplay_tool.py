@@ -77,6 +77,9 @@ def main():
                 problems.append(f"{rel}: not registered in library.json")
             else:
                 if item.get("role") != "gameplay_clip": problems.append(f"{rel}: library.json role should be gameplay_clip")
+                faith = promos.get(gid, {}).get("faith")
+                if faith and item.get("faith") != faith:
+                    problems.append(f"{rel}: religious app; library.json entry needs \"faith\": \"{faith}\" and audience [\"{faith}\"]")
                 for k in ("description", "opponent", "level", "venue", "character"):
                     if item.get(k) and k not in c: c[k] = item[k]
         for n, c in clips.items():

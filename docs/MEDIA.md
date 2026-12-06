@@ -76,6 +76,8 @@ They are NOT part of the MORE GAMES promo set and apps don't show them.
 - **GIF (recommended):** 854x480, 15 fps, looping, max 10 MB
 - **Register** each file in `library.json`: role `gameplay_clip`, `promotes` = the game id, tags incl.
   `gameplay` and `gameplay_clip`, a one-line `description`, plus optional `opponent` / `level` / `venue` / `character`.
+  Religious apps: audience = the faith (e.g. `["jewish"]`) plus `faith` and `denomination`, like their other files.
+- **How-to kit:** the MoM Gameplay Clips plug-in (from the owner) does capture, naming and registering for you.
 - **Index:** `gameplay.json` (library root) lists every game's clips. After adding clips run
   `python3 gameplay_tool.py <repo>` (it checks the clips and rebuilds the index), or `--check` in a partial clone
   and ask the media thread to rebuild the index.
