@@ -9470,6 +9470,57 @@
    ],
    "source": "Captured frame by frame from Dicebound's browser build (a port of the Roku table screen using the same dice sprite sheets, realm art, HUD layout and the throw/settle maths of Die.brs; Roku app v1.0.4) with the Gameplay Clips plug-in's capture_playwright.js, Dec 2026. Staged: realm, dice set and roll setup chosen per clip, fixed random seeds picked so the shown result comes up; every roll is a real throw by the game. Not filmed on a Roku.",
    "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "dicee_title",
+   "type": "image",
+   "title": "DICE*E: RPG Pyramid Quest – title screen",
+   "file": "images/promo/dicee/dicee_title.jpg",
+   "thumb": "images/promo/dicee/dicee_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "promotes": "dicee",
+   "promotes_title": "DICE*E: RPG Pyramid Quest",
+   "role": "title_screen",
+   "audience": [
+    "big_kids",
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "arcade",
+    "dice",
+    "puzzle",
+    "promo"
+   ],
+   "source": "Made in the DICE*E Claude thread, Dec 2026: the owner's text-free pyramid concept art, new DICE*E wordmark and the game's neon d20 hero",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "dicee_intro_zoom",
+   "type": "video",
+   "title": "DICE*E: RPG Pyramid Quest – intro (1080p)",
+   "file": "images/promo/dicee/dicee_intro_zoom.mp4",
+   "thumb": "images/promo/dicee/dicee_title_thumb.jpg",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5,
+   "loop": false,
+   "role": "title_intro",
+   "still": "images/promo/dicee/dicee_title.jpg",
+   "promotes": "dicee",
+   "promotes_title": "DICE*E: RPG Pyramid Quest",
+   "audience": [
+    "big_kids",
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "promo",
+    "intro"
+   ],
+   "source": "Made in the DICE*E Claude thread, Dec 2026: the owner's text-free pyramid concept art, new DICE*E wordmark and the game's neon d20 hero; fade-in and slow pull-back, ends on the still",
+   "license": "Original work made for Multiverse of Mayhem"
   }
  ],
  "labels": {

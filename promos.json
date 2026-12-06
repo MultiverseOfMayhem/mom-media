@@ -851,6 +851,32 @@
       "anim_mp4": "images/promo/snake_nebro_grows/snake_nebro_grows_title_anim.mp4",
       "intro": "images/promo/snake_nebro_grows/snake_nebro_grows_intro_zoom.mp4",
       "anim_settle": "images/promo/snake_nebro_grows/snake_nebro_grows_title_settle.mp4"
+    },
+    {
+      "id": "dicee",
+      "title": "DICE*E: RPG Pyramid Quest",
+      "roku_channel_id": "",
+      "store_url": "",
+      "status": "coming_soon",
+      "image": "images/promo/dicee/dicee_title.jpg",
+      "thumb": "images/promo/dicee/dicee_title_thumb.jpg",
+      "qr": "",
+      "audience": [
+        "big_kids",
+        "general"
+      ],
+      "mature": false,
+      "tags": [
+        "arcade",
+        "dice",
+        "puzzle"
+      ],
+      "tagline": "",
+      "priority": 0,
+      "active": true,
+      "hide_in": [],
+      "only_in": [],
+      "intro": "images/promo/dicee/dicee_intro_zoom.mp4"
     }
   ],
   "brand": {
