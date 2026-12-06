@@ -6,6 +6,8 @@ Run it after every edit to promos.json, then upload promos.json and any new QR i
     python3 promo_tool.py <site_root>             # check + make missing QR codes
     python3 promo_tool.py <site_root> --rebuild   # remake every QR code
     python3 promo_tool.py <site_root> --no-image-check   # skip checking art files exist locally
+    python3 promo_tool.py <site_root> --check --no-image-check   # READ-ONLY: changes no files.
+        Use this in a partial (sparse) clone, where other games' files aren't downloaded.
 
 <site_root> is the local copy of the media site (the folder that holds promos.json,
 library.json and images/). For each game with a store_url it:
@@ -67,6 +69,7 @@ def main():
     root = sys.argv[1]
     rebuild = "--rebuild" in sys.argv
     check_images = "--no-image-check" not in sys.argv
+    check_only = "--check" in sys.argv
     path = os.path.join(root, "promos.json")
     doc = json.load(open(path, encoding="utf-8"))
     games = doc.get("games", [])
@@ -110,16 +113,17 @@ def main():
                 problems.append(f"{tag}: has a store_url but no roku_channel_id (optional, but please add it)")
             g["qr"] = f"images/promo/{gid}/{gid}_qr.png"
             qpath = os.path.join(root, g["qr"])
-            if rebuild or not os.path.exists(qpath):
+            if not check_only and (rebuild or not os.path.exists(qpath)):
                 make_qr(url, qpath)
                 made += 1
-            ok = verify_qr(url, qpath)
+            ok = verify_qr(url, qpath) if os.path.exists(qpath) else None
             if ok is False:
                 problems.append(f"{tag}: QR code does not read back as its store_url (run with --rebuild)")
         else:
             g["qr"] = ""
 
-    json.dump(doc, open(path, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
+    if not check_only:
+        json.dump(doc, open(path, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
     linked = sum(1 for g in games if g["store_url"])
     print(f"{len(games)} games, {linked} with store links, {made} QR codes written")
     if problems:
