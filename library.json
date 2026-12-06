@@ -7982,6 +7982,366 @@
     "character_part",
     "boxing"
    ]
+  },
+  {
+   "id": "mick_jabbier_knock_out_gameplay_01",
+   "type": "video",
+   "title": "Mick Jabber's Knock Out - gameplay clip 01: Disco Duke (MP4, 1920x1080, 30 fps)",
+   "file": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_01_dodge_and_counter.mp4",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 3.4,
+   "loop": false,
+   "promotes": "mick_jabbier_knock_out",
+   "promotes_title": "Mick Jabber's Knock Out",
+   "role": "gameplay_clip",
+   "opponent": "Disco Duke",
+   "venue": "club (Garage)",
+   "description": "Mick slips two punches and counters each time, earning two stars.",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "mick_jabbier_knock_out",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "boxing",
+    "store_and_social"
+   ],
+   "source": "Rendered from the real game code (v1.2.0) in the Mick Jabber's Knock Out Claude thread's simulator, Dec 2026; scripted moves, not filmed on a Roku",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "mick_jabbier_knock_out_gameplay_01_gif",
+   "type": "image",
+   "title": "Mick Jabber's Knock Out - gameplay clip 01: Disco Duke (GIF, 854x480, 15 fps, loops)",
+   "file": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_01_dodge_and_counter.gif",
+   "width": 854,
+   "height": 480,
+   "duration_sec": 3.4,
+   "loop": true,
+   "promotes": "mick_jabbier_knock_out",
+   "promotes_title": "Mick Jabber's Knock Out",
+   "role": "gameplay_clip",
+   "opponent": "Disco Duke",
+   "venue": "club (Garage)",
+   "description": "Mick slips two punches and counters each time, earning two stars.",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "mick_jabbier_knock_out",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "boxing",
+    "store_and_social"
+   ],
+   "source": "Rendered from the real game code (v1.2.0) in the Mick Jabber's Knock Out Claude thread's simulator, Dec 2026; scripted moves, not filmed on a Roku",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "mick_jabbier_knock_out_gameplay_02",
+   "type": "video",
+   "title": "Mick Jabber's Knock Out - gameplay clip 02: Sir Reginald Strings (MP4, 1920x1080, 30 fps)",
+   "file": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_02_encore_knockdown.mp4",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 4.9,
+   "loop": false,
+   "promotes": "mick_jabbier_knock_out",
+   "promotes_title": "Mick Jabber's Knock Out",
+   "role": "gameplay_clip",
+   "opponent": "Sir Reginald Strings",
+   "venue": "arena",
+   "description": "An Encore (star) punch knocks him down; the ref counts 1, 2, 3.",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "mick_jabbier_knock_out",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "boxing",
+    "store_and_social"
+   ],
+   "source": "Rendered from the real game code (v1.2.0) in the Mick Jabber's Knock Out Claude thread's simulator, Dec 2026; scripted moves, not filmed on a Roku",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "mick_jabbier_knock_out_gameplay_02_gif",
+   "type": "image",
+   "title": "Mick Jabber's Knock Out - gameplay clip 02: Sir Reginald Strings (GIF, 854x480, 15 fps, loops)",
+   "file": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_02_encore_knockdown.gif",
+   "width": 854,
+   "height": 480,
+   "duration_sec": 4.9,
+   "loop": true,
+   "promotes": "mick_jabbier_knock_out",
+   "promotes_title": "Mick Jabber's Knock Out",
+   "role": "gameplay_clip",
+   "opponent": "Sir Reginald Strings",
+   "venue": "arena",
+   "description": "An Encore (star) punch knocks him down; the ref counts 1, 2, 3.",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "mick_jabbier_knock_out",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "boxing",
+    "store_and_social"
+   ],
+   "source": "Rendered from the real game code (v1.2.0) in the Mick Jabber's Knock Out Claude thread's simulator, Dec 2026; scripted moves, not filmed on a Roku",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "mick_jabbier_knock_out_gameplay_03",
+   "type": "video",
+   "title": "Mick Jabber's Knock Out - gameplay clip 03: Baron Von Royalty (MP4, 1920x1080, 30 fps)",
+   "file": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_03_tko_finish.mp4",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 4.7,
+   "loop": false,
+   "promotes": "mick_jabbier_knock_out",
+   "promotes_title": "Mick Jabber's Knock Out",
+   "role": "gameplay_clip",
+   "opponent": "Baron Von Royalty",
+   "venue": "stadium",
+   "description": "A dodge and counter drops the Baron for the T.K.O., then the YOU WIN! BY T.K.O. screen.",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "mick_jabbier_knock_out",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "boxing",
+    "store_and_social"
+   ],
+   "source": "Rendered from the real game code (v1.2.0) in the Mick Jabber's Knock Out Claude thread's simulator, Dec 2026; scripted moves, not filmed on a Roku",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "mick_jabbier_knock_out_gameplay_03_gif",
+   "type": "image",
+   "title": "Mick Jabber's Knock Out - gameplay clip 03: Baron Von Royalty (GIF, 854x480, 15 fps, loops)",
+   "file": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_03_tko_finish.gif",
+   "width": 854,
+   "height": 480,
+   "duration_sec": 4.7,
+   "loop": true,
+   "promotes": "mick_jabbier_knock_out",
+   "promotes_title": "Mick Jabber's Knock Out",
+   "role": "gameplay_clip",
+   "opponent": "Baron Von Royalty",
+   "venue": "stadium",
+   "description": "A dodge and counter drops the Baron for the T.K.O., then the YOU WIN! BY T.K.O. screen.",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "mick_jabbier_knock_out",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "boxing",
+    "store_and_social"
+   ],
+   "source": "Rendered from the real game code (v1.2.0) in the Mick Jabber's Knock Out Claude thread's simulator, Dec 2026; scripted moves, not filmed on a Roku",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "mick_jabbier_knock_out_gameplay_04",
+   "type": "video",
+   "title": "Mick Jabber's Knock Out - gameplay clip 04: Big Roadie Ron (MP4, 1920x1080, 30 fps)",
+   "file": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_04_ron_dodge_and_encore.mp4",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 3.9,
+   "loop": false,
+   "promotes": "mick_jabbier_knock_out",
+   "promotes_title": "Mick Jabber's Knock Out",
+   "role": "gameplay_clip",
+   "opponent": "Big Roadie Ron",
+   "venue": "club (Garage)",
+   "description": "Two dodge-and-counters for two stars, then an Encore punch leaves Ron dazed.",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "mick_jabbier_knock_out",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "boxing",
+    "store_and_social"
+   ],
+   "source": "Rendered from the real game code (v1.2.0) in the Mick Jabber's Knock Out Claude thread's simulator, Dec 2026; scripted moves, not filmed on a Roku",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "mick_jabbier_knock_out_gameplay_04_gif",
+   "type": "image",
+   "title": "Mick Jabber's Knock Out - gameplay clip 04: Big Roadie Ron (GIF, 854x480, 15 fps, loops)",
+   "file": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_04_ron_dodge_and_encore.gif",
+   "width": 854,
+   "height": 480,
+   "duration_sec": 3.9,
+   "loop": true,
+   "promotes": "mick_jabbier_knock_out",
+   "promotes_title": "Mick Jabber's Knock Out",
+   "role": "gameplay_clip",
+   "opponent": "Big Roadie Ron",
+   "venue": "club (Garage)",
+   "description": "Two dodge-and-counters for two stars, then an Encore punch leaves Ron dazed.",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "mick_jabbier_knock_out",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "boxing",
+    "store_and_social"
+   ],
+   "source": "Rendered from the real game code (v1.2.0) in the Mick Jabber's Knock Out Claude thread's simulator, Dec 2026; scripted moves, not filmed on a Roku",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "mick_jabbier_knock_out_gameplay_05",
+   "type": "video",
+   "title": "Mick Jabber's Knock Out - gameplay clip 05: DJ Drop (MP4, 1920x1080, 30 fps)",
+   "file": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_05_dj_drop_knockdown.mp4",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 4.9,
+   "loop": false,
+   "promotes": "mick_jabbier_knock_out",
+   "promotes_title": "Mick Jabber's Knock Out",
+   "role": "gameplay_clip",
+   "opponent": "DJ Drop",
+   "venue": "arena",
+   "description": "A dodge, then an Encore punch knocks DJ Drop down; the ref counts 1, 2.",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "mick_jabbier_knock_out",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "boxing",
+    "store_and_social"
+   ],
+   "source": "Rendered from the real game code (v1.2.0) in the Mick Jabber's Knock Out Claude thread's simulator, Dec 2026; scripted moves, not filmed on a Roku",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "mick_jabbier_knock_out_gameplay_05_gif",
+   "type": "image",
+   "title": "Mick Jabber's Knock Out - gameplay clip 05: DJ Drop (GIF, 854x480, 15 fps, loops)",
+   "file": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_05_dj_drop_knockdown.gif",
+   "width": 854,
+   "height": 480,
+   "duration_sec": 4.9,
+   "loop": true,
+   "promotes": "mick_jabbier_knock_out",
+   "promotes_title": "Mick Jabber's Knock Out",
+   "role": "gameplay_clip",
+   "opponent": "DJ Drop",
+   "venue": "arena",
+   "description": "A dodge, then an Encore punch knocks DJ Drop down; the ref counts 1, 2.",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "mick_jabbier_knock_out",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "boxing",
+    "store_and_social"
+   ],
+   "source": "Rendered from the real game code (v1.2.0) in the Mick Jabber's Knock Out Claude thread's simulator, Dec 2026; scripted moves, not filmed on a Roku",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "mick_jabbier_knock_out_gameplay_06",
+   "type": "video",
+   "title": "Mick Jabber's Knock Out - gameplay clip 06: Madame Encore (MP4, 1920x1080, 30 fps)",
+   "file": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_06_madame_encore_tko.mp4",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 4.8,
+   "loop": false,
+   "promotes": "mick_jabbier_knock_out",
+   "promotes_title": "Mick Jabber's Knock Out",
+   "role": "gameplay_clip",
+   "opponent": "Madame Encore",
+   "venue": "stadium",
+   "description": "Mick ducks her uppercut, counters for a star and wins by T.K.O.; fades to the win screen.",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "mick_jabbier_knock_out",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "boxing",
+    "store_and_social"
+   ],
+   "source": "Rendered from the real game code (v1.2.0) in the Mick Jabber's Knock Out Claude thread's simulator, Dec 2026; scripted moves, not filmed on a Roku",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "mick_jabbier_knock_out_gameplay_06_gif",
+   "type": "image",
+   "title": "Mick Jabber's Knock Out - gameplay clip 06: Madame Encore (GIF, 854x480, 15 fps, loops)",
+   "file": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_06_madame_encore_tko.gif",
+   "width": 854,
+   "height": 480,
+   "duration_sec": 4.8,
+   "loop": true,
+   "promotes": "mick_jabbier_knock_out",
+   "promotes_title": "Mick Jabber's Knock Out",
+   "role": "gameplay_clip",
+   "opponent": "Madame Encore",
+   "venue": "stadium",
+   "description": "Mick ducks her uppercut, counters for a star and wins by T.K.O.; fades to the win screen.",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "mick_jabbier_knock_out",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "boxing",
+    "store_and_social"
+   ],
+   "source": "Rendered from the real game code (v1.2.0) in the Mick Jabber's Knock Out Claude thread's simulator, Dec 2026; scripted moves, not filmed on a Roku",
+   "license": "Original work made for Multiverse of Mayhem"
   }
  ],
  "labels": {
