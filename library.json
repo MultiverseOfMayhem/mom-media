@@ -8342,6 +8342,366 @@
    ],
    "source": "Rendered from the real game code (v1.2.0) in the Mick Jabber's Knock Out Claude thread's simulator, Dec 2026; scripted moves, not filmed on a Roku",
    "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "skyfighter_6_gameplay_01",
+   "type": "video",
+   "title": "Skyfighter 6: The Earth's Last Defender - gameplay clip 01: Wave 6 (MP4, 1920x1080, 30 fps)",
+   "file": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_01_triple_shot_barrage.mp4",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 5.0,
+   "loop": false,
+   "promotes": "skyfighter_6",
+   "promotes_title": "Skyfighter 6: The Earth's Last Defender",
+   "role": "gameplay_clip",
+   "level": "Wave 6",
+   "description": "Triple shot and rapid fire together: the rocket sprays three streams of comet shots and blows up brains and UFOs across the city sky (staged: wave 6, both power-ups on).",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "skyfighter_6",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "arcade",
+    "shooter",
+    "defender_style"
+   ],
+   "source": "Rendered from the real game code (Skyfighter 6 v1.1.4) in the Skyfighter Claude thread's brsim simulator (MoM Gameplay Clips plug-in v1.0.1), Dec 2026; frame-perfect virtual time, scripted player, not filmed on a Roku. Staged: start wave (and in some clips power-ups already on, extra lives); see each description.",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "skyfighter_6_gameplay_01_gif",
+   "type": "image",
+   "title": "Skyfighter 6: The Earth's Last Defender - gameplay clip 01: Wave 6 (GIF, 854x480, 15 fps, loops)",
+   "file": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_01_triple_shot_barrage.gif",
+   "width": 854,
+   "height": 480,
+   "duration_sec": 5.0,
+   "loop": true,
+   "promotes": "skyfighter_6",
+   "promotes_title": "Skyfighter 6: The Earth's Last Defender",
+   "role": "gameplay_clip",
+   "level": "Wave 6",
+   "description": "Triple shot and rapid fire together: the rocket sprays three streams of comet shots and blows up brains and UFOs across the city sky (staged: wave 6, both power-ups on).",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "skyfighter_6",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "arcade",
+    "shooter",
+    "defender_style"
+   ],
+   "source": "Rendered from the real game code (Skyfighter 6 v1.1.4) in the Skyfighter Claude thread's brsim simulator (MoM Gameplay Clips plug-in v1.0.1), Dec 2026; frame-perfect virtual time, scripted player, not filmed on a Roku. Staged: start wave (and in some clips power-ups already on, extra lives); see each description.",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "skyfighter_6_gameplay_02",
+   "type": "video",
+   "title": "Skyfighter 6: The Earth's Last Defender - gameplay clip 02: Wave 7 (MP4, 1920x1080, 30 fps)",
+   "file": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_02_emp_double_blast.mp4",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 4.7,
+   "loop": false,
+   "promotes": "skyfighter_6",
+   "promotes_title": "Skyfighter 6: The Earth's Last Defender",
+   "role": "gameplay_clip",
+   "level": "Wave 7",
+   "description": "Two EMP bombs in a row: a white flash and expanding star rings wipe every enemy off the screen, three at a time (staged: wave 7, 3 EMP bombs in stock).",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "skyfighter_6",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "arcade",
+    "shooter",
+    "defender_style"
+   ],
+   "source": "Rendered from the real game code (Skyfighter 6 v1.1.4) in the Skyfighter Claude thread's brsim simulator (MoM Gameplay Clips plug-in v1.0.1), Dec 2026; frame-perfect virtual time, scripted player, not filmed on a Roku. Staged: start wave (and in some clips power-ups already on, extra lives); see each description.",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "skyfighter_6_gameplay_02_gif",
+   "type": "image",
+   "title": "Skyfighter 6: The Earth's Last Defender - gameplay clip 02: Wave 7 (GIF, 854x480, 15 fps, loops)",
+   "file": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_02_emp_double_blast.gif",
+   "width": 854,
+   "height": 480,
+   "duration_sec": 4.7,
+   "loop": true,
+   "promotes": "skyfighter_6",
+   "promotes_title": "Skyfighter 6: The Earth's Last Defender",
+   "role": "gameplay_clip",
+   "level": "Wave 7",
+   "description": "Two EMP bombs in a row: a white flash and expanding star rings wipe every enemy off the screen, three at a time (staged: wave 7, 3 EMP bombs in stock).",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "skyfighter_6",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "arcade",
+    "shooter",
+    "defender_style"
+   ],
+   "source": "Rendered from the real game code (Skyfighter 6 v1.1.4) in the Skyfighter Claude thread's brsim simulator (MoM Gameplay Clips plug-in v1.0.1), Dec 2026; frame-perfect virtual time, scripted player, not filmed on a Roku. Staged: start wave (and in some clips power-ups already on, extra lives); see each description.",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "skyfighter_6_gameplay_03",
+   "type": "video",
+   "title": "Skyfighter 6: The Earth's Last Defender - gameplay clip 03: Wave 3 (MP4, 1920x1080, 30 fps)",
+   "file": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_03_ufo_rescue.mp4",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 4.9,
+   "loop": false,
+   "promotes": "skyfighter_6",
+   "promotes_title": "Skyfighter 6: The Earth's Last Defender",
+   "role": "gameplay_clip",
+   "level": "Wave 3",
+   "description": "A UFO beams a citizen up; the rocket shoots it down, catches the falling citizen and sets them back down on the street for a rescue bonus (staged: wave 3, the player lets UFOs grab before attacking).",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "skyfighter_6",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "arcade",
+    "shooter",
+    "defender_style"
+   ],
+   "source": "Rendered from the real game code (Skyfighter 6 v1.1.4) in the Skyfighter Claude thread's brsim simulator (MoM Gameplay Clips plug-in v1.0.1), Dec 2026; frame-perfect virtual time, scripted player, not filmed on a Roku. Staged: start wave (and in some clips power-ups already on, extra lives); see each description.",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "skyfighter_6_gameplay_03_gif",
+   "type": "image",
+   "title": "Skyfighter 6: The Earth's Last Defender - gameplay clip 03: Wave 3 (GIF, 854x480, 15 fps, loops)",
+   "file": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_03_ufo_rescue.gif",
+   "width": 854,
+   "height": 480,
+   "duration_sec": 4.9,
+   "loop": true,
+   "promotes": "skyfighter_6",
+   "promotes_title": "Skyfighter 6: The Earth's Last Defender",
+   "role": "gameplay_clip",
+   "level": "Wave 3",
+   "description": "A UFO beams a citizen up; the rocket shoots it down, catches the falling citizen and sets them back down on the street for a rescue bonus (staged: wave 3, the player lets UFOs grab before attacking).",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "skyfighter_6",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "arcade",
+    "shooter",
+    "defender_style"
+   ],
+   "source": "Rendered from the real game code (Skyfighter 6 v1.1.4) in the Skyfighter Claude thread's brsim simulator (MoM Gameplay Clips plug-in v1.0.1), Dec 2026; frame-perfect virtual time, scripted player, not filmed on a Roku. Staged: start wave (and in some clips power-ups already on, extra lives); see each description.",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "skyfighter_6_gameplay_04",
+   "type": "video",
+   "title": "Skyfighter 6: The Earth's Last Defender - gameplay clip 04: Wave 8 (MP4, 1920x1080, 30 fps)",
+   "file": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_04_shield_takes_a_hit.mp4",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 4.0,
+   "loop": false,
+   "promotes": "skyfighter_6",
+   "promotes_title": "Skyfighter 6: The Earth's Last Defender",
+   "role": "gameplay_clip",
+   "level": "Wave 8",
+   "description": "Fighting a wave-8 swarm inside the shield bubble; the shield absorbs a hit and pops, saving a life (staged: wave 8, shield on).",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "skyfighter_6",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "arcade",
+    "shooter",
+    "defender_style"
+   ],
+   "source": "Rendered from the real game code (Skyfighter 6 v1.1.4) in the Skyfighter Claude thread's brsim simulator (MoM Gameplay Clips plug-in v1.0.1), Dec 2026; frame-perfect virtual time, scripted player, not filmed on a Roku. Staged: start wave (and in some clips power-ups already on, extra lives); see each description.",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "skyfighter_6_gameplay_04_gif",
+   "type": "image",
+   "title": "Skyfighter 6: The Earth's Last Defender - gameplay clip 04: Wave 8 (GIF, 854x480, 15 fps, loops)",
+   "file": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_04_shield_takes_a_hit.gif",
+   "width": 854,
+   "height": 480,
+   "duration_sec": 4.1,
+   "loop": true,
+   "promotes": "skyfighter_6",
+   "promotes_title": "Skyfighter 6: The Earth's Last Defender",
+   "role": "gameplay_clip",
+   "level": "Wave 8",
+   "description": "Fighting a wave-8 swarm inside the shield bubble; the shield absorbs a hit and pops, saving a life (staged: wave 8, shield on).",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "skyfighter_6",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "arcade",
+    "shooter",
+    "defender_style"
+   ],
+   "source": "Rendered from the real game code (Skyfighter 6 v1.1.4) in the Skyfighter Claude thread's brsim simulator (MoM Gameplay Clips plug-in v1.0.1), Dec 2026; frame-perfect virtual time, scripted player, not filmed on a Roku. Staged: start wave (and in some clips power-ups already on, extra lives); see each description.",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "skyfighter_6_gameplay_05",
+   "type": "video",
+   "title": "Skyfighter 6: The Earth's Last Defender - gameplay clip 05: Wave 2 (MP4, 1920x1080, 30 fps)",
+   "file": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_05_power_up_pickups.mp4",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 3.2,
+   "loop": false,
+   "promotes": "skyfighter_6",
+   "promotes_title": "Skyfighter 6: The Earth's Last Defender",
+   "role": "gameplay_clip",
+   "level": "Wave 2",
+   "description": "Grabbing power-ups mid-fight: an extra life (a fourth heart) and then the shield bubble, while the triple shot keeps firing (staged: wave 2, triple shot on).",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "skyfighter_6",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "arcade",
+    "shooter",
+    "defender_style"
+   ],
+   "source": "Rendered from the real game code (Skyfighter 6 v1.1.4) in the Skyfighter Claude thread's brsim simulator (MoM Gameplay Clips plug-in v1.0.1), Dec 2026; frame-perfect virtual time, scripted player, not filmed on a Roku. Staged: start wave (and in some clips power-ups already on, extra lives); see each description.",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "skyfighter_6_gameplay_05_gif",
+   "type": "image",
+   "title": "Skyfighter 6: The Earth's Last Defender - gameplay clip 05: Wave 2 (GIF, 854x480, 15 fps, loops)",
+   "file": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_05_power_up_pickups.gif",
+   "width": 854,
+   "height": 480,
+   "duration_sec": 3.2,
+   "loop": true,
+   "promotes": "skyfighter_6",
+   "promotes_title": "Skyfighter 6: The Earth's Last Defender",
+   "role": "gameplay_clip",
+   "level": "Wave 2",
+   "description": "Grabbing power-ups mid-fight: an extra life (a fourth heart) and then the shield bubble, while the triple shot keeps firing (staged: wave 2, triple shot on).",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "skyfighter_6",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "arcade",
+    "shooter",
+    "defender_style"
+   ],
+   "source": "Rendered from the real game code (Skyfighter 6 v1.1.4) in the Skyfighter Claude thread's brsim simulator (MoM Gameplay Clips plug-in v1.0.1), Dec 2026; frame-perfect virtual time, scripted player, not filmed on a Roku. Staged: start wave (and in some clips power-ups already on, extra lives); see each description.",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "skyfighter_6_gameplay_06",
+   "type": "video",
+   "title": "Skyfighter 6: The Earth's Last Defender - gameplay clip 06: Wave 2 (MP4, 1920x1080, 30 fps)",
+   "file": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_06_wave_cleared.mp4",
+   "width": 1920,
+   "height": 1080,
+   "duration_sec": 4.7,
+   "loop": false,
+   "promotes": "skyfighter_6",
+   "promotes_title": "Skyfighter 6: The Earth's Last Defender",
+   "role": "gameplay_clip",
+   "level": "Wave 2",
+   "description": "The last brains of the wave go down, the shield takes a final hit and WAVE 2 CLEARED +1500 lands with the bonus (staged: wave 2, triple shot on).",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "skyfighter_6",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "arcade",
+    "shooter",
+    "defender_style"
+   ],
+   "source": "Rendered from the real game code (Skyfighter 6 v1.1.4) in the Skyfighter Claude thread's brsim simulator (MoM Gameplay Clips plug-in v1.0.1), Dec 2026; frame-perfect virtual time, scripted player, not filmed on a Roku. Staged: start wave (and in some clips power-ups already on, extra lives); see each description.",
+   "license": "Original work made for Multiverse of Mayhem"
+  },
+  {
+   "id": "skyfighter_6_gameplay_06_gif",
+   "type": "image",
+   "title": "Skyfighter 6: The Earth's Last Defender - gameplay clip 06: Wave 2 (GIF, 854x480, 15 fps, loops)",
+   "file": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_06_wave_cleared.gif",
+   "width": 854,
+   "height": 480,
+   "duration_sec": 4.7,
+   "loop": true,
+   "promotes": "skyfighter_6",
+   "promotes_title": "Skyfighter 6: The Earth's Last Defender",
+   "role": "gameplay_clip",
+   "level": "Wave 2",
+   "description": "The last brains of the wave go down, the shield takes a final hit and WAVE 2 CLEARED +1500 lands with the bonus (staged: wave 2, triple shot on).",
+   "audience": [
+    "general"
+   ],
+   "explicit": false,
+   "tags": [
+    "skyfighter_6",
+    "gameplay",
+    "gameplay_clip",
+    "promo",
+    "arcade",
+    "shooter",
+    "defender_style"
+   ],
+   "source": "Rendered from the real game code (Skyfighter 6 v1.1.4) in the Skyfighter Claude thread's brsim simulator (MoM Gameplay Clips plug-in v1.0.1), Dec 2026; frame-perfect virtual time, scripted player, not filmed on a Roku. Staged: start wave (and in some clips power-ups already on, extra lives); see each description.",
+   "license": "Original work made for Multiverse of Mayhem"
   }
  ],
  "labels": {
