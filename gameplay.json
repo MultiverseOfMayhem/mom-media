@@ -3,6 +3,179 @@
   "about": "Index of gameplay clips for promo videos, store pages and social posts. Rebuilt by gameplay_tool.py. Not part of the MORE GAMES promo set.",
   "folder_pattern": "images/promo/<id>/gameplay/<id>_gameplay_<NN>_<slug>.mp4|.gif",
   "games": {
+    "christmas_slay": {
+      "title": "Christmas Slay: Santa's Nightmare Before Christmas",
+      "audience": [
+        "general"
+      ],
+      "clips": [
+        {
+          "n": 1,
+          "slug": "christmas_light_barrage",
+          "gif": "images/promo/christmas_slay/gameplay/christmas_slay_gameplay_01_christmas_light_barrage.gif",
+          "description": "Santa's sleigh fires streams of red, green and yellow Christmas-light bulbs with the triple shot, grabs rapid fire and blasts ogres, bats and imps (staged: wave 6, triple shot on).",
+          "level": "Wave 6",
+          "character": "Santa",
+          "mp4": "images/promo/christmas_slay/gameplay/christmas_slay_gameplay_01_christmas_light_barrage.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 5.0,
+          "audio": false
+        },
+        {
+          "n": 2,
+          "slug": "snowflake_double_blast",
+          "gif": "images/promo/christmas_slay/gameplay/christmas_slay_gameplay_02_snowflake_double_blast.gif",
+          "description": "Two snowflake blasts in a row: a frosty flash and expanding rings of snowflakes wipe every monster off the screen, three at a time (staged: wave 7, 3 snowflake bombs in stock).",
+          "level": "Wave 7",
+          "character": "Santa",
+          "mp4": "images/promo/christmas_slay/gameplay/christmas_slay_gameplay_02_snowflake_double_blast.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 4.7,
+          "audio": false
+        },
+        {
+          "n": 3,
+          "slug": "gargoyle_bat_rescue",
+          "gif": "images/promo/christmas_slay/gameplay/christmas_slay_gameplay_03_gargoyle_bat_rescue.gif",
+          "description": "A gargoyle bat snatches a townsperson; Santa shoots it down, swoops under the falling citizen and sets them safely back on the snowy street (staged: wave 3, the player lets bats grab before attacking).",
+          "level": "Wave 3",
+          "character": "Santa",
+          "mp4": "images/promo/christmas_slay/gameplay/christmas_slay_gameplay_03_gargoyle_bat_rescue.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 4.87,
+          "audio": false
+        },
+        {
+          "n": 4,
+          "slug": "ornament_shield_vs_imps",
+          "gif": "images/promo/christmas_slay/gameplay/christmas_slay_gameplay_04_ornament_shield_vs_imps.gif",
+          "description": "Santa rides inside the red glass ornament shield while devil imps home in; one hits and the ornament pops in an explosion, saving a life (staged: wave 8, shield on).",
+          "level": "Wave 8",
+          "character": "Santa",
+          "mp4": "images/promo/christmas_slay/gameplay/christmas_slay_gameplay_04_ornament_shield_vs_imps.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 4.37,
+          "audio": false
+        },
+        {
+          "n": 5,
+          "slug": "ornament_shield_pickup",
+          "gif": "images/promo/christmas_slay/gameplay/christmas_slay_gameplay_05_ornament_shield_pickup.gif",
+          "description": "Santa flies through the red shield power-up and the glass Christmas ornament closes around the sleigh as the fight goes on (staged: wave 3, triple shot on).",
+          "level": "Wave 3",
+          "character": "Santa",
+          "mp4": "images/promo/christmas_slay/gameplay/christmas_slay_gameplay_05_ornament_shield_pickup.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 3.2,
+          "audio": false
+        },
+        {
+          "n": 6,
+          "slug": "wave_cleared",
+          "gif": "images/promo/christmas_slay/gameplay/christmas_slay_gameplay_06_wave_cleared.gif",
+          "description": "The last ogre of the wave goes down under the Christmas lights and WAVE 2 CLEARED +1500 lands, with an extra-Santa life floating by (staged: wave 2, triple shot on).",
+          "level": "Wave 2",
+          "character": "Santa",
+          "mp4": "images/promo/christmas_slay/gameplay/christmas_slay_gameplay_06_wave_cleared.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 4.7,
+          "audio": false
+        }
+      ]
+    },
+    "dicebound": {
+      "title": "Dicebound: RPG Dice Vault",
+      "audience": [
+        "big_kids",
+        "general"
+      ],
+      "clips": [
+        {
+          "n": 1,
+          "slug": "natural_20",
+          "gif": "images/promo/dicebound/gameplay/dicebound_gameplay_01_natural_20.gif",
+          "description": "A neon d20 tumbles across the table and lands a natural 20: gold burst, 25 against DC 15.",
+          "level": "Neon Citadel",
+          "character": "Neon Arcana dice",
+          "mp4": "images/promo/dicebound/gameplay/dicebound_gameplay_01_natural_20.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 4.17,
+          "audio": false
+        },
+        {
+          "n": 2,
+          "slug": "natural_1_fumble",
+          "gif": "images/promo/dicebound/gameplay/dicebound_gameplay_02_natural_1_fumble.gif",
+          "description": "An iron d20 rolls through the gaslit canals and comes up a natural 1: red fumble and screen shake.",
+          "level": "Gaslight Canals",
+          "character": "Plaguelight Iron dice",
+          "mp4": "images/promo/dicebound/gameplay/dicebound_gameplay_02_natural_1_fumble.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 4.17,
+          "audio": false
+        },
+        {
+          "n": 3,
+          "slug": "fireball_8d6",
+          "gif": "images/promo/dicebound/gameplay/dicebound_gameplay_03_fireball_8d6.gif",
+          "description": "Eight ruby d6 tagged Damage scatter across the dragon valley and total 35.",
+          "level": "Wyrmrest Vale",
+          "character": "Wyrmfire Ruby dice",
+          "mp4": "images/promo/dicebound/gameplay/dicebound_gameplay_03_fireball_8d6.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 4.17,
+          "audio": false
+        },
+        {
+          "n": 4,
+          "slug": "duality_critical",
+          "gif": "images/promo/dicebound/gameplay/dicebound_gameplay_04_duality_critical.gif",
+          "description": "Hope and Fear d12s both land on 12 for a Duality critical success, 26.",
+          "level": "Elderglen Valley",
+          "character": "Elven Jade dice",
+          "mp4": "images/promo/dicebound/gameplay/dicebound_gameplay_04_duality_critical.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 4.17,
+          "audio": false
+        },
+        {
+          "n": 5,
+          "slug": "messy_critical",
+          "gif": "images/promo/dicebound/gameplay/dicebound_gameplay_05_messy_critical.gif",
+          "description": "A six-die blood pool with two hunger dice pairs a hunger 10 for a messy critical.",
+          "level": "Elysium After Dark",
+          "character": "Blood Ember dice",
+          "mp4": "images/promo/dicebound/gameplay/dicebound_gameplay_05_messy_critical.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 4.17,
+          "audio": false
+        },
+        {
+          "n": 6,
+          "slug": "shadow_pool_hits",
+          "gif": "images/promo/dicebound/gameplay/dicebound_gameplay_06_shadow_pool_hits.gif",
+          "description": "Eight chrome d6 hit the neon city street and score 5 hits on 5s and 6s.",
+          "level": "Arcology Sprawl",
+          "character": "Chrome Syndicate dice",
+          "mp4": "images/promo/dicebound/gameplay/dicebound_gameplay_06_shadow_pool_hits.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 4.17,
+          "audio": false
+        }
+      ]
+    },
     "mick_jabbier_knock_out": {
       "title": "Mick Jabber's Knock Out",
       "audience": [
@@ -85,6 +258,86 @@
           "width": 1920,
           "height": 1080,
           "duration_sec": 4.8,
+          "audio": false
+        }
+      ]
+    },
+    "skyfighter_6": {
+      "title": "Skyfighter 6: The Earth's Last Defender",
+      "audience": [
+        "general"
+      ],
+      "clips": [
+        {
+          "n": 1,
+          "slug": "triple_shot_barrage",
+          "gif": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_01_triple_shot_barrage.gif",
+          "description": "Triple shot and rapid fire together: the rocket sprays three streams of comet shots and blows up brains and UFOs across the city sky (staged: wave 6, both power-ups on).",
+          "level": "Wave 6",
+          "mp4": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_01_triple_shot_barrage.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 5.0,
+          "audio": false
+        },
+        {
+          "n": 2,
+          "slug": "emp_double_blast",
+          "gif": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_02_emp_double_blast.gif",
+          "description": "Two EMP bombs in a row: a white flash and expanding star rings wipe every enemy off the screen, three at a time (staged: wave 7, 3 EMP bombs in stock).",
+          "level": "Wave 7",
+          "mp4": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_02_emp_double_blast.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 4.7,
+          "audio": false
+        },
+        {
+          "n": 3,
+          "slug": "ufo_rescue",
+          "gif": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_03_ufo_rescue.gif",
+          "description": "A UFO beams a citizen up; the rocket shoots it down, catches the falling citizen and sets them back down on the street for a rescue bonus (staged: wave 3, the player lets UFOs grab before attacking).",
+          "level": "Wave 3",
+          "mp4": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_03_ufo_rescue.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 4.87,
+          "audio": false
+        },
+        {
+          "n": 4,
+          "slug": "shield_takes_a_hit",
+          "gif": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_04_shield_takes_a_hit.gif",
+          "description": "Fighting a wave-8 swarm inside the shield bubble; the shield absorbs a hit and pops, saving a life (staged: wave 8, shield on).",
+          "level": "Wave 8",
+          "mp4": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_04_shield_takes_a_hit.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 4.03,
+          "audio": false
+        },
+        {
+          "n": 5,
+          "slug": "power_up_pickups",
+          "gif": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_05_power_up_pickups.gif",
+          "description": "Grabbing power-ups mid-fight: an extra life (a fourth heart) and then the shield bubble, while the triple shot keeps firing (staged: wave 2, triple shot on).",
+          "level": "Wave 2",
+          "mp4": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_05_power_up_pickups.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 3.2,
+          "audio": false
+        },
+        {
+          "n": 6,
+          "slug": "wave_cleared",
+          "gif": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_06_wave_cleared.gif",
+          "description": "The last brains of the wave go down, the shield takes a final hit and WAVE 2 CLEARED +1500 lands with the bonus (staged: wave 2, triple shot on).",
+          "level": "Wave 2",
+          "mp4": "images/promo/skyfighter_6/gameplay/skyfighter_6_gameplay_06_wave_cleared.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 4.7,
           "audio": false
         }
       ]
