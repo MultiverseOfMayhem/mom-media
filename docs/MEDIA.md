@@ -36,6 +36,7 @@ images/brand/                   developer logo: mom_logo.jpg, mom_logo_anim.gif,
                                 mom_logo_intro_v2.mp4 (alternative, sting built in),
                                 mom_logo_intro_first.jpg / _first_hd.jpg (splash FHD / HD)
 sfx/brand/                      mom_logo_sting.wav (what apps use, Roku SoundEffect), mom_logo_sting.mp3 (other uses)
+images/promo/<id>/gameplay/     gameplay clips (MP4 + GIF) for promo videos and posts; index: gameplay.json
 images/emoji/                   5,053 emoji as 128x128 PNG, named emoji_u<hex>.png (index: emoji.json)
 fonts/noto-emoji/               NotoEmoji-Regular.ttf (works in Roku labels), NotoColorEmoji.ttf, OFL.txt
 apps/<app_id>/                  app data only (catalogs, charts), never media copies
@@ -65,6 +66,22 @@ Every game with `anim_mp4` must also have `anim_settle` (plug-in 1.3.7 shows the
 `settle_tool.py` (`python3 settle_tool.py <repo> --check` before every push that touches settle clips).
 **Title art rule:** `<id>_title.jpg` must be the exact last frame of `<id>_intro_zoom.mp4`.
 Apps bundle that file for their own title screen.
+
+### Gameplay clips (every game, now and future)
+Short real-gameplay moments for making promo videos, ad spots, store pages and social posts.
+They are NOT part of the MORE GAMES promo set and apps don't show them.
+- **Folder:** `images/promo/<id>/gameplay/` (each game's own; create it with your first clip)
+- **Names:** `<id>_gameplay_<NN>_<short_slug>.mp4` and the same name `.gif` (NN = 01, 02, ...)
+- **MP4 (required):** 1920x1080, 30 fps, H.264, 3–10 s (max 15 s), audio optional
+- **GIF (recommended):** 854x480, 15 fps, looping, max 10 MB
+- **Register** each file in `library.json`: role `gameplay_clip`, `promotes` = the game id, tags incl.
+  `gameplay` and `gameplay_clip`, a one-line `description`, plus optional `opponent` / `level` / `venue` / `character`.
+- **Index:** `gameplay.json` (library root) lists every game's clips. After adding clips run
+  `python3 gameplay_tool.py <repo>` (it checks the clips and rebuilds the index), or `--check` in a partial clone
+  and ask the media thread to rebuild the index.
+- A better take is a new number, never a replacement of an old file.
+- Best moments to capture: the core action, a big win or finish, a power-up or special move, a funny fail.
+  Several short clips beat one long one. Rendered from real game code is fine (say so in `source`).
 
 ### Emoji
 Roku can't draw color emoji fonts. Use the PNGs in `images/emoji/` (look up by code point in
@@ -123,6 +140,7 @@ The guides themselves (MEDIA.md, ADS.md, STARTUP_SEQUENCE.md) are also in the li
    audience, explicit, tags, role, source, license). New games also get a `promos.json` entry.
    Edit only your own entries and keep the JSON valid.
 5. **Run the checker** (`python3 promo_tool.py <repo folder>`, plus `python3 settle_tool.py <repo folder> --check` if you touched settle clips) before every push.
+   Added gameplay clips? Also `python3 gameplay_tool.py <repo folder>`.
    **In a partial (sparse) clone, use `python3 promo_tool.py <repo folder> --check --no-image-check`** so it changes no files. Don't push if it
    reports new errors.
 6. **Follow the formats:** standard promo set and title art rule above; MP3 128 kbps for music;

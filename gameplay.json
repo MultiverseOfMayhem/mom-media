@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "about": "Index of gameplay clips for promo videos, store pages and social posts. Rebuilt by gameplay_tool.py. Not part of the MORE GAMES promo set.",
+  "folder_pattern": "images/promo/<id>/gameplay/<id>_gameplay_<NN>_<slug>.mp4|.gif",
+  "games": {
+    "mick_jabbier_knock_out": {
+      "title": "Mick Jabber's Knock Out",
+      "audience": [
+        "general"
+      ],
+      "clips": [
+        {
+          "n": 1,
+          "slug": "dodge_and_counter",
+          "gif": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_01_dodge_and_counter.gif",
+          "description": "Mick slips two punches and counters each time, earning two stars.",
+          "opponent": "Disco Duke",
+          "venue": "club (Garage)",
+          "mp4": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_01_dodge_and_counter.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 3.4,
+          "audio": false
+        },
+        {
+          "n": 2,
+          "slug": "encore_knockdown",
+          "gif": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_02_encore_knockdown.gif",
+          "description": "An Encore (star) punch knocks him down; the ref counts 1, 2, 3.",
+          "opponent": "Sir Reginald Strings",
+          "venue": "arena",
+          "mp4": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_02_encore_knockdown.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 4.93,
+          "audio": false
+        },
+        {
+          "n": 3,
+          "slug": "tko_finish",
+          "gif": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_03_tko_finish.gif",
+          "description": "A dodge and counter drops the Baron for the T.K.O., then the YOU WIN! BY T.K.O. screen.",
+          "opponent": "Baron Von Royalty",
+          "venue": "stadium",
+          "mp4": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_03_tko_finish.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 4.73,
+          "audio": false
+        },
+        {
+          "n": 4,
+          "slug": "ron_dodge_and_encore",
+          "gif": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_04_ron_dodge_and_encore.gif",
+          "description": "Two dodge-and-counters for two stars, then an Encore punch leaves Ron dazed.",
+          "opponent": "Big Roadie Ron",
+          "venue": "club (Garage)",
+          "mp4": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_04_ron_dodge_and_encore.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 3.87,
+          "audio": false
+        },
+        {
+          "n": 5,
+          "slug": "dj_drop_knockdown",
+          "gif": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_05_dj_drop_knockdown.gif",
+          "description": "A dodge, then an Encore punch knocks DJ Drop down; the ref counts 1, 2.",
+          "opponent": "DJ Drop",
+          "venue": "arena",
+          "mp4": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_05_dj_drop_knockdown.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 4.93,
+          "audio": false
+        },
+        {
+          "n": 6,
+          "slug": "madame_encore_tko",
+          "gif": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_06_madame_encore_tko.gif",
+          "description": "Mick ducks her uppercut, counters for a star and wins by T.K.O.; fades to the win screen.",
+          "opponent": "Madame Encore",
+          "venue": "stadium",
+          "mp4": "images/promo/mick_jabbier_knock_out/gameplay/mick_jabbier_knock_out_gameplay_06_madame_encore_tko.mp4",
+          "width": 1920,
+          "height": 1080,
+          "duration_sec": 4.8,
+          "audio": false
+        }
+      ]
+    }
+  }
+}

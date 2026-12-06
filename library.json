@@ -3321,13 +3321,13 @@
   {
    "id": "mick_jabbier_knock_out_title",
    "type": "image",
-   "title": "Mick Jabbier's Knock Out – title screen",
+   "title": "Mick Jabber's Knock Out – title screen",
    "file": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title.jpg",
    "thumb": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title_thumb.jpg",
    "width": 1920,
    "height": 1080,
    "promotes": "mick_jabbier_knock_out",
-   "promotes_title": "Mick Jabbier's Knock Out",
+   "promotes_title": "Mick Jabber's Knock Out",
    "role": "title_screen",
    "audience": [
     "general"
@@ -4159,7 +4159,7 @@
   {
    "id": "mick_jabbier_knock_out_title_anim",
    "type": "image",
-   "title": "Mick Jabbier's Knock Out – animated title (GIF)",
+   "title": "Mick Jabber's Knock Out – animated title (GIF)",
    "file": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title_anim.gif",
    "thumb": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title_thumb.jpg",
    "width": 640,
@@ -4169,7 +4169,7 @@
    "role": "title_animated",
    "still": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title.jpg",
    "promotes": "mick_jabbier_knock_out",
-   "promotes_title": "Mick Jabbier's Knock Out",
+   "promotes_title": "Mick Jabber's Knock Out",
    "audience": [
     "general"
    ],
@@ -4183,7 +4183,7 @@
   {
    "id": "mick_jabbier_knock_out_title_anim_mp4",
    "type": "video",
-   "title": "Mick Jabbier's Knock Out – animated title (MP4)",
+   "title": "Mick Jabber's Knock Out – animated title (MP4)",
    "file": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title_anim.mp4",
    "thumb": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title_thumb.jpg",
    "width": 640,
@@ -4193,7 +4193,7 @@
    "role": "title_animated",
    "still": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title.jpg",
    "promotes": "mick_jabbier_knock_out",
-   "promotes_title": "Mick Jabbier's Knock Out",
+   "promotes_title": "Mick Jabber's Knock Out",
    "audience": [
     "general"
    ],
@@ -5025,7 +5025,7 @@
   {
    "id": "mick_jabbier_knock_out_intro_zoom",
    "type": "video",
-   "title": "Mick Jabbier's Knock Out – intro (1080p)",
+   "title": "Mick Jabber's Knock Out – intro (1080p)",
    "file": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_intro_zoom.mp4",
    "thumb": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title_thumb.jpg",
    "width": 1920,
@@ -5035,7 +5035,7 @@
    "role": "title_intro",
    "still": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title.jpg",
    "promotes": "mick_jabbier_knock_out",
-   "promotes_title": "Mick Jabbier's Knock Out",
+   "promotes_title": "Mick Jabber's Knock Out",
    "audience": [
     "general"
    ],
@@ -5730,7 +5730,7 @@
   {
    "id": "mick_jabbier_knock_out_title_settle",
    "type": "video",
-   "title": "Mick Jabbier's Knock Out – settle clip (plays once at normal speed, ends on still)",
+   "title": "Mick Jabber's Knock Out – settle clip (plays once at normal speed, ends on still)",
    "file": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title_settle.mp4",
    "thumb": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title_thumb.jpg",
    "width": 640,
@@ -5740,7 +5740,7 @@
    "role": "title_settle",
    "still": "images/promo/mick_jabbier_knock_out/mick_jabbier_knock_out_title.jpg",
    "promotes": "mick_jabbier_knock_out",
-   "promotes_title": "Mick Jabbier's Knock Out",
+   "promotes_title": "Mick Jabber's Knock Out",
    "audience": [
     "general"
    ],
@@ -8378,7 +8378,7 @@
    "medium",
    "upbeat"
   ],
-  "notes": "bpm is estimated automatically (omitted for ambient). 'general' songs use a genre sub-label for stations. Ambient and LoFi are tagged for every audience so nap, study and easy-listening apps can all use them. 'version' marks live recordings; 'version_of' points to the studio track's id. Images: 'promotes' is the app id the image advertises; 'thumb' is a 480px preview; 'mature': true means never show in kids or family placements. Series songs: 'series', 'edition', 'character', 'song_id' (same for both versions of a song) and 'versus_of' (id of the opposing character's version). Religious apps carry 'faith' (jewish/christian) and 'denomination' (list; 'all' = suits every denomination). Items with a faith value must only be shown in religious apps of the same faith, never in regular games. Religious promo images use the faith as their audience (e.g. audience ['jewish']) so apps that filter by age group never show them; religious apps look for their faith value. Animated promos: role 'title_animated', a 3-second loop at 640x360, as GIF (type image) and MP4 (type video, smaller, no sound). 'still' points to the matching still image, which apps should show as the fallback. Intros: role 'title_intro', 1920x1080 MP4, 5 seconds, no sound, plays once and ends on the exact 'still' image so it can flow straight into the title screen. *_intro_zoom.mp4 are made from the still art; *_intro.mp4 is reserved for future fully animated intros. Settle clips: role 'title_settle', 640x360 MP4, plays the animated promo once at normal speed (~3.5 s, max 4 s) and rests on the still. Title art rule: <id>_title.jpg must be the exact last frame of <id>_intro_zoom.mp4.",
+  "notes": "bpm is estimated automatically (omitted for ambient). 'general' songs use a genre sub-label for stations. Ambient and LoFi are tagged for every audience so nap, study and easy-listening apps can all use them. 'version' marks live recordings; 'version_of' points to the studio track's id. Images: 'promotes' is the app id the image advertises; 'thumb' is a 480px preview; 'mature': true means never show in kids or family placements. Series songs: 'series', 'edition', 'character', 'song_id' (same for both versions of a song) and 'versus_of' (id of the opposing character's version). Religious apps carry 'faith' (jewish/christian) and 'denomination' (list; 'all' = suits every denomination). Items with a faith value must only be shown in religious apps of the same faith, never in regular games. Religious promo images use the faith as their audience (e.g. audience ['jewish']) so apps that filter by age group never show them; religious apps look for their faith value. Animated promos: role 'title_animated', a 3-second loop at 640x360, as GIF (type image) and MP4 (type video, smaller, no sound). 'still' points to the matching still image, which apps should show as the fallback. Intros: role 'title_intro', 1920x1080 MP4, 5 seconds, no sound, plays once and ends on the exact 'still' image so it can flow straight into the title screen. *_intro_zoom.mp4 are made from the still art; *_intro.mp4 is reserved for future fully animated intros. Settle clips: role 'title_settle', 640x360 MP4, plays the animated promo once at normal speed (~3.5 s, max 4 s) and rests on the still. Title art rule: <id>_title.jpg must be the exact last frame of <id>_intro_zoom.mp4. Gameplay clips: role 'gameplay_clip', in images/promo/<id>/gameplay/, indexed in gameplay.json (gameplay_tool.py).",
   "version": [
    "studio",
    "live"
@@ -8388,6 +8388,7 @@
    "developer_logo",
    "developer_logo_animated",
    "developer_logo_intro",
+   "gameplay_clip",
    "icon",
    "logo",
    "poster",

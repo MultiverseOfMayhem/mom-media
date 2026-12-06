@@ -13,15 +13,16 @@ If your thread can't push, put the files in a zip for the owner to pass to the m
 2. **Add, never replace.** Never rename, move, re-encode or delete a published file. Live apps depend
    on those addresses. New versions are new files (`name_v2.mp4`). Only the media thread may fix existing files.
 3. **Stay in your own space.** A game thread adds to `images/promo/<its id>/`, `apps/<its id>/`,
-   new songs in `music/`, new sounds in `sfx/<category>/`. Hands off `images/brand/`, `fonts/`,
+   gameplay clips in `images/promo/<its id>/gameplay/`, new songs in `music/`, new sounds in `sfx/<category>/`. Hands off `images/brand/`, `fonts/`,
    `images/emoji/`, `ads/` and other games' folders.
 4. **Register every file** in `library.json` with the labels in the classification table (type,
    audience, explicit, tags, role, source, license). New games also get a `promos.json` entry.
    Edit only your own entries and keep the JSON valid.
 5. **Run the checker** (`python3 promo_tool.py <repo folder>`, plus `python3 settle_tool.py <repo folder> --check` if you touched settle clips) before every push.
+   Added gameplay clips? Also `python3 gameplay_tool.py <repo folder>` (rebuilds gameplay.json; `--check` in a partial clone).
    **In a partial (sparse) clone, use `python3 promo_tool.py <repo folder> --check --no-image-check`** so it changes no files. Don't push if it
    reports new errors.
-6. **Follow the formats:** standard promo set and title art rule above; MP3 128 kbps for music;
+6. **Follow the formats:** standard promo set, title art rule and gameplay clip standard (docs/MEDIA.md); MP3 128 kbps for music;
    max 25 MB per file; lowercase_underscore names.
 7. **One clear commit per change** (e.g. "Add Snake promo set"). Then tell the owner what you added
    so the media thread can update the tracker.
